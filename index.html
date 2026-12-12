@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manuel Correa · Representante a la Cámara por Caldas</title>
+<meta name="description" content="Manuel Orlando Correa Bedoya, Representante a la Cámara por Caldas 2026-2030. Agenda legislativa, mapa de los 27 municipios y participación ciudadana.">
+<meta property="og:title" content="Manuel Correa · Representante a la Cámara por Caldas">
+<meta property="og:description" content="Agenda legislativa con enfoque territorial. Cuéntale qué necesita tu municipio.">
+<meta property="og:image" content="img/hero-manuel.jpg">
+<meta name="theme-color" content="#001D3D">
+<link rel="icon" type="image/png" href="img/colibri-azul-sm.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet">
+<script src="config.js"></script>
+<style>
+:root{
+  --paramo:#001D3D; --hondo:#00142B; --colibri:#078530; --menta:#DCE5F0; --menta-2:#EAF0F7;
+  --niebla:#F3F6FA; --blanco:#FFFFFF; --tinta:#0B1626; --gris:#4D5A6B; --linea:#D6DEE8;
+  --amarillo:#FFBF00; --rojo:#D2433F; --verde-claro:#F8D909; --verde:#078530;  /* línea gráfica de Manuel Correa: #001d3d, #ffbf00, #f8d909, #078530 */
+  --r-s:10px; --r-m:18px; --r-l:28px;
+  --ancho:1200px; --f:"Poppins","Inter",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;font-family:var(--f);color:var(--tinta);background:var(--blanco);font-size:1.0625rem;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--colibri)}
+:focus-visible{outline:3px solid var(--amarillo);outline-offset:3px;border-radius:6px}
+.envoltura{max-width:var(--ancho);margin:0 auto;padding:0 24px}
+.salto{position:absolute;left:-999px;top:0;background:#fff;padding:8px 12px;z-index:99}
+.salto:focus{left:12px;top:12px}
+#demo{background:var(--amarillo);color:var(--tinta);font-size:.875rem;text-align:center;padding:6px 16px}
+#demo[hidden]{display:none}
+
+/* Barra */
+.barra{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(0,29,61,.08)}
+.barra .envoltura{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.marca{display:flex;align-items:center;gap:10px;color:var(--paramo);text-decoration:none}
+.marca-colibri{width:44px;height:auto;flex:none;transition:transform .3s}
+.marca:hover .marca-colibri{transform:translateY(-2px) rotate(-6deg)}
+.marca b{font-variation-settings:"wdth" 112;font-weight:800;font-size:1.08rem;letter-spacing:-.01em;line-height:1}
+.marca small{display:block;font-weight:400;font-size:.75rem;color:var(--gris);margin-top:3px}
+.menu{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+.menu a{color:var(--tinta);text-decoration:none;font-size:.95rem;padding:9px 13px;border-radius:999px}
+.menu a:hover{background:var(--niebla)}
+.menu .cta{background:var(--paramo);color:#fff;font-weight:700}
+.menu .cta:hover{background:var(--colibri)}
+#abrir-menu{display:none;background:var(--niebla);border:0;color:var(--paramo);border-radius:999px;padding:9px 16px;font:inherit;font-weight:700}
+@media (max-width:900px){
+  #abrir-menu{display:block}.marca small{display:none}
+  .menu{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:#fff;padding:12px 24px 20px;box-shadow:0 18px 30px rgba(0,29,61,.12)}
+  .menu.abierto{display:flex}
+}
+
+
+/* ---- Colibrí: presencia permanente ---- */
+#vuelo{position:absolute;left:0;right:0;bottom:-2px;height:4px;pointer-events:none}
+#vuelo .estela{position:absolute;left:0;top:1px;height:3px;width:0;border-radius:0 3px 3px 0;background:linear-gradient(90deg,var(--colibri),var(--verde-claro) 55%,var(--amarillo) 85%,var(--rojo))}
+#vuelo img{position:absolute;top:-16px;left:0;width:34px;height:auto;transition:opacity .3s;filter:drop-shadow(0 2px 3px rgba(0,0,0,.18))}
+.titulo::before{content:"";display:inline-block;width:.9em;height:.97em;margin-right:.28em;vertical-align:-.06em;background:url(img/colibri-azul-sm.png) center/contain no-repeat}
+#mapa .titulo::before,#podcast .titulo::before{filter:drop-shadow(0 0 1px rgba(255,255,255,.4))}
+.collage .colibri-hero{position:absolute;z-index:3;left:-16%;top:-9%;width:40%;height:auto;filter:drop-shadow(0 16px 18px rgba(0,20,43,.28));pointer-events:none}
+@media (prefers-reduced-motion:no-preference){
+  .collage .colibri-hero{animation:llega 1.4s cubic-bezier(.2,.8,.2,1) .3s both, flota 5s ease-in-out 1.7s infinite alternate}
+  @keyframes llega{from{opacity:0;transform:translate(-90px,70px) rotate(-14deg) scale(.7)}to{opacity:1;transform:none}}
+  @keyframes flota{from{transform:translateY(0) rotate(0)}to{transform:translateY(-12px) rotate(-3deg)}}
+}
+.etiqueta img{width:24px;height:auto}
+.pie-asi{display:flex;align-items:center;gap:14px}
+.pie-asi a{display:block;line-height:0}
+.pie-asi img{width:64px;height:auto;background:#fff;border-radius:12px;padding:6px}
+
+/* Hero */
+.hero{background:linear-gradient(180deg,var(--niebla) 0%,var(--niebla) 78%,var(--blanco) 78%);overflow:hidden}
+.hero .envoltura{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:56px;align-items:center;padding-top:64px;padding-bottom:40px}
+.etiqueta{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--paramo);font-weight:600;font-size:.92rem;padding:7px 14px 7px 8px;border-radius:999px;box-shadow:0 1px 0 rgba(0,29,61,.08)}
+.etiqueta i{width:22px;height:22px;border-radius:50%;background:var(--amarillo);display:grid;place-items:center;font-style:normal;font-size:.8rem}
+.hero h1{margin:22px 0 0;font-variation-settings:"wdth" 122;font-weight:800;font-size:clamp(3.2rem,8vw,6.6rem);line-height:.88;letter-spacing:-.035em;color:var(--paramo)}
+.hero .lema{margin:26px 0 0;font-size:clamp(1.2rem,2vw,1.5rem);line-height:1.35;max-width:26ch;color:var(--tinta)}
+.botones{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.boton{display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:700;font-size:1rem;padding:15px 24px;border-radius:999px;border:2px solid transparent;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
+.boton:hover{transform:translateY(-1px)}
+.boton.lleno{background:var(--paramo);color:#fff}
+.boton.lleno:hover{background:var(--colibri)}
+.boton.borde{border-color:var(--paramo);color:var(--paramo);background:transparent}
+.boton.amarillo{background:var(--amarillo);color:var(--tinta)}
+.collage{position:relative;aspect-ratio:4/5;max-width:470px;justify-self:end;width:100%}
+.collage .principal{position:absolute;inset:0 0 9% 14%;border-radius:var(--r-l);overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,29,61,.45)}
+.collage .principal img,.collage .secundaria img{width:100%;height:100%;object-fit:cover}
+.collage .secundaria{position:absolute;left:0;bottom:0;width:46%;aspect-ratio:1.1;border-radius:var(--r-m);overflow:hidden;border:6px solid #fff;box-shadow:0 20px 40px -18px rgba(0,29,61,.5)}
+.collage .sello{position:absolute;right:-8px;top:8%;background:var(--amarillo);color:var(--tinta);border-radius:var(--r-m);padding:14px 16px;font-weight:700;line-height:1.1;box-shadow:0 14px 30px -14px rgba(0,0,0,.35)}
+.collage .sello b{display:block;font-variation-settings:"wdth" 120;font-weight:900;font-size:2.1rem}
+.hechos{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.hechos li{background:#fff;border-radius:var(--r-m);padding:18px 20px;box-shadow:0 1px 0 rgba(0,29,61,.06),0 10px 30px -18px rgba(0,29,61,.25)}
+.hechos strong{display:block;font-variation-settings:"wdth" 115;font-weight:800;font-size:1.6rem;color:var(--paramo);line-height:1.05}
+.hechos span{font-size:.92rem;color:var(--gris)}
+.hero .entra{opacity:1}
+@media (prefers-reduced-motion:no-preference){
+  .hero .entra{opacity:0;transform:translateY(10px);animation:entra .7s cubic-bezier(.2,.7,.2,1) forwards}
+  @keyframes entra{to{opacity:1;transform:none}}
+}
+@media (max-width:900px){
+  .hero .envoltura{grid-template-columns:1fr;gap:36px;padding-top:36px}
+  .collage{justify-self:center;max-width:420px}
+  .hechos{grid-template-columns:1fr 1fr;margin-top:20px}
+  .hechos li{padding:14px 16px}.hechos strong{font-size:1.3rem}.hechos span{display:block;font-size:.86rem;line-height:1.35;margin-top:4px}
+  .hero .envoltura{padding-bottom:16px}
+}
+
+.redes{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;align-items:center}
+.redes .rotulo{font-size:.92rem;color:var(--gris);margin-right:4px}
+.red{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:.92rem;color:var(--paramo);background:#fff;padding:8px 14px 8px 10px;border-radius:999px;box-shadow:0 1px 0 rgba(0,29,61,.08)}
+.red:hover{background:var(--paramo);color:#fff}
+.red svg{width:18px;height:18px;flex:none}
+.red span{font-weight:800}
+.red-camara{background:var(--paramo);color:#fff}
+.red-camara:hover{background:var(--colibri)}
+footer .red{background:rgba(255,255,255,.08);color:#fff}
+footer .red:hover{background:#fff;color:var(--paramo)}
+
+/* Secciones */
+section{padding:96px 0;scroll-margin-top:68px}
+.titulo{font-variation-settings:"wdth" 115;font-weight:800;font-size:clamp(2.1rem,4.4vw,3.4rem);line-height:1;letter-spacing:-.025em;margin:0 0 14px;color:var(--paramo)}
+.entrada{font-size:1.15rem;color:var(--gris);max-width:60ch;margin:0 0 40px}
+
+/* Quién es */
+.quien{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:center}
+.foto{position:relative;border-radius:var(--r-l);overflow:hidden;aspect-ratio:4/5;background:var(--paramo)}
+.foto img{width:100%;height:100%;object-fit:cover}
+.foto figcaption{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.92);color:var(--paramo);font-weight:700;font-size:.9rem;padding:8px 14px;border-radius:999px}
+.bio p{max-width:62ch;margin:0 0 16px}
+.trayectoria{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.trayectoria li{background:var(--niebla);border-radius:var(--r-m);padding:16px 18px}
+.trayectoria li.hoy{background:var(--paramo);color:#fff}
+.trayectoria .anio{display:block;font-variation-settings:"wdth" 80;font-weight:700;color:var(--colibri);font-size:.92rem}
+.trayectoria .hoy .anio{color:var(--amarillo)}
+.trayectoria .que{display:block;font-weight:600;line-height:1.3;margin-top:2px}
+@media (max-width:900px){.quien{grid-template-columns:1fr;gap:36px}.foto{max-width:420px}}
+@media (max-width:520px){.trayectoria{grid-template-columns:1fr}}
+
+
+/* Comisiones */
+#comisiones{background:var(--niebla)}
+.comisiones{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;list-style:none;margin:0;padding:0}
+.comision{background:#fff;border-radius:var(--r-l);overflow:hidden;display:flex;flex-direction:column;grid-column:span 2}
+.comision:nth-child(n+4){grid-column:span 3}
+.comision:nth-child(5) .banda{background:var(--hondo)}
+.comision .banda{padding:22px 24px 18px;color:#fff}
+.comision:nth-child(1) .banda{background:var(--paramo)}
+.comision:nth-child(2) .banda{background:var(--colibri)}
+.comision:nth-child(3) .banda{background:var(--amarillo);color:var(--tinta)}
+.comision:nth-child(3) .tipo{background:rgba(11,22,38,.1)}
+.comision:nth-child(4) .banda{background:#B5332F}
+.comision .tipo{display:inline-block;font-size:.8rem;font-weight:700;background:rgba(255,255,255,.18);padding:5px 11px;border-radius:999px}
+.comision h3{margin:12px 0 0;font-variation-settings:"wdth" 110;font-weight:800;font-size:1.45rem;line-height:1.1}
+.comision .cuerpo{padding:20px 24px 24px;display:flex;flex-direction:column;gap:14px;flex:1}
+.comision p{margin:0;color:#3A4656}
+.comision ul{margin:0;padding-left:18px;color:#3A4656;font-size:.96rem}
+.comision li{margin:3px 0}
+.comision .suyo{background:var(--niebla);border-radius:var(--r-s);padding:12px 14px;font-size:.93rem}
+.comision .suyo b{color:var(--paramo)}
+.comision .fuente{margin-top:auto;font-size:.85rem;color:var(--gris)}
+@media (max-width:1100px){.comisiones{grid-template-columns:1fr 1fr}.comision,.comision:nth-child(n+4){grid-column:auto}.comision:nth-child(5){grid-column:1/-1}}
+@media (max-width:760px){.comisiones{grid-template-columns:1fr}}
+
+/* Nueva comisión */
+#nueva-comision{background:#fff}
+.nc-sello{display:inline-block;background:var(--amarillo);color:var(--tinta);font-weight:700;font-size:.88rem;padding:6px 14px;border-radius:999px;margin-bottom:14px}
+.nc-porque{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:40px}
+.nc-porque>div,.nc-como{background:var(--niebla);border-radius:var(--r-l);padding:24px 26px}
+.nc-porque h3,.nc-aportes h3,.nc-como h3,.nc-consulta h3{margin:0 0 8px;color:var(--paramo);font-size:1.25rem}
+.nc-porque p,.nc-como p{margin:0;color:#3A4656}
+.nc-sub{font-variation-settings:"wdth" 112;font-weight:800;font-size:1.5rem;color:var(--paramo);margin:0 0 16px}
+.nc-tabla{overflow-x:auto;margin-bottom:44px;border-radius:var(--r-m);border:1px solid var(--linea)}
+.nc-tabla table{border-collapse:collapse;width:100%;min-width:640px;font-size:.95rem}
+.nc-tabla th,.nc-tabla td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--linea);vertical-align:top}
+.nc-tabla thead th{background:var(--paramo);color:#fff;font-weight:700}
+.nc-tabla tbody th{font-weight:700;color:var(--tinta);width:34%}
+.nc-tabla tbody th small{display:block;font-weight:400;color:var(--gris);margin-top:3px}
+.nc-tabla tr.nc-nueva{background:#FFF6DA}
+.nc-tabla tr.nc-nueva th{color:var(--paramo)}
+.nc-ejes{list-style:none;margin:0 0 44px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.nc-ejes li{background:var(--niebla);border-radius:var(--r-m);padding:18px 20px;border-top:4px solid var(--colibri)}
+.nc-ejes li:nth-child(3n+2){border-top-color:var(--amarillo)}
+.nc-ejes li:nth-child(3n){border-top-color:var(--rojo)}
+.nc-ejes li.transversal{grid-column:1/-1;background:var(--paramo);color:#fff;border-top-color:var(--amarillo)}
+.nc-ejes b{display:block;font-size:1.05rem;margin-bottom:4px}
+.nc-ejes span{font-size:.94rem;color:#3A4656}
+.nc-ejes li.transversal span{color:var(--menta)}
+.nc-aportes{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.nc-aportes>div{border:1.5px solid var(--linea);border-radius:var(--r-l);padding:24px 26px}
+.nc-aportes ul{margin:0;padding-left:20px;color:#3A4656}
+.nc-aportes li{margin:6px 0}
+.nc-como{margin-bottom:44px}
+.nc-docs{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.descarga.claro{background:#fff;color:var(--paramo);border:1.5px solid var(--paramo)}
+.descarga.claro:hover{background:var(--paramo);color:#fff}
+.nc-consulta{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:28px;align-items:start}
+.nc-consulta .panel{border-radius:var(--r-l)}
+.nc-consulta .intro{color:var(--gris);margin:0 0 16px}
+.nc-consulta fieldset legend{font-weight:700;margin-bottom:6px}
+.nc-resultados{background:var(--paramo);color:#fff;border-radius:var(--r-l);padding:26px;position:sticky;top:90px}
+.nc-resultados h3{color:#fff!important}
+.nc-resultados h4{margin:18px 0 10px;font-size:1rem;color:var(--amarillo)}
+.nc-total{margin:0 0 14px;color:var(--menta)}
+.nc-total b{font-variation-settings:"wdth" 118;font-weight:800;font-size:2.4rem;color:#fff;margin-right:6px}
+.nc-apoyo{display:flex;height:14px;border-radius:999px;overflow:hidden;background:rgba(255,255,255,.12)}
+.nc-apoyo i{display:block;height:100%}
+.nc-leyenda{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:.85rem;color:var(--menta)}
+.nc-leyenda span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--c)}
+.nc-barras{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.nc-barras li{font-size:.86rem}
+.nc-barras .fila{display:flex;justify-content:space-between;gap:8px;margin-bottom:3px}
+.nc-barras .barra{height:8px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden}
+.nc-barras .barra i{display:block;height:100%;background:var(--amarillo);border-radius:999px}
+.nc-resultados small{display:block;margin-top:16px;color:var(--menta);font-size:.78rem}
+.nc-fuentes{margin-top:24px;font-size:.85rem;color:var(--gris)}
+.com-cta{margin-top:20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;background:#FFF6DA;border:1.5px dashed var(--amarillo);border-radius:var(--r-l);padding:18px 22px}
+.com-cta p{margin:0;font-weight:600;color:var(--tinta)}
+@media (max-width:980px){.nc-ejes{grid-template-columns:1fr 1fr}.nc-consulta{grid-template-columns:1fr}.nc-resultados{position:static}}
+@media (max-width:700px){.nc-porque,.nc-aportes,.nc-ejes{grid-template-columns:1fr}}
+
+/* Mapa */
+#mapa{background:var(--paramo);color:#fff;border-radius:var(--r-l);margin:24px 12px 0}
+#mapa .titulo{color:#fff}
+#mapa .entrada{color:var(--menta)}
+.mapa{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:40px;align-items:start}
+.subregiones{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.subregiones button{font:inherit;font-size:.9rem;padding:8px 14px;border-radius:999px;border:1.5px solid rgba(220,229,240,.35);background:transparent;color:#fff;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.subregiones button i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.subregiones button[aria-pressed="true"]{background:#fff;color:var(--paramo);border-color:#fff}
+.lienzo{background:var(--hondo);border-radius:var(--r-m);padding:18px}
+#svg-mapa{width:100%;height:auto;display:block}
+#svg-mapa path{stroke:var(--hondo);stroke-width:2;stroke-linejoin:round;cursor:pointer;transition:fill .15s,opacity .15s}
+#svg-mapa path:hover{fill:#F7D77E!important}
+#svg-mapa path.activo{fill:var(--amarillo)!important;stroke:var(--rojo);stroke-width:3}
+#svg-mapa path.atenuado{opacity:.25}
+#svg-mapa path:focus{outline:none}
+#svg-mapa path:focus-visible{stroke:var(--amarillo);stroke-width:5}
+#svg-mapa text{font-family:var(--f);font-size:15px;font-weight:600;fill:var(--hondo);pointer-events:none;text-anchor:middle;paint-order:stroke;stroke:rgba(255,255,255,.35);stroke-width:3px}
+.ficha{background:#fff;color:var(--tinta);border-radius:var(--r-m);padding:26px;position:sticky;top:90px}
+.ficha .sub{font-size:.9rem;font-weight:600;color:var(--colibri)}
+.ficha h3{margin:4px 0 14px;font-variation-settings:"wdth" 115;font-weight:800;font-size:2.2rem;line-height:1;color:var(--paramo)}
+.ficha p{margin:0 0 14px;color:var(--gris)}
+.ficha ul{margin:0 0 20px;padding:0;list-style:none;display:grid;gap:8px}
+.ficha li{background:var(--niebla);border-radius:var(--r-s);padding:10px 12px;font-weight:600;font-size:.95rem;line-height:1.3}
+.ficha li small{display:block;font-weight:400;color:var(--gris);font-size:.82rem;margin-top:2px}
+.filtro-tit{margin:0 0 8px;font-size:.85rem;font-weight:700;color:var(--menta)}
+.subregiones.proyectos button small{font-size:.78rem;background:rgba(255,255,255,.15);border-radius:999px;padding:1px 7px}
+.subregiones.proyectos button[aria-pressed="true"] small{background:var(--niebla)}
+#svg-mapa path.resalta{fill:#F7D77E!important}
+.ficha .li-cab{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.ficha .li-cab .estado{font-size:.7rem;padding:3px 8px}
+.ficha li.todo{background:#fff;border:1px dashed var(--linea)}
+.ficha .todo-tit{margin:4px 0 8px;font-weight:700;color:var(--paramo);font-size:.92rem}
+.ficha .ver-ley{all:unset;cursor:pointer;display:inline-block;margin-top:6px;font-size:.82rem;font-weight:700;color:var(--colibri);text-decoration:underline}
+.ficha .ver-ley:focus-visible{outline:2px solid var(--amarillo)}
+.ley .munis{font-size:.92rem;background:#fff;border-radius:var(--r-s);padding:10px 12px}
+.ley .munis button{all:unset;cursor:pointer;font-weight:700;color:var(--colibri);text-decoration:underline;margin-left:4px}
+@media (max-width:900px){.mapa{grid-template-columns:1fr}.ficha{position:static}#svg-mapa text{display:none}#mapa{margin:0}}
+
+/* Agenda */
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+.filtros button{font:inherit;font-size:.95rem;padding:9px 16px;border-radius:999px;border:0;background:var(--niebla);color:var(--tinta);cursor:pointer}
+.filtros button[aria-pressed="true"]{background:var(--paramo);color:#fff}
+.leyes{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ley{background:var(--niebla);border-radius:var(--r-m);overflow:hidden}
+.ley button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto 32px;gap:18px;align-items:center;padding:18px 20px}
+.ley button:focus-visible{outline:3px solid var(--amarillo);outline-offset:-3px;border-radius:var(--r-m)}
+.ley h3{margin:0;font-size:1.15rem;font-weight:700;line-height:1.25}
+.ley .eje{display:block;font-size:.88rem;color:var(--gris);font-weight:400;margin-top:4px}
+.estado{font-size:.82rem;font-weight:700;padding:6px 12px;border-radius:999px;white-space:nowrap}
+.estado.radicado{background:var(--amarillo);color:var(--tinta)}
+.estado.prep{background:#fff;color:var(--paramo)}
+.estado.gestion{background:var(--menta);color:var(--paramo)}
+.ley .mas{width:32px;height:32px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--paramo);font-weight:700;transition:transform .2s}
+.ley[open]{background:var(--menta-2)}
+.ley[open] .mas{transform:rotate(45deg)}
+.ley .detalle{display:none;padding:0 20px 22px;max-width:74ch;color:#3A4656}
+.ley[open] .detalle{display:block}
+.ley .detalle p{margin:0 0 8px}
+.ley .detalle .con{font-size:.92rem;color:var(--gris)}
+@media (max-width:600px){.ley button{grid-template-columns:minmax(0,1fr) 32px}.ley .estado{grid-row:2;justify-self:start}}
+.descarga{display:inline-flex;align-items:center;gap:8px;margin-top:8px;background:var(--paramo);color:#fff;text-decoration:none;font-weight:700;font-size:.95rem;padding:11px 18px;border-radius:999px}
+.descarga::before{content:"↓";font-weight:900}
+.descarga:hover{background:var(--colibri)}
+.ver-pdf{display:inline-block;margin:8px 0 0 12px;font-weight:600;font-size:.92rem}
+.nota-agenda{font-size:.9rem;color:var(--gris);margin-top:20px}
+
+/* Galería */
+#galeria{background:var(--niebla)}
+.mosaico{columns:3 300px;column-gap:14px}
+#con-la-gente{background:var(--blanco)}
+#con-la-gente .mosaico figcaption{background:var(--amarillo);color:var(--tinta)}
+.mosaico figure{break-inside:avoid;margin:0 0 14px;position:relative;border-radius:var(--r-m);overflow:hidden;background:var(--paramo)}
+.mosaico button{all:unset;cursor:zoom-in;display:block}
+.mosaico button:focus-visible{outline:3px solid var(--amarillo);outline-offset:-3px}
+.mosaico img{width:100%;height:auto;transition:transform .4s}
+.mosaico figure:hover img{transform:scale(1.03)}
+.mosaico figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.94);color:var(--paramo);font-weight:700;font-size:.85rem;padding:6px 12px;border-radius:999px;pointer-events:none}
+dialog#visor{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);max-height:92vh}
+dialog#visor::backdrop{background:rgba(0,20,43,.88)}
+#visor img{max-height:84vh;width:auto;border-radius:var(--r-m)}
+#visor p{color:#fff;text-align:center;margin:12px 0 0;font-weight:600}
+#visor .cerrar{position:fixed;top:16px;right:16px;font:inherit;font-weight:700;background:#fff;color:var(--paramo);border:0;border-radius:999px;padding:10px 16px;cursor:pointer}
+
+
+/* Podcast */
+#podcast{background:var(--hondo);color:#fff;border-radius:var(--r-l);margin:0 12px}
+#podcast .titulo{color:#fff}
+#podcast .entrada{color:var(--menta)}
+.podcast{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:40px;align-items:start}
+.portada{position:relative;border-radius:var(--r-l);overflow:hidden;aspect-ratio:1;background:var(--paramo)}
+.portada img{width:100%;height:100%;object-fit:cover;opacity:.55;filter:grayscale(.2)}
+.portada .sobre{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:26px;background:linear-gradient(transparent 35%,rgba(0,20,43,.95))}
+.portada .sobre b{font-variation-settings:"wdth" 120;font-weight:900;font-size:clamp(2.2rem,4vw,3.2rem);line-height:.9;letter-spacing:-.02em}
+.portada .sobre span{color:var(--menta);margin-top:10px}
+.onda{display:flex;align-items:flex-end;gap:4px;height:34px;margin-bottom:16px}
+.onda i{width:6px;border-radius:3px;background:var(--amarillo);display:block}
+.onda i:nth-child(3n+2){background:var(--verde-claro)}.onda i:nth-child(3n){background:#fff}
+.episodios{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.episodio{background:rgba(255,255,255,.06);border:1px solid rgba(220,229,240,.15);border-radius:var(--r-m);padding:20px}
+.episodio .num{font-size:.85rem;color:var(--amarillo);font-weight:700}
+.episodio h3{margin:4px 0 6px;font-size:1.2rem;line-height:1.25}
+.episodio p{margin:0 0 14px;color:var(--menta);font-size:.95rem}
+.episodio iframe{width:100%;border:0;border-radius:12px;display:block}
+.vacio{background:rgba(255,255,255,.06);border:1.5px dashed rgba(220,229,240,.35);border-radius:var(--r-m);padding:32px}
+.vacio h3{margin:0 0 8px;font-size:1.4rem}
+.vacio p{margin:0 0 20px;color:var(--menta);max-width:52ch}
+.plataformas{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.plataformas a{color:#fff;text-decoration:none;font-weight:600;font-size:.92rem;padding:9px 16px;border-radius:999px;border:1.5px solid rgba(220,229,240,.35)}
+.plataformas a:hover{background:#fff;color:var(--paramo)}
+@media (max-width:900px){.podcast{grid-template-columns:1fr}.portada{max-width:380px}#podcast{margin:0}}
+
+/* Participa */
+.participa{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:40px;align-items:start}
+.pestanas{display:inline-flex;gap:4px;background:var(--niebla);padding:5px;border-radius:999px;margin-bottom:16px;flex-wrap:wrap}
+.pestanas button{font:inherit;font-weight:700;padding:10px 18px;border:0;border-radius:999px;background:transparent;color:var(--gris);cursor:pointer}
+.pestanas button[aria-selected="true"]{background:#fff;color:var(--paramo);box-shadow:0 2px 8px rgba(0,29,61,.12)}
+.panel{background:var(--niebla);border-radius:var(--r-l);padding:32px}
+.panel[hidden]{display:none}
+.panel p.intro{margin:0 0 24px;color:var(--gris);max-width:56ch}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.campo{display:flex;flex-direction:column;gap:6px}
+.campo.ancho{grid-column:1/-1}
+label,.campo legend{font-weight:600;font-size:.95rem}
+.opcional{font-weight:400;color:var(--gris)}
+input,select,textarea{font:inherit;font-size:1rem;padding:13px 15px;border:1.5px solid transparent;border-radius:var(--r-s);background:#fff;color:var(--tinta);width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--colibri);outline:3px solid var(--menta);outline-offset:0}
+textarea{min-height:140px;resize:vertical}
+fieldset{border:0;margin:0;padding:0}
+.opciones{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.opciones label{display:flex;align-items:center;gap:8px;font-weight:400;padding:8px 14px;background:#fff;border-radius:999px;cursor:pointer}
+.opciones input{width:auto;accent-color:var(--colibri)}
+.autoriza{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:.92rem;color:#3A4656;grid-column:1/-1;background:#fff;padding:14px 16px;border-radius:var(--r-s)}
+.autoriza input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--colibri)}
+.trampa{position:absolute;left:-5000px;width:1px;height:1px;overflow:hidden}
+.enviar{margin-top:24px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.enviar .boton{background:var(--paramo);color:#fff}
+.enviar .boton:hover{background:var(--colibri)}
+.enviar .boton[disabled]{opacity:.6;cursor:wait}
+.estado-envio{font-size:.95rem}
+.estado-envio.ok{color:#2E7D3E;font-weight:600}
+.estado-envio.error{color:#A3302A;font-weight:600}
+@media (max-width:900px){.participa{grid-template-columns:1fr}.campos{grid-template-columns:1fr}.panel{padding:22px}}
+.lateral{display:grid;gap:14px}
+.lateral .foto-lateral{border-radius:var(--r-l);overflow:hidden;aspect-ratio:1.2}
+.lateral .foto-lateral img{width:100%;height:100%;object-fit:cover}
+.cifras-publicas{background:var(--paramo);color:#fff;border-radius:var(--r-l);padding:26px}
+.cifras-publicas h3{margin:0 0 4px;font-variation-settings:"wdth" 112;font-size:1.3rem}
+.cifras-publicas p{margin:0 0 18px;color:var(--menta);font-size:.9rem}
+.cifras-publicas dl{margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.cifras-publicas dt{font-size:.8rem;color:var(--menta);line-height:1.2}
+.cifras-publicas dd{margin:4px 0 0;font-variation-settings:"wdth" 118;font-weight:800;font-size:2rem;line-height:1}
+.cifras-publicas small{display:block;margin-top:16px;color:var(--menta);font-size:.78rem;opacity:.85}
+
+/* Noticias */
+#noticias{background:var(--niebla)}
+.noticias{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.noticias li{background:#fff;border-radius:var(--r-m);overflow:hidden;display:flex;flex-direction:column}
+.noticias .imagen{aspect-ratio:16/10;overflow:hidden}
+.noticias .imagen img{width:100%;height:100%;object-fit:cover}
+.noticias .texto{padding:18px 20px 22px}
+.noticias time{font-size:.85rem;color:var(--gris)}
+.noticias a{display:block;color:var(--tinta);text-decoration:none;font-weight:700;font-size:1.1rem;line-height:1.3;margin-top:6px}
+.noticias a:hover{color:var(--colibri);text-decoration:underline}
+.noticias .fuente{font-size:.82rem;color:var(--gris);margin-top:8px}
+
+/* Contacto */
+.contacto{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.contacto div{background:var(--niebla);border-radius:var(--r-m);padding:22px}
+.contacto h3{margin:0 0 6px;font-size:.95rem;color:var(--gris);font-weight:600}
+.contacto p{margin:0;font-size:1.1rem;font-weight:700;word-break:break-word}
+footer{background:var(--hondo);color:var(--menta);font-size:.9rem;padding:36px 0;margin-top:96px}
+footer .envoltura{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer a{color:#fff}
+
+/* ---- Línea gráfica Manuel Correa 2026–2030: azul #001d3d, oro #ffbf00, amarillo #f8d909, verde #078530 · Poppins ---- */
+.marco{--g:linear-gradient(90deg,var(--amarillo),var(--verde-claro) 45%,var(--verde))}
+.hero{background:linear-gradient(180deg,var(--paramo) 0%,var(--paramo) 80%,var(--blanco) 80%);color:#fff}
+.hero h1{color:#fff;letter-spacing:-.03em;text-transform:uppercase;font-weight:900;font-size:clamp(2.9rem,7.2vw,5.8rem);line-height:.92}
+.hero h1 span{color:var(--amarillo)}
+.hero .lema{color:#E4EAF2}
+.hero .boton.lleno{background:var(--amarillo);color:var(--paramo)}
+.hero .boton.lleno:hover{background:var(--verde-claro)}
+.hero .boton.borde{border-color:#fff;color:#fff}
+.hero .boton.borde:hover{background:#fff;color:var(--paramo)}
+.hero .redes .rotulo{color:#C9D4E2}
+.hero .red-camara{background:var(--amarillo);color:var(--paramo)}
+.hero .red-camara:hover{background:var(--verde-claro)}
+.collage::before{content:"";position:absolute;z-index:0;inset:-18px -18px 2% 8%;border-radius:calc(var(--r-l) + 10px);padding:4px;background:linear-gradient(135deg,var(--amarillo),var(--verde-claro) 40%,var(--verde));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.collage .principal,.collage .secundaria{z-index:1}
+.collage .sello{z-index:2;background:var(--amarillo);color:var(--paramo)}
+.collage .colibri-hero{filter:drop-shadow(0 14px 20px rgba(0,0,0,.35))}
+.titulo{text-transform:none}
+.titulo::after{content:"";display:block;width:84px;height:6px;border-radius:6px;margin-top:14px;background:linear-gradient(90deg,var(--amarillo),var(--verde-claro) 50%,var(--verde))}
+#mapa .titulo::before,#podcast .titulo::before{background-image:url(img/colibri-blanco.png);filter:none}
+.menu .cta{background:var(--amarillo);color:var(--paramo)}
+.menu .cta:hover{background:var(--paramo);color:#fff}
+.boton.lleno:hover{background:var(--verde)}
+.trayectoria li.hoy{background:var(--paramo)}
+#vuelo .estela{background:linear-gradient(90deg,var(--paramo),var(--verde) 45%,var(--verde-claro) 75%,var(--amarillo))}
+.marca b{font-weight:800;letter-spacing:-.01em}
+.pie-logo{display:block;width:170px;height:auto;margin-bottom:14px}
+.pie-asi>span{line-height:1.55}
+.menu a{white-space:nowrap;padding:9px 10px;font-size:.9rem}
+.marca small{white-space:nowrap}
+@media (max-width:1240px){.marca small{display:none}}
+.hechos strong{font-size:1.35rem;font-weight:800}
+.hechos span{font-size:.86rem;line-height:1.35;display:block;margin-top:4px}
+</style>
+</head>
+<body>
+<a class="salto" href="#contenido">Ir al contenido</a>
+<div id="demo" hidden role="status">Modo demostración: los formularios funcionan, pero lo enviado se guarda solo en este navegador.</div>
+
+<header class="barra">
+  <div id="vuelo" aria-hidden="true"><div class="estela"></div><img src="img/colibri-azul-sm.png" alt=""></div>
+  <div class="envoltura">
+    <a class="marca" href="#inicio" aria-label="Manuel Correa, inicio">
+      <img class="marca-colibri" src="img/colibri-azul-sm.png" alt="" width="44" height="42">
+      <span><b>Manuel Correa</b><small>Representante a la Cámara por Caldas</small></span>
+    </a>
+    <button id="abrir-menu" aria-expanded="false" aria-controls="menu">Menú</button>
+    <ul class="menu" id="menu">
+      <li><a href="#quien">Quién es</a></li>
+      <li><a href="#comisiones">Comisiones</a></li>
+      <li><a href="#mapa">Mapa</a></li>
+      <li><a href="#agenda">Agenda</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#con-la-gente">Con la gente</a></li>
+      <li><a href="#podcast">Podcast</a></li>
+      <li><a href="#noticias">Noticias</a></li>
+      <li><a class="cta" href="#participa">Participa</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="contenido">
+<div class="hero" id="inicio">
+  <div class="envoltura">
+    <div>
+      <span class="etiqueta entra"><img src="img/colibri-azul-sm.png" alt="">Representante a la Cámara por Caldas · 2026–2030</span>
+      <h1 class="entra" style="animation-delay:.08s">Manuel<br><span>Correa</span></h1>
+      <p class="lema entra" style="animation-delay:.16s">Que las regiones vuelvan a ser prioridad en el Congreso.</p>
+      <div class="botones entra" style="animation-delay:.24s">
+        <a class="boton lleno" href="#participa">Cuéntanos qué necesita tu municipio</a>
+        <a class="boton borde" href="#agenda">Ver la agenda legislativa</a>
+      </div>
+      <div class="redes entra" style="animation-delay:.3s"><span class="rotulo">Síguelo:</span><a class="red red-camara" href="https://www.camara.gov.co/manuel-orlando-correa-bedoya/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M4 10h16M12 3l9 5H3l9-5zM6 10v8M10 10v8M14 10v8M18 10v8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>Perfil oficial</span> Cámara</a><a class="red" href="https://www.instagram.com/correamanucobe/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg><span>Instagram</span> @correamanucobe</a><a class="red" href="https://x.com/CorreaManucobe" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>X</span> @correamanucobe</a><a class="red" href="https://www.facebook.com/CorreaManucobe/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13.2 20.5v-7h2.3l.4-2.7h-2.7V9.1c0-.8.3-1.3 1.4-1.3h1.4V5.4c-.3 0-1.1-.1-2-.1-2 0-3.3 1.2-3.3 3.4v2.1H8.4v2.7h2.3v7" fill="currentColor"/></svg><span>Facebook</span> @correamanucobe</a><a class="red" href="https://www.tiktok.com/@manuel.correab" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v10.5a3.5 3.5 0 1 1-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14 3c.4 2.6 2.2 4.4 5 4.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>TikTok</span> @manuel.correab</a></div>
+    </div>
+    <div class="collage entra" style="animation-delay:.2s">
+      <img class="colibri-hero" src="img/colibri-oro.png" alt="" aria-hidden="true">
+      <div class="principal"><img src="img/hero-manuel.jpg" alt="Manuel Correa sonriendo en su curul de la Cámara de Representantes" fetchpriority="high"></div>
+      <div class="secundaria"><img src="img/territorio.jpg" alt="Manuel Correa hablando con la comunidad en un municipio de Caldas"></div>
+      <div class="sello"><b>27</b>municipios,<br>una sola voz</div>
+    </div>
+  </div>
+  <div class="envoltura">
+    <ul class="hechos">
+      <li><strong id="n-radicados">8</strong><span>proyectos radicados</span></li>
+      <li><strong>5 comisiones</strong><span>Primera, Afro, Víctimas, terremoto y Pro Fuerza Pública</span></li>
+      <li><strong>+20 años</strong><span>en la vida pública de Caldas</span></li>
+      <li><strong>36.269 votos</strong><span>segunda votación de Caldas en 2026</span></li>
+    </ul>
+  </div>
+</div>
+
+<section id="quien">
+  <div class="envoltura quien">
+    <figure class="foto" style="margin:0">
+      <img src="img/manuel.jpg" alt="Manuel Orlando Correa Bedoya en una sesión de la Cámara" loading="lazy">
+      <figcaption>Manuel Orlando Correa Bedoya</figcaption>
+    </figure>
+    <div class="bio">
+      <h2 class="titulo">De Manizales al Congreso</h2>
+      <p class="entrada">Abogado de la Universidad de Caldas y magíster en Derecho con énfasis en Derecho Administrativo de la Universidad Externado de Colombia. Su vida pública empezó en la Junta de Acción Comunal del barrio La Enea, en Manizales.</p>
+      <p>Fue edil de la Comuna Tesorito y concejal de Manizales durante dos periodos consecutivos, con énfasis en planeación urbana, control político, educación pública y apoyo a los sectores productivos. Luego fue diputado a la Asamblea de Caldas, candidato a la Gobernación y presidente del movimiento Gente en Movimiento. Después fue secretario privado de la Gobernación, cargo que dejó para aspirar a la Cámara. En 2026 Caldas lo eligió como su representante con la segunda votación del departamento.</p>
+      <p>Su trabajo legislativo tiene un hilo conductor: que las decisiones de Bogotá lleguen a los territorios. Por eso su agenda mezcla patrimonio, ambiente, innovación y la reconstrucción tras el sismo de 2026.</p>
+      <ol class="trayectoria" aria-label="Trayectoria">
+        <li><span class="anio">Inicios</span><span class="que">Junta de Acción Comunal del barrio La Enea y edil de la Comuna Tesorito</span></li>
+        <li><span class="anio">2012 – 2019</span><span class="que">Concejal de Manizales, dos periodos</span></li>
+        <li><span class="anio">2020 – 2023</span><span class="que">Diputado a la Asamblea de Caldas</span></li>
+        <li><span class="anio">Hasta 2025</span><span class="que">Secretario privado de la Gobernación de Caldas</span></li>
+        <li class="hoy"><span class="anio">2026 – 2030</span><span class="que">Representante a la Cámara por Caldas, <a href="https://partidoasi.com.co/" target="_blank" rel="noopener" style="color:inherit">partido ASI</a></span></li>
+      </ol>
+      <a class="boton borde" style="margin-top:22px" href="https://www.camara.gov.co/manuel-orlando-correa-bedoya/" target="_blank" rel="noopener">Ver su perfil oficial en la Cámara de Representantes</a>
+    </div>
+  </div>
+</section>
+
+<section id="comisiones">
+  <div class="envoltura">
+    <h2 class="titulo">Sus comisiones en el Congreso</h2>
+    <p class="entrada">Además de las sesiones de la plenaria, Manuel trabaja en cinco comisiones. Esto es lo que hace cada una.</p>
+    <ul class="comisiones">
+      <li class="comision">
+        <div class="banda"><span class="tipo">Comisión constitucional permanente</span><h3>Comisión Primera de la Cámara</h3></div>
+        <div class="cuerpo">
+          <p>Es la comisión que da el primer debate a las reformas a la Constitución y a las leyes estatutarias. También estudia los proyectos sobre:</p>
+          <ul>
+            <li>Organización territorial y estructura del Estado</li>
+            <li>Derechos, garantías y deberes</li>
+            <li>Organismos de control, rama legislativa y políticas de paz</li>
+            <li>Contratación administrativa, notariado y registro</li>
+            <li>Propiedad intelectual y asuntos étnicos</li>
+          </ul>
+          <p class="suyo"><b>Su trabajo aquí:</b> allí empieza su trámite el Acto Legislativo 244 de 2026, que convierte a Manizales en Distrito Especial del Conocimiento. Desde esta comisión también impulsó la defensa del notariado subsidiado.</p>
+          <p class="fuente">Fuente: <a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=79493" target="_blank" rel="noopener">Ley 3 de 1992, art. 2</a>, modificado por la Ley 754 de 2002.</p>
+        </div>
+      </li>
+      <li class="comision">
+        <div class="banda"><span class="tipo">Comisión legal bicameral</span><h3>Comisión Legal Afrocolombiana</h3></div>
+        <div class="cuerpo">
+          <p>Su nombre completo es Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. La integran los representantes de la circunscripción afro y los congresistas que deciden sumarse por afinidad. Sus tareas:</p>
+          <ul>
+            <li>Proponer leyes que garanticen los derechos de las comunidades negras</li>
+            <li>Vigilar que el Gobierno cumpla sus compromisos con esta población</li>
+            <li>Hacer seguimiento a las políticas públicas que la protegen</li>
+            <li>Servir de puente entre las comunidades y el Congreso</li>
+            <li>Rendir un informe anual a las plenarias y a la sociedad civil</li>
+          </ul>
+          <p class="fuente">Fuente: <a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=81401" target="_blank" rel="noopener">Ley 1833 de 2017</a>, que creó la comisión.</p>
+        </div>
+      </li>
+      <li class="comision">
+        <div class="banda"><span class="tipo">Comisión accidental bicameral</span><h3>Seguimiento a la atención y reconstrucción tras el terremoto</h3></div>
+        <div class="cuerpo">
+          <p>La creó el Congreso en pleno después del sismo de magnitud 7,4 del 10 de agosto de 2026 y se instaló el 1 de septiembre, con más de 50 congresistas de Cámara y Senado de los departamentos afectados. Hace control político y seguimiento a:</p>
+          <ul>
+            <li>La atención humanitaria a los damnificados</li>
+            <li>La reconstrucción de viviendas</li>
+            <li>La recuperación de vías, colegios y hospitales</li>
+            <li>La reactivación económica de las regiones</li>
+            <li>El uso de los recursos públicos de la emergencia</li>
+          </ul>
+          <p class="suyo"><b>Su trabajo aquí:</b> llevar la voz de Caldas y de Manizales, una de las ciudades más golpeadas, y empujar su proyecto de licencias urbanísticas para agilizar la reconstrucción.</p>
+          <p class="fuente">Fuentes: <a href="https://www.camara.gov.co/presidente-de-la-camara-instalo-comision-bicameral-de-seguimiento-a-la-atencion-del-terremoto/" target="_blank" rel="noopener">Prensa Cámara</a> y <a href="https://www.senado.gov.co/index.php/el-senado/noticias/13-senadores/7557-congreso-le-pone-cronometro-a-la-reconstruccion-tras-el-terremoto" target="_blank" rel="noopener">Prensa Senado</a>, septiembre de 2026.</p>
+        </div>
+      </li>
+      <li class="comision">
+        <div class="banda"><span class="tipo">Comisión accidental</span><h3>Comisión Pro Fuerza Pública</h3></div>
+        <div class="cuerpo">
+          <p>Es un espacio de la Cámara para el diálogo y la acción en favor de los hombres y mujeres de las Fuerzas Militares y la Policía, activos y en retiro, y de sus familias. En el periodo anterior trabajó en:</p>
+          <ul>
+            <li>La protección de los derechos de los uniformados</li>
+            <li>Más beneficios para los veteranos y sus familias</li>
+            <li>El acceso a la salud de los miembros de la Fuerza Pública</li>
+            <li>El diálogo con asociaciones de veteranos y altos mandos retirados</li>
+          </ul>
+          <p class="suyo"><b>Su trabajo aquí:</b> Manuel se integró a esta comisión en noviembre de 2026.</p>
+          <p class="fuente">Fuente: <a href="https://www.camara.gov.co/compromiso-de-la-comision-pro-fuerza-publica-con-la-democracia-y-los-veteranos/" target="_blank" rel="noopener">Prensa Cámara</a>, mayo de 2025.</p>
+        </div>
+      </li>
+      <li class="comision">
+        <div class="banda"><span class="tipo">Comisión de seguimiento creada por ley</span><h3>Seguimiento a la Ley de Víctimas y Restitución de Tierras</h3></div>
+        <div class="cuerpo">
+          <p>La creó el artículo 202 de la Ley 1448 de 2011 y la integran congresistas de las Comisiones Primeras de Senado y Cámara. Su coordinador en la Cámara es el representante James Mosquera. Sus tareas:</p>
+          <ul>
+            <li>Vigilar que la Ley de Víctimas se aplique en los territorios</li>
+            <li>Recibir las quejas de las víctimas</li>
+            <li>Revisar los informes que se le piden al Gobierno Nacional</li>
+            <li>Proponer cambios a la ley cuando haga falta</li>
+            <li>Hacer seguimiento a los procesos de restitución de tierras</li>
+          </ul>
+          <p class="suyo"><b>Su trabajo aquí:</b> llega a esta comisión como integrante de la Comisión Primera, para que la reparación y la restitución también lleguen a las víctimas de Caldas.</p>
+          <p class="fuente">Fuente: <a href="https://www.camara.gov.co/victimas-y-restitucion-de-tierras/" target="_blank" rel="noopener">Cámara de Representantes</a> y <a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=43043" target="_blank" rel="noopener">Ley 1448 de 2011</a>.</p>
+        </div>
+      </li>
+    </ul>
+    <div class="com-cta"><p>Manuel propone una sexta: la Comisión de Tecnologías Emergentes, Ciencia Aplicada y Desarrollo Territorial.</p><a class="boton lleno" href="#nueva-comision">Conócela y opina</a></div>
+  </div>
+</section>
+
+<section id="nueva-comision">
+  <div class="envoltura">
+    <span class="nc-sello">Propuesta en discusión · Ábrela, opina y mejórala</span>
+    <h2 class="titulo">Una nueva comisión para las tecnologías que vienen</h2>
+    <p class="entrada">Manuel Correa propone crear la <b>Comisión Accidental Bicameral de Tecnologías Emergentes, Ciencia Aplicada y Desarrollo Territorial</b>. Antes de presentarla a las plenarias quiere abrir la discusión: por qué hace falta, qué aportaría, en qué se diferencia de lo que ya existe y qué deberían priorizar sus integrantes.</p>
+
+    <div class="nc-porque">
+      <div>
+        <h3>El vacío que quiere llenar</h3>
+        <p>El Congreso ya tiene espacios para el presupuesto de ciencia, para la regulación de la inteligencia artificial y para la política general de CTeI. Ninguno se ocupa de los temas de frontera que hoy definen la agenda tecnológica del mundo: neuroderechos, semiconductores y computación cuántica, edición genética, tecnología espacial y ciberseguridad como asunto de soberanía. Tampoco de cómo la ciencia que ya producen las universidades colombianas se convierte en empresas y empleo.</p>
+      </div>
+      <div>
+        <h3>Por qué ahora</h3>
+        <p>Con las redes sociales y con la inteligencia artificial las reglas llegaron tarde, cuando la tecnología ya estaba desplegada. Estas tecnologías apenas están llegando al despliegue masivo, así que el Congreso todavía puede legislar antes y no después. Ganan las personas, que quedan protegidas a tiempo, y ganan las empresas, que invierten con reglas claras.</p>
+      </div>
+    </div>
+
+    <h3 class="nc-sub">Lo que ya existe en el Congreso y lo que aportaría la nueva comisión</h3>
+    <div class="nc-tabla" role="region" aria-label="Comparativo de instancias del Congreso sobre ciencia y tecnología" tabindex="0">
+      <table>
+        <thead><tr><th scope="col">Instancia</th><th scope="col">En qué se enfoca</th><th scope="col">Qué no repetiría la nueva comisión</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Comisión Accidental de Ciencia y Tecnología <small>2024</small></th><td>Control político al presupuesto de MinCiencias</td><td>No hace control presupuestal</td></tr>
+          <tr><th scope="row">Comisión Accidental Bicameral de Inteligencia Artificial <small>Resolución 02 de 2024</small></th><td>Articular los proyectos de ley que regulan la IA</td><td>No regula la IA en general; solo sus fronteras, como la neurotecnología y la ciberseguridad</td></tr>
+          <tr><th scope="row">Comisión Interparlamentaria de CTeI</th><td>Marco general de la política de ciencia, tecnología e innovación</td><td>No duplica el seguimiento general de política pública</td></tr>
+          <tr><th scope="row">Proyecto de ley de Comisión Legal de CTeI y Estudios de Futuro <small>PL 081 de 2025 Cámara, en la Comisión Primera</small></th><td>Crear una comisión permanente con estudios de futuro</td><td>No compite por ese rol; puede aportarle estudios técnicos</td></tr>
+          <tr class="nc-nueva"><th scope="row">Nueva: Tecnologías Emergentes, Ciencia Aplicada y Desarrollo Territorial</th><td>Seis temas de frontera, la transferencia de ciencia a empresa y su llegada a las regiones</td><td>Ocupa el espacio que hoy nadie cubre y coordina con las demás</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="nc-sub">En qué consistiría: seis ejes y uno transversal</h3>
+    <ul class="nc-ejes">
+      <li><b>Neuroderechos y neurotecnología</b><span>Libertad cognitiva, privacidad mental y protección de los datos del cerebro. Chile lo llevó a su Constitución en 2021.</span></li>
+      <li><b>Semiconductores y computación cuántica</b><span>Tecnologías críticas como asunto de soberanía. Panamá creó en 2026 su Comisión Nacional de Tecnologías Críticas y Emergentes.</span></li>
+      <li><b>Biotecnología y edición genética</b><span>Bioética y bioeconomía más allá de la agenda agropecuaria tradicional.</span></li>
+      <li><b>Tecnología espacial y conectividad satelital</b><span>Satélites pequeños y cohetes reutilizables para llevar internet a las zonas rurales donde no llega la red terrestre.</span></li>
+      <li><b>Ciberseguridad y soberanía digital</b><span>Protección de la infraestructura crítica y gobernanza de datos como asunto de seguridad nacional.</span></li>
+      <li><b>Ciencia aplicada y desarrollo tecnológico empresarial</b><span>Transferencia universidad-empresa, crecimiento de empresas de base científica y adopción de tecnología en las pymes.</span></li>
+      <li class="transversal"><b>Transversal: desarrollo territorial</b><span>Que cada eje llegue a las regiones a través de parques científicos como FUTURA en Caldas, las regalías de CTeI y las comisiones regionales de competitividad.</span></li>
+    </ul>
+
+    <div class="nc-aportes">
+      <div>
+        <h3>Su aporte al país</h3>
+        <ul>
+          <li>Proteger derechos antes de que llegue el daño, empezando por la privacidad mental.</li>
+          <li>Cerrar la brecha digital rural con conectividad satelital.</li>
+          <li>Tratar la ciberseguridad como asunto de seguridad nacional.</li>
+          <li>Evitar que la tecnología de punta se quede solo en Bogotá.</li>
+          <li>Darle al Congreso apoyo técnico permanente, como hacen el Reino Unido, Francia, Alemania y España con sus oficinas de ciencia parlamentaria.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Su aporte a la industria</h3>
+        <ul>
+          <li>Reglas claras antes de invertir en sectores nuevos.</li>
+          <li>Una agenda para atraer manufactura de tecnología crítica, ahora que las cadenas globales se relocalizan cerca de sus mercados.</li>
+          <li>Seguimiento a las oficinas de transferencia y a las empresas que nacen de las universidades.</li>
+          <li>Impulso a la adopción tecnológica de las pymes.</li>
+          <li>Respaldo a instrumentos que Manuel ya impulsa, como Innovación por Impuestos y la Agencia Nacional de Innovación Tecnológica.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="nc-como">
+      <h3>Cómo se crearía</h3>
+      <p>Por proposición en la plenaria de la Cámara, con base en el artículo 45 de la Ley 5ª de 1992, y por resolución conjunta de las Mesas Directivas de Senado y Cámara, el mismo camino que siguió la comisión de inteligencia artificial en 2024. Estaría abierta a congresistas de todas las bancadas, haría audiencias públicas con academia, empresas, Gobierno y parques tecnológicos, y rendiría informes a las plenarias. Faltan por definir el número de integrantes, la secretaría técnica y el nombre definitivo.</p>
+      <div class="nc-docs">
+        <a class="descarga" href="docs/Justificacion-Comision-Tecnologias-Emergentes.pdf" download>Descargar la justificación (PDF)</a>
+        <a class="descarga claro" href="docs/Proposicion-Resolucion-Comision-Tecnologias-Emergentes.pdf" download>Descargar el borrador de proposición y resolución (PDF)</a>
+      </div>
+    </div>
+
+    <div class="nc-consulta">
+      <div>
+        <h3>Consulta ciudadana: ¿qué opinas?</h3>
+        <p class="intro">Tus respuestas se suman a los resultados que ves al lado y llegan directo al equipo de Manuel. Toma dos minutos.</p>
+        <form class="panel" id="p-consulta" data-form="consulta" novalidate>
+          <fieldset class="campo ancho"><legend>¿Debería crearse esta comisión?</legend>
+            <div class="opciones">
+              <label><input type="radio" name="apoyo" value="Sí"> Sí</label>
+              <label><input type="radio" name="apoyo" value="No"> No, con las actuales basta</label>
+              <label><input type="radio" name="apoyo" value="Necesito más información"> Necesito más información</label>
+            </div>
+          </fieldset>
+          <fieldset class="campo ancho" style="margin-top:18px"><legend>¿Qué temas debería priorizar? Elige hasta 3</legend>
+            <div class="opciones" id="k-ejes">
+              <label><input type="checkbox" name="ejes" value="Neuroderechos y neurotecnología"> Neuroderechos</label>
+              <label><input type="checkbox" name="ejes" value="Semiconductores y computación cuántica"> Semiconductores y cuántica</label>
+              <label><input type="checkbox" name="ejes" value="Biotecnología y edición genética"> Biotecnología</label>
+              <label><input type="checkbox" name="ejes" value="Tecnología espacial y conectividad satelital"> Espacio y conectividad</label>
+              <label><input type="checkbox" name="ejes" value="Ciberseguridad y soberanía digital"> Ciberseguridad</label>
+              <label><input type="checkbox" name="ejes" value="Ciencia aplicada y empresa"> Ciencia aplicada y empresa</label>
+              <label><input type="checkbox" name="ejes" value="Desarrollo territorial"> Desarrollo territorial</label>
+            </div>
+          </fieldset>
+          <div class="campos" style="margin-top:18px">
+            <div class="campo"><label for="k-sector">Participas como</label>
+              <select id="k-sector" name="sector" required><option value="">Elige una opción</option><option>Ciudadano o ciudadana</option><option>Academia o investigación</option><option>Empresa o industria</option><option>Emprendimiento o startup</option><option>Sector público</option><option>Organización social</option><option>Estudiante</option></select></div>
+            <div class="campo"><label for="k-municipio">Municipio</label><select id="k-municipio" name="municipio" required></select></div>
+            <div class="campo ancho"><label for="k-aporte">Tu aporte <span class="opcional">(opcional)</span></label><textarea id="k-aporte" name="aporte" maxlength="2000" style="min-height:110px" placeholder="¿Qué debería estudiar esta comisión? ¿Qué le falta? ¿A quién debería escuchar?"></textarea></div>
+            <div class="campo"><label for="k-nombre">Nombre <span class="opcional">(opcional)</span></label><input id="k-nombre" name="nombre" autocomplete="name" maxlength="120"></div>
+            <div class="campo"><label for="k-correo">Correo <span class="opcional">(opcional, para invitarte a las audiencias)</span></label><input id="k-correo" name="correo" type="email" autocomplete="email" maxlength="160"></div>
+            <label class="autoriza"><input type="checkbox" name="autoriza" required> <span>Autorizo el tratamiento de mis datos para esta consulta, según la <a href="politica-datos.html" target="_blank">política de tratamiento de datos</a>. Solo se publican totales.</span></label>
+          </div>
+          <div class="trampa" aria-hidden="true"><label>No llenar<input name="web" tabindex="-1" autocomplete="off"></label></div>
+          <div class="enviar"><button class="boton" type="submit">Enviar mi opinión</button><span class="estado-envio" role="status" aria-live="polite"></span></div>
+        </form>
+      </div>
+      <aside class="nc-resultados" aria-labelledby="nc-res-t">
+        <h3 id="nc-res-t">Así va la consulta</h3>
+        <p class="nc-total"><b id="nc-total">0</b> personas han opinado</p>
+        <div class="nc-apoyo" id="nc-apoyo"></div>
+        <h4>Temas más pedidos</h4>
+        <ol class="nc-barras" id="nc-barras"></ol>
+        <small id="nc-nota"></small>
+      </aside>
+    </div>
+    <p class="fuente nc-fuentes">Fuentes: documentos de justificación y proposición del despacho (agosto de 2026); <a href="https://senado.gov.co/index.php/el-senado/noticias?start=1140" target="_blank" rel="noopener">Prensa Senado</a> sobre la Comisión de IA; <a href="https://apicongresovisible.uniandes.edu.co/uploads/proyecto-ley/14669/1264/25.pdf" target="_blank" rel="noopener">Gaceta 1264 de 2025</a> sobre el PL de Comisión Legal.</p>
+  </div>
+</section>
+
+<section id="mapa">
+  <div class="envoltura">
+    <h2 class="titulo">Caldas, municipio por municipio</h2>
+    <p class="entrada">Toca un municipio para ver qué proyectos de ley lo nombran, o elige un proyecto para ver a qué municipios llega. Los vínculos salen del texto de cada proyecto.</p>
+    <div class="mapa">
+      <div>
+        <p class="filtro-tit">Ver por proyecto</p>
+        <div class="subregiones proyectos" id="por-proyecto" role="group" aria-label="Ver los municipios de un proyecto"></div>
+        <p class="filtro-tit">Ver por subregión</p>
+        <div class="subregiones" id="subregiones" role="group" aria-label="Filtrar por subregión"></div>
+        <div class="lienzo">
+          <svg id="svg-mapa" viewBox="0 0 1000 759" role="group" aria-label="Mapa de los 27 municipios de Caldas"></svg>
+        </div>
+      </div>
+      <aside class="ficha" id="ficha" aria-live="polite"></aside>
+    </div>
+  </div>
+</section>
+
+<section id="agenda">
+  <div class="envoltura">
+    <h2 class="titulo">Agenda legislativa</h2>
+    <p class="entrada">Lo que ya está radicado en el Congreso y lo que se está preparando. Toca un proyecto para ver de qué se trata.</p>
+    <div class="filtros" id="filtros" role="group" aria-label="Filtrar por tema"></div>
+    <ul class="leyes" id="leyes"></ul>
+    <p class="nota-agenda">Varios proyectos se presentan con el senador por Caldas Wilder Escobar.</p>
+  </div>
+</section>
+
+<section id="galeria">
+  <div class="envoltura">
+    <h2 class="titulo">En el Congreso y en Caldas</h2>
+    <p class="entrada">La gestión, en imágenes. Toca una foto para verla en grande.</p>
+    <div class="mosaico" id="mosaico"></div>
+  </div>
+</section>
+<section id="con-la-gente">
+  <div class="envoltura">
+    <h2 class="titulo">Con la gente</h2>
+    <p class="entrada">Recorridos por los municipios de Caldas: visitas tras el sismo, veredas, plazas y conversaciones cara a cara. Toca una foto para verla en grande.</p>
+    <div class="mosaico" id="mosaico-gente"></div>
+  </div>
+</section>
+<dialog id="visor" aria-label="Foto ampliada"><button class="cerrar" type="button">Cerrar</button><img alt=""><p></p></dialog>
+
+<section id="podcast">
+  <div class="envoltura">
+    <h2 class="titulo">Podcast</h2>
+    <p class="entrada">Conversaciones sobre lo que pasa en el Congreso y lo que necesita Caldas, contadas sin tecnicismos.</p>
+    <div class="podcast">
+      <div class="portada">
+        <img src="img/debate.jpg" alt="" loading="lazy">
+        <div class="sobre">
+          <div class="onda" aria-hidden="true"><i style="height:40%"></i><i style="height:75%"></i><i style="height:55%"></i><i style="height:100%"></i><i style="height:65%"></i><i style="height:85%"></i><i style="height:45%"></i><i style="height:70%"></i><i style="height:30%"></i></div>
+          <b>Manuel Correa<br>al aire</b>
+          <span>Desde Caldas, para el Congreso</span>
+        </div>
+      </div>
+      <div>
+        <ul class="episodios" id="episodios"></ul>
+        <div class="plataformas" id="plataformas"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="participa">
+  <div class="envoltura">
+    <h2 class="titulo">Participa</h2>
+    <p class="entrada">Las mejores leyes empiezan en una vereda, una plaza o un salón comunal. Escríbenos, súmate al equipo o recibe las noticias.</p>
+    <div class="participa">
+      <div>
+        <div class="pestanas" role="tablist" aria-label="Formularios">
+          <button role="tab" id="t-buzon" aria-controls="p-buzon" aria-selected="true">Buzón ciudadano</button>
+          <button role="tab" id="t-voluntarios" aria-controls="p-voluntarios" aria-selected="false" tabindex="-1">Súmate a la red</button>
+          <button role="tab" id="t-boletin" aria-controls="p-boletin" aria-selected="false" tabindex="-1">Boletín</button>
+        </div>
+        <form class="panel" id="p-buzon" role="tabpanel" aria-labelledby="t-buzon" data-form="buzon" novalidate>
+          <p class="intro">Una propuesta, una petición o una necesidad de tu municipio. El equipo la lee, la clasifica y te responde al correo.</p>
+          <div class="campos">
+            <div class="campo"><label for="b-nombre">Nombre completo</label><input id="b-nombre" name="nombre" autocomplete="name" required maxlength="120"></div>
+            <div class="campo"><label for="b-municipio">Municipio</label><select id="b-municipio" name="municipio" required></select></div>
+            <div class="campo"><label for="b-correo">Correo electrónico</label><input id="b-correo" name="correo" type="email" autocomplete="email" required maxlength="160"></div>
+            <div class="campo"><label for="b-celular">Celular <span class="opcional">(opcional)</span></label><input id="b-celular" name="celular" type="tel" autocomplete="tel" maxlength="20"></div>
+            <div class="campo"><label for="b-tipo">¿Qué nos envías?</label>
+              <select id="b-tipo" name="tipo" required><option value="">Elige una opción</option><option>Propuesta</option><option>Petición</option><option>Necesidad del municipio</option><option>Queja o denuncia</option></select></div>
+            <div class="campo"><label for="b-tema">Tema</label>
+              <select id="b-tema" name="tema" required><option value="">Elige un tema</option><option>Vías y movilidad</option><option>Reconstrucción tras el sismo</option><option>Educación</option><option>Salud</option><option>Campo y agro</option><option>Ambiente</option><option>Cultura y patrimonio</option><option>Turismo</option><option>Empleo y empresa</option><option>Ciencia, tecnología e innovación</option><option>Seguridad</option><option>Otro</option></select></div>
+            <div class="campo ancho"><label for="b-mensaje">Cuéntanos</label><textarea id="b-mensaje" name="mensaje" required maxlength="3000" placeholder="Qué pasa, a quién afecta y qué propones"></textarea></div>
+            <label class="autoriza"><input type="checkbox" name="autoriza" required> <span>Autorizo el tratamiento de mis datos personales para gestionar esta solicitud, según la <a href="politica-datos.html" target="_blank">política de tratamiento de datos</a> (Ley 1581 de 2012).</span></label>
+          </div>
+          <div class="trampa" aria-hidden="true"><label>No llenar<input name="web" tabindex="-1" autocomplete="off"></label></div>
+          <div class="enviar"><button class="boton" type="submit">Enviar al buzón</button><span class="estado-envio" role="status" aria-live="polite"></span></div>
+        </form>
+
+        <form class="panel" id="p-voluntarios" role="tabpanel" aria-labelledby="t-voluntarios" data-form="voluntarios" hidden novalidate>
+          <p class="intro">Personas que quieren ayudar desde su municipio: organizar encuentros, llevar la voz de su comunidad o aportar lo que saben.</p>
+          <div class="campos">
+            <div class="campo"><label for="v-nombre">Nombre completo</label><input id="v-nombre" name="nombre" autocomplete="name" required maxlength="120"></div>
+            <div class="campo"><label for="v-municipio">Municipio</label><select id="v-municipio" name="municipio" required></select></div>
+            <div class="campo"><label for="v-correo">Correo electrónico</label><input id="v-correo" name="correo" type="email" autocomplete="email" required maxlength="160"></div>
+            <div class="campo"><label for="v-celular">Celular</label><input id="v-celular" name="celular" type="tel" autocomplete="tel" required maxlength="20"></div>
+            <fieldset class="campo ancho"><legend>¿Cómo quieres ayudar?</legend>
+              <div class="opciones">
+                <label><input type="checkbox" name="ayuda" value="Organizar encuentros"> Organizar encuentros</label>
+                <label><input type="checkbox" name="ayuda" value="Líder de barrio o vereda"> Líder de barrio o vereda</label>
+                <label><input type="checkbox" name="ayuda" value="Redes sociales"> Redes sociales</label>
+                <label><input type="checkbox" name="ayuda" value="Aporte técnico o profesional"> Aporte técnico o profesional</label>
+                <label><input type="checkbox" name="ayuda" value="Logística de eventos"> Logística de eventos</label>
+              </div>
+            </fieldset>
+            <div class="campo ancho"><label for="v-mensaje">Algo más que quieras contarnos <span class="opcional">(opcional)</span></label><textarea id="v-mensaje" name="mensaje" maxlength="1500" style="min-height:90px"></textarea></div>
+            <label class="autoriza"><input type="checkbox" name="autoriza" required> <span>Autorizo el tratamiento de mis datos personales para que el equipo me contacte, según la <a href="politica-datos.html" target="_blank">política de tratamiento de datos</a> (Ley 1581 de 2012).</span></label>
+          </div>
+          <div class="trampa" aria-hidden="true"><label>No llenar<input name="web" tabindex="-1" autocomplete="off"></label></div>
+          <div class="enviar"><button class="boton" type="submit">Sumarme a la red</button><span class="estado-envio" role="status" aria-live="polite"></span></div>
+        </form>
+
+        <form class="panel" id="p-boletin" role="tabpanel" aria-labelledby="t-boletin" data-form="boletin" hidden novalidate>
+          <p class="intro">Un correo de vez en cuando con lo que avanzó en el Congreso y lo que viene para Caldas.</p>
+          <div class="campos">
+            <div class="campo"><label for="n-correo">Correo electrónico</label><input id="n-correo" name="correo" type="email" autocomplete="email" required maxlength="160"></div>
+            <div class="campo"><label for="n-municipio">Municipio</label><select id="n-municipio" name="municipio" required></select></div>
+            <label class="autoriza"><input type="checkbox" name="autoriza" required> <span>Autorizo recibir información por correo y el tratamiento de mis datos según la <a href="politica-datos.html" target="_blank">política de tratamiento de datos</a>. Puedo darme de baja cuando quiera.</span></label>
+          </div>
+          <div class="trampa" aria-hidden="true"><label>No llenar<input name="web" tabindex="-1" autocomplete="off"></label></div>
+          <div class="enviar"><button class="boton" type="submit">Suscribirme</button><span class="estado-envio" role="status" aria-live="polite"></span></div>
+        </form>
+      </div>
+      <div class="lateral">
+        <div class="foto-lateral"><img src="img/encuentro.jpg" alt="Manuel Correa con líderes y ciudadanos en el Congreso" loading="lazy"></div>
+        <aside class="cifras-publicas" aria-labelledby="cifras-t">
+          <h3 id="cifras-t">Lo que nos ha llegado</h3>
+          <p>Solo totales. Nunca publicamos nombres, correos ni teléfonos.</p>
+          <dl>
+            <div><dt>Mensajes al buzón</dt><dd id="c-buzon">0</dd></div>
+            <div><dt>Municipios que escriben</dt><dd id="c-municipios">0</dd></div>
+            <div><dt>Personas en la red</dt><dd id="c-voluntarios">0</dd></div>
+          </dl>
+          <small id="c-nota"></small>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="noticias">
+  <div class="envoltura">
+    <h2 class="titulo">Noticias</h2>
+    <p class="entrada">Lo más reciente de la gestión en el Congreso.</p>
+    <ul class="noticias">
+      <li><div class="imagen"><img src="img/rueda-prensa.jpg" alt="" loading="lazy"></div><div class="texto"><time datetime="2026-11-04">4 de noviembre de 2026</time>
+        <a href="https://www.senado.gov.co/index.php/el-senado/noticias/7704-tres-proyectos-para-proteger-la-palma-de-cera-la-cocina-y-la-cultura" target="_blank" rel="noopener">Tres proyectos para proteger la palma de cera, la cocina y la cultura</a>
+        <div class="fuente">Prensa Senado</div></div></li>
+      <li><div class="imagen"><img src="img/comision-primera.jpg" alt="" loading="lazy"></div><div class="texto"><time datetime="2026-10-22">22 de octubre de 2026</time>
+        <a href="https://www.camara.gov.co/manuel-correa-defiende-los-intereses-de-los-notarios-subsidiados-del-pais/" target="_blank" rel="noopener">Manuel Correa defiende los intereses de los notarios subsidiados del país</a>
+        <div class="fuente">Prensa Cámara</div></div></li>
+      <li><div class="imagen"><img src="img/radicacion.jpg" alt="" loading="lazy"></div><div class="texto"><time datetime="2026-09-23">23 de septiembre de 2026</time>
+        <a href="https://www.camara.gov.co/cuatro-proyectos-para-la-recuperacion-y-reactivacion-economica-de-los-territorios/" target="_blank" rel="noopener">Cuatro proyectos para la recuperación y reactivación económica de los territorios</a>
+        <div class="fuente">Prensa Cámara</div></div></li>
+      <li><div class="imagen"><img src="img/plenaria-capitolio.jpg" alt="" loading="lazy"></div><div class="texto"><time datetime="2026-07-27">27 de julio de 2026</time>
+        <a href="https://www.camara.gov.co/desde-el-congreso-manuel-correa-trabajara-para-que-las-regiones-vuelvan-a-ser-prioridad-inicia-su-gestion-por-caldas/" target="_blank" rel="noopener">Manuel Correa trabajará para que las regiones vuelvan a ser prioridad</a>
+        <div class="fuente">Prensa Cámara</div></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="envoltura">
+    <h2 class="titulo">Contacto</h2>
+    <p class="entrada">Para agendas, prensa y organizaciones.</p>
+    <div class="contacto">
+      <div><h3>Correo institucional</h3><p><a href="mailto:manuel.correa@camara.gov.co">manuel.correa@camara.gov.co</a></p></div>
+      <div><h3>Oficina en el Congreso</h3><p>326 B, Edificio Nuevo del Congreso, Bogotá</p></div>
+      <div><h3>Instagram</h3><p><a href="https://www.instagram.com/correamanucobe/" target="_blank" rel="noopener">@correamanucobe</a></p></div>
+      <div><h3>X (Twitter)</h3><p><a href="https://x.com/CorreaManucobe" target="_blank" rel="noopener">@correamanucobe</a></p></div>
+      <div><h3>Facebook</h3><p><a href="https://www.facebook.com/CorreaManucobe/" target="_blank" rel="noopener">@correamanucobe</a></p></div>
+      <div><h3>TikTok</h3><p><a href="https://www.tiktok.com/@manuel.correab" target="_blank" rel="noopener">@manuel.correab</a></p></div>
+      <div><h3>Su partido</h3><p><a href="https://partidoasi.com.co/" target="_blank" rel="noopener">partidoasi.com.co</a></p></div>
+      <div><h3>Perfil oficial</h3><p><a href="https://www.camara.gov.co/manuel-orlando-correa-bedoya/" target="_blank" rel="noopener">camara.gov.co</a></p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="envoltura">
+    <img class="pie-logo" src="img/logo-correa-blanco.png" alt="Manuel Correa, Representante a la Cámara 2026–2030" width="170" height="125">
+    <span class="pie-asi"><a href="https://partidoasi.com.co/" target="_blank" rel="noopener" aria-label="Ir a la página del Partido ASI"><img src="img/logo-asi.png" alt="Partido ASI"></a><span>Manuel Orlando Correa Bedoya<br>Representante a la Cámara por Caldas 2026–2030 · <a href="https://partidoasi.com.co/" target="_blank" rel="noopener">Partido ASI</a></span></span>
+    <span class="redes" style="margin:0"><a class="red" href="https://www.instagram.com/correamanucobe/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg><span>Instagram</span> @correamanucobe</a><a class="red" href="https://x.com/CorreaManucobe" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>X</span> @correamanucobe</a><a class="red" href="https://www.facebook.com/CorreaManucobe/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13.2 20.5v-7h2.3l.4-2.7h-2.7V9.1c0-.8.3-1.3 1.4-1.3h1.4V5.4c-.3 0-1.1-.1-2-.1-2 0-3.3 1.2-3.3 3.4v2.1H8.4v2.7h2.3v7" fill="currentColor"/></svg><span>Facebook</span> @correamanucobe</a><a class="red" href="https://www.tiktok.com/@manuel.correab" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v10.5a3.5 3.5 0 1 1-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14 3c.4 2.6 2.2 4.4 5 4.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>TikTok</span> @manuel.correab</a></span>
+    <span>Límites municipales: DANE, MGN 2018 · <a href="https://www.camara.gov.co/manuel-orlando-correa-bedoya/" target="_blank" rel="noopener">Perfil oficial en la Cámara</a> · <a href="politica-datos.html">Política de tratamiento de datos</a></span>
+  </div>
+</footer>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>
