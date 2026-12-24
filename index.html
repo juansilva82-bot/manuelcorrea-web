@@ -123,6 +123,21 @@ footer .red:hover{background:#fff;color:var(--paramo)}
 
 /* Secciones */
 section{padding:96px 0;scroll-margin-top:68px}
+.hero .lema b{display:block;color:var(--amarillo);font-weight:800;font-size:1.25em}
+#si-sirve{background:var(--paramo);color:#fff}
+#si-sirve .titulo{color:#fff}
+#si-sirve .entrada{color:var(--menta)}
+.ss-marca{margin:0 0 6px;font-weight:800;font-size:1rem;letter-spacing:.12em;color:var(--amarillo)}
+.ss-ejes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.ss-ejes button{all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:10px;width:100%;height:100%;padding:28px 30px;border:3px solid var(--verde);border-radius:var(--r-l);cursor:pointer;transition:border-color .2s,background .2s}
+.ss-ejes button:hover{border-color:var(--amarillo);background:rgba(255,255,255,.04)}
+.ss-ejes button:focus-visible{outline:3px solid var(--amarillo);outline-offset:3px}
+.ss-ejes b{font-size:clamp(1.4rem,2.4vw,1.8rem);line-height:1.15;font-weight:800;color:#fff}
+.ss-ejes b span{color:var(--amarillo)}
+.ss-d{color:var(--menta);font-size:1.02rem;line-height:1.5}
+.ss-ver{margin-top:auto;font-weight:700;color:var(--amarillo);font-size:.95rem}
+@media (max-width:700px){.ss-ejes{grid-template-columns:1fr}}
+
 .titulo{font-variation-settings:"wdth" 115;font-weight:800;font-size:clamp(2.1rem,4.4vw,3.4rem);line-height:1;letter-spacing:-.025em;margin:0 0 14px;color:var(--paramo)}
 .entrada{font-size:1.15rem;color:var(--gris);max-width:60ch;margin:0 0 40px}
 
@@ -195,6 +210,13 @@ section{padding:96px 0;scroll-margin-top:68px}
 .nc-aportes ul{margin:0;padding-left:20px;color:#3A4656}
 .nc-aportes li{margin:6px 0}
 .nc-como{margin-bottom:44px}
+.nc-mundo{margin-bottom:44px}
+.nc-cita{margin:0 0 20px;padding:28px 32px;background:var(--paramo);color:#fff;border-radius:var(--r-l);border-left:8px solid var(--amarillo)}
+.nc-cita p{margin:0;font-size:clamp(1.5rem,3.2vw,2.2rem);font-weight:800;line-height:1.2;color:var(--amarillo)}
+.nc-cita footer{margin:10px 0 0;padding:0;background:none;font-size:.95rem;color:#DCE5F0}
+.nc-mundo-intro{margin:0 0 24px;color:#3A4656;max-width:72ch}
+.nc-mundo .nc-tabla tbody th{font-weight:600}
+.nc-matiz{margin:-24px 0 12px;font-size:.95rem;color:var(--gris);max-width:80ch}
 .nc-docs{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 .descarga.claro{background:#fff;color:var(--paramo);border:1.5px solid var(--paramo)}
 .descarga.claro:hover{background:var(--paramo);color:#fff}
@@ -417,7 +439,7 @@ footer a{color:#fff}
 .collage .colibri-hero{filter:drop-shadow(0 14px 20px rgba(0,0,0,.35))}
 .titulo{text-transform:none}
 .titulo::after{content:"";display:block;width:84px;height:6px;border-radius:6px;margin-top:14px;background:linear-gradient(90deg,var(--amarillo),var(--verde-claro) 50%,var(--verde))}
-#mapa .titulo::before,#podcast .titulo::before{background-image:url(img/colibri-blanco.png);filter:none}
+#mapa .titulo::before,#podcast .titulo::before,#si-sirve .titulo::before{background-image:url(img/colibri-blanco.png);filter:none}
 .menu .cta{background:var(--amarillo);color:var(--paramo)}
 .menu .cta:hover{background:var(--paramo);color:#fff}
 .boton.lleno:hover{background:var(--verde)}
@@ -465,7 +487,7 @@ footer a{color:#fff}
     <div>
       <span class="etiqueta entra"><img src="img/colibri-azul-sm.png" alt="">Representante a la Cámara por Caldas · 2026–2030</span>
       <h1 class="entra" style="animation-delay:.08s">Manuel<br><span>Correa</span></h1>
-      <p class="lema entra" style="animation-delay:.16s">Que las regiones vuelvan a ser prioridad en el Congreso.</p>
+      <p class="lema entra" style="animation-delay:.16s"><b>Política que sí sirve.</b> Leyes con plata, con territorio y con futuro.</p>
       <div class="botones entra" style="animation-delay:.24s">
         <a class="boton lleno" href="#participa">Cuéntanos qué necesita tu municipio</a>
         <a class="boton borde" href="#agenda">Ver la agenda legislativa</a>
@@ -488,6 +510,20 @@ footer a{color:#fff}
     </ul>
   </div>
 </div>
+
+<section id="si-sirve">
+  <div class="envoltura">
+    <p class="ss-marca">SÍ SIRVE</p>
+    <h2 class="titulo">Política que sí sirve</h2>
+    <p class="entrada">Leyes con plata, con territorio y con futuro. Cada proyecto de Manuel responde tres preguntas: ¿sirve?, ¿a quién?, ¿con qué plata?</p>
+    <ul class="ss-ejes">
+      <li><button type="button" data-eje="Sí sirve para el territorio"><b>Sí sirve <span>para el territorio</span></b><span class="ss-d">Convierte el patrimonio de Caldas en empleo, turismo y orgullo: la palma de cera, los paisajes ovejero y minero, la Catedral, los sabores de Colombia.</span><span class="ss-ver">Ver proyectos</span></button></li>
+      <li><button type="button" data-eje="Sí sirve porque se financia"><b>Sí sirve <span>porque se financia</span></b><span class="ss-d">Sus leyes traen la fuente de los recursos: Innovación por Impuestos, la reforma a CoCrea y el Fondo Nacional del Comercio.</span><span class="ss-ver">Ver proyectos</span></button></li>
+      <li><button type="button" data-eje="Sí sirve para el futuro"><b>Sí sirve <span>para el futuro</span></b><span class="ss-d">Diseña las instituciones que el país va a necesitar: el Distrito del Conocimiento, la Agencia de Innovación, el ecosistema digital y las reglas para la inteligencia artificial.</span><span class="ss-ver">Ver proyectos</span></button></li>
+      <li><button type="button" data-eje="Sí sirve a la gente"><b>Sí sirve <span>a la gente</span></b><span class="ss-d">Acompaña a quien más lo necesita: la reconstrucción tras el sismo, las víctimas, las comunidades afro, la Fuerza Pública y las notarías de los municipios pequeños.</span><span class="ss-ver">Ver proyectos</span></button></li>
+    </ul>
+  </div>
+</section>
 
 <section id="quien">
   <div class="envoltura quien">
@@ -658,6 +694,39 @@ footer a{color:#fff}
           <li>Respaldo a instrumentos que Manuel ya impulsa, como Innovación por Impuestos y la Agencia Nacional de Innovación Tecnológica.</li>
         </ul>
       </div>
+    </div>
+
+    <div class="nc-mundo" id="contexto-mundial">
+      <h3 class="nc-sub">El mundo va en la misma dirección</h3>
+      <blockquote class="nc-cita">
+        <p>«Este es un momento urgente para la IA».</p>
+        <footer>Sam Altman, director de OpenAI (creador de ChatGPT), diciembre de 2026</footer>
+      </blockquote>
+      <p class="nc-mundo-intro">En diciembre de 2026 OpenAI le propuso al Congreso y al Gobierno de Estados Unidos crear una agencia federal con un doble mandato: proteger a las personas de los daños graves que puede causar la inteligencia artificial y garantizar que todos tengan acceso a sus beneficios. Según la propuesta, esa agencia podría fijar límites a los sistemas más poderosos, inspeccionar su desarrollo y exigir pruebas de seguridad antes de avanzar, y trabajaría con un organismo internacional de estándares comunes.</p>
+      <div class="nc-porque">
+        <div>
+          <h3>Lo que cambia para Colombia</h3>
+          <p>Colombia no fabrica los modelos más avanzados, pero los usa todos los días: en bancos, hospitales, entidades públicas y en cada celular. Pronto no serán solo chats sino agentes que compran, firman y deciden en nombre de las personas. Por eso nuestro reto es distinto al de Estados Unidos: no se trata de frenar a unos pocos laboratorios, sino de saber quién responde cuando algo falla y de asegurar que los beneficios lleguen también a las regiones.</p>
+        </div>
+        <div>
+          <h3>Lo que Manuel ya propuso</h3>
+          <p>Los principios que hoy se discuten en Washington están en el sistema de leyes de tecnología que Manuel propuso para la legislatura 2026–2030, adaptados a la realidad colombiana. Esta nueva comisión sería el espacio para que el Congreso los estudie con apoyo técnico antes de que la tecnología se adelante.</p>
+        </div>
+      </div>
+      <div class="nc-tabla" role="region" aria-label="Principios de la propuesta de OpenAI y su versión colombiana en las propuestas de Manuel Correa" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Principio de la propuesta en EE. UU.</th><th scope="col">Versión colombiana en las propuestas de Manuel</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Una agencia, porque una ley fija envejece al ritmo de esta tecnología</th><td><b>Agencia Nacional de Innovación Tecnológica</b> y un sandbox en Manizales para probar las reglas antes de llevarlas a todo el país</td></tr>
+            <tr><th scope="row">Doble mandato: proteger a la gente y garantizar acceso a los beneficios</th><td><b>Ley del Ecosistema Digital</b> (niveles de riesgo, explicabilidad y límites al uso de datos) junto con <b>Innovación por Impuestos</b> y el Fondo Colombia Yozma para financiar ciencia y tecnología colombiana</td></tr>
+            <tr><th scope="row">Inspeccionar el desarrollo y exigir pruebas de seguridad antes de avanzar</th><td><b>Ley de agentes de IA:</b> registro nacional, un responsable legal por cada agente, reporte obligatorio de incidentes en 48 horas y capacidad de suspender un agente que se salga de control</td></tr>
+            <tr><th scope="row">Que las personas sigan teniendo el control</th><td>Responsabilidad del operador por todo lo que hacen sus agentes, y un Congreso que decide con ciencia a través de esta comisión</td></tr>
+            <tr><th scope="row">Estándares internacionales comunes</th><td>El Estado colombiano como pionero en adoptar estándares abiertos, con cooperación de Israel y Chile en innovación</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="nc-matiz">La propuesta de OpenAI es para Estados Unidos y tiene críticos, que la ven como una forma de frenar a la competencia. Aquí la citamos como señal de hacia dónde va la discusión en el mundo, no como modelo para copiar: las propuestas de Manuel parten de lo que necesitan Colombia y sus regiones.</p>
+      <p class="fuente">Fuentes: publicación de Sam Altman en X (23 de diciembre de 2026); <a href="https://fedscoop.com/?p=92906" target="_blank" rel="noopener">FedScoop</a> y <a href="https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/" target="_blank" rel="noopener">Government Executive</a> sobre la propuesta de agencia federal.</p>
     </div>
 
     <div class="nc-como">
