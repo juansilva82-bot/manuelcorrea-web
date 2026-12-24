@@ -162,42 +162,42 @@
 
   /* ---------- Agenda legislativa ---------- */
   var LEYES = [
-    {t:"Distrito Especial del Conocimiento, la Sostenibilidad y la Innovación", eje:"Territorio y patrimonio", e:"radicado", f:"18 de agosto de 2026", num:"Proyecto de Acto Legislativo 244 de 2026 Cámara",
+    {t:"Distrito Especial del Conocimiento, la Sostenibilidad y la Innovación", eje:"Sí sirve para el futuro", e:"radicado", f:"18 de agosto de 2026", num:"Proyecto de Acto Legislativo 244 de 2026 Cámara",
      d:"Reforma constitucional que organiza a Manizales como Distrito Especial del Conocimiento, la Sostenibilidad y la Innovación. Los municipios del Área Metropolitana del Centro Sur y otros de Caldas podrán beneficiarse de sus incentivos según la ley que lo reglamente, sin afectar su autonomía.", con:"Con el senador Wilder Escobar.", pdf:"docs/PAL-244-2026-distrito-especial-conocimiento-manizales.pdf", peso:"3,7 MB", pags:20},
-    {t:"Paisaje Cultural Minero de Marmato, Supía y Riosucio", eje:"Territorio y patrimonio", e:"radicado", f:"Septiembre de 2026",
+    {t:"Paisaje Cultural Minero de Marmato, Supía y Riosucio", eje:"Sí sirve para el territorio", e:"radicado", f:"Septiembre de 2026",
      d:"Reconoce la tradición minera de estos municipios como patrimonio histórico y cultural, y abre caminos para la formalización y el fortalecimiento de la pequeña minería."},
-    {t:"Corredor de la Palma de Cera", eje:"Ambiente", e:"radicado", f:"4 de noviembre de 2026", pdf:"docs/PL-palma-de-cera-radicado.pdf", peso:"2,5 MB", pags:14,
+    {t:"Corredor de la Palma de Cera", eje:"Sí sirve para el territorio", e:"radicado", f:"4 de noviembre de 2026", pdf:"docs/PL-palma-de-cera-radicado.pdf", peso:"2,5 MB", pags:14,
      d:"Modifica la Ley 61 de 1985 para que el país identifique y conserve corredores de su árbol nacional. Arranca con un piloto en Salamina, Marulanda y Marquetalia, con centro de interpretación en Salamina y acceso prioritario a obras por impuestos y al Fondo para la Vida y la Biodiversidad.", con:"Con el senador Wilder Escobar."},
-    {t:"Licencias urbanísticas para la reconstrucción", eje:"Reconstrucción", e:"radicado", f:"Septiembre de 2026",
+    {t:"Licencias urbanísticas para la reconstrucción", eje:"Sí sirve a la gente", e:"radicado", f:"Septiembre de 2026",
      d:"Agiliza los trámites de licencias en las zonas afectadas por el sismo de 2026 y plantea exonerar algunos pagos, para que las familias reconstruyan sus viviendas más rápido."},
-    {t:"Reforma a CoCrea: incentivo a la inversión y donación en cultura", eje:"Cultura y economía", e:"radicado", f:"4 de noviembre de 2026",
+    {t:"Reforma a CoCrea: incentivo a la inversión y donación en cultura", eje:"Sí sirve porque se financia", e:"radicado", f:"4 de noviembre de 2026",
      d:"Modifica el artículo 180 de la Ley 1955 de 2019 (modificado por el artículo 27 de la Ley 2277 de 2022) para fortalecer el incentivo tributario a la inversión y donación en proyectos culturales.", con:"Con el senador Wilder Escobar.", pdf:"docs/PL-incentivo-inversion-donacion-cultura-radicado.pdf", peso:"1,4 MB", pags:25},
-    {t:"Sabores de Colombia", eje:"Cultura y economía", e:"radicado", f:"4 de noviembre de 2026",
+    {t:"Sabores de Colombia", eje:"Sí sirve para el territorio", e:"radicado", f:"4 de noviembre de 2026",
      d:"Fortalece la gastronomía colombiana y la oferta frutícola como patrimonio cultural y motor de desarrollo. Crea la Estrategia Nacional Sabores de Colombia y el Programa Nacional Colombia, País de las Frutas, con énfasis en las comunidades campesinas; adopta la línea ¿A qué sabe Colombia? e institucionaliza la Gran Feria y Congreso Nacional de los Sabores de Colombia.", con:"Con el senador Wilder Escobar.", pdf:"docs/PL-sabores-de-colombia-radicado.pdf", peso:"3,0 MB", pags:32},
-    {t:"Fondo Nacional del Comercio (FONACOMER)", eje:"Cultura y economía", e:"prep",
+    {t:"Fondo Nacional del Comercio (FONACOMER)", eje:"Sí sirve porque se financia", e:"prep",
      d:"Crea un fondo para fortalecer el comercio, financiado con un incentivo tributario a los aportes de las empresas.", con:"Con el senador Wilder Escobar."},
-    {t:"Notariado subsidiado en el Presupuesto 2027", eje:"Cultura y economía", e:"gestion", f:"Octubre de 2026",
+    {t:"Notariado subsidiado en el Presupuesto 2027", eje:"Sí sirve a la gente", e:"gestion", f:"Octubre de 2026",
      d:"Proposición para incluir en la Ley de Presupuesto 2027 un artículo que garantice la sostenibilidad de las notarías subsidiadas de los municipios pequeños."},
-    {t:"Innovación por Impuestos", eje:"Innovación y tecnología", e:"prep",
+    {t:"Innovación por Impuestos", eje:"Sí sirve porque se financia", e:"prep",
      d:"Un mecanismo tipo obras por impuestos: las empresas pagan parte de su impuesto de renta con aportes directos al Fondo Francisco José de Caldas para ciencia y tecnología."},
-    {t:"Agencia Nacional de Innovación Tecnológica y Fondo Colombia Yozma", eje:"Innovación y tecnología", e:"prep",
+    {t:"Agencia Nacional de Innovación Tecnológica y Fondo Colombia Yozma", eje:"Sí sirve para el futuro", e:"prep",
      d:"Una agencia y un fondo de capital de riesgo inspirados en Israel y Chile, en el que el Estado invierte junto con fondos privados para que crezcan empresas de base tecnológica."},
-    {t:"Ley del Ecosistema Digital Nacional", eje:"Innovación y tecnología", e:"prep",
+    {t:"Ley del Ecosistema Digital Nacional", eje:"Sí sirve para el futuro", e:"prep",
      d:"Reglas claras para la inteligencia artificial, los datos, las plataformas y la ciberseguridad, con un espacio de pruebas regulatorio en Manizales."},
-    {t:"Ley de Interoperabilidad y Agentes de Inteligencia Artificial", eje:"Innovación y tecnología", e:"prep",
+    {t:"Ley de Interoperabilidad y Agentes de Inteligencia Artificial", eje:"Sí sirve para el futuro", e:"prep",
      d:"Marco para que los agentes de IA operen en Colombia con identificación, responsable legal, registro nacional y reporte de incidentes."},
-    {t:"Distritos Territoriales de Innovación e Infraestructura Digital", eje:"Innovación y tecnología", e:"prep",
+    {t:"Distritos Territoriales de Innovación e Infraestructura Digital", eje:"Sí sirve para el futuro", e:"prep",
      d:"Reconocimiento a los territorios que se organizan para la innovación y la infraestructura digital, empezando por el Distrito del Conocimiento de Manizales."},
-    {t:"Comisión bicameral de tecnologías emergentes", eje:"Innovación y tecnología", e:"prep",
+    {t:"Comisión bicameral de tecnologías emergentes", eje:"Sí sirve para el futuro", e:"prep",
      d:"Una comisión accidental de Senado y Cámara para temas como neurotecnología, semiconductores, biotecnología, tecnología espacial y ciberseguridad, con enfoque territorial."},
-    {t:"Paisaje Cultural Ovejero de Marulanda", eje:"Territorio y patrimonio", e:"prep",
+    {t:"Paisaje Cultural Ovejero de Marulanda", eje:"Sí sirve para el territorio", e:"prep",
      d:"Declara bien de interés cultural la tradición ovejera de Marulanda, en el marco de los 150 años del municipio y los 90 de su Cooperativa Ovina en 2027."},
-    {t:"Centenario de la Catedral Basílica de Manizales", eje:"Territorio y patrimonio", e:"prep",
+    {t:"Centenario de la Catedral Basílica de Manizales", eje:"Sí sirve para el territorio", e:"prep",
      d:"Propone que la Nación aporte recursos para la recuperación y el reforzamiento de la Catedral, patrimonio de los colombianos, de cara a su centenario en 2028."}
   ];
   var NOMBRE_ESTADO = {radicado:"Radicado", prep:"En preparación", gestion:"Gestión"};
   document.getElementById("n-radicados").textContent = LEYES.filter(function(l){return l.e==="radicado";}).length;
-  var ejes = ["Todos"].concat(LEYES.map(function(l){return l.eje;}).filter(function(v,i,a){return a.indexOf(v)===i;}));
+  var ejes = ["Todos","Sí sirve para el territorio","Sí sirve porque se financia","Sí sirve para el futuro","Sí sirve a la gente"];
   var filtros = document.getElementById("filtros"), lista = document.getElementById("leyes");
   ejes.forEach(function(e, i){
     var b = document.createElement("button"); b.type="button"; b.textContent = e; b.setAttribute("aria-pressed", i===0 ? "true" : "false");
@@ -237,6 +237,13 @@
     li.scrollIntoView({block:"center"}); li.querySelector("button").focus({preventScroll:true});
   }
   pintar("Todos");
+  document.querySelectorAll("#si-sirve [data-eje]").forEach(function(c){
+    c.addEventListener("click", function(){
+      var b = Array.prototype.filter.call(filtros.querySelectorAll("button"), function(x){ return x.textContent === c.dataset.eje; })[0];
+      if (b) b.click();
+      document.getElementById("agenda").scrollIntoView();
+    });
+  });
 
   /* ---------- Galería ---------- */
   var FOTOS = [
