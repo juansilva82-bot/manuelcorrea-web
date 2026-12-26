@@ -178,15 +178,15 @@
      d:"Crea un fondo para fortalecer el comercio, financiado con un incentivo tributario a los aportes de las empresas.", con:"Con el senador Wilder Escobar."},
     {t:"Notariado subsidiado en el Presupuesto 2027", eje:"Sí sirve a la gente", e:"gestion", f:"Octubre de 2026",
      d:"Proposición para incluir en la Ley de Presupuesto 2027 un artículo que garantice la sostenibilidad de las notarías subsidiadas de los municipios pequeños."},
-    {t:"Innovación por Impuestos", eje:"Sí sirve porque se financia", e:"prep",
+    {t:"Innovación por Impuestos", ficha:"ficha-1-ixi", eje:"Sí sirve porque se financia", e:"prep",
      d:"Un mecanismo tipo obras por impuestos: las empresas pagan parte de su impuesto de renta con aportes directos al Fondo Francisco José de Caldas para ciencia y tecnología."},
-    {t:"Agencia Nacional de Innovación y Fondo Colombia Yozma", eje:"Sí sirve para el futuro", e:"prep",
+    {t:"Agencia Nacional de Innovación y Fondo Colombia Yozma", ficha:"ficha-2-agencia", eje:"Sí sirve para el futuro", e:"prep",
      d:"Una agencia y un fondo de capital de riesgo inspirados en Israel y Chile: el Estado invierte junto con fondos privados para que crezcan empresas de base tecnológica. Tendría líneas propias para centros de productividad, centros de desarrollo tecnológico y parques científicos, tecnológicos y de innovación."},
-    {t:"Ley del Ecosistema Digital Nacional", eje:"Sí sirve para el futuro", e:"prep",
+    {t:"Ley del Ecosistema Digital Nacional", ficha:"ficha-3-ecosistema-digital", eje:"Sí sirve para el futuro", e:"prep",
      d:"Reglas claras para la inteligencia artificial, los datos, las plataformas y la ciberseguridad, con un espacio de pruebas regulatorio en Manizales."},
-    {t:"Ley de Interoperabilidad y Agentes de Inteligencia Artificial", eje:"Sí sirve para el futuro", e:"prep",
+    {t:"Ley de Interoperabilidad y Agentes de Inteligencia Artificial", ficha:"ficha-4-agentes-ia", eje:"Sí sirve para el futuro", e:"prep",
      d:"Marco para que los agentes de IA operen en Colombia con identificación, responsable legal, registro nacional y reporte de incidentes."},
-    {t:"Distritos Territoriales de Innovación e Infraestructura Digital", eje:"Sí sirve para el futuro", e:"prep",
+    {t:"Distritos Territoriales de Innovación e Infraestructura Digital", ficha:"ficha-5-dtiid", eje:"Sí sirve para el futuro", e:"prep",
      d:"Reconocimiento a los territorios que se organizan para la innovación y la infraestructura digital, empezando por el Distrito del Conocimiento de Manizales."},
     {t:"Comisión bicameral de tecnologías emergentes", eje:"Sí sirve para el futuro", e:"prep",
      d:"Una comisión accidental de Senado y Cámara para temas como neurotecnología, semiconductores, biotecnología, tecnología espacial y ciberseguridad, con enfoque territorial."},
@@ -211,7 +211,7 @@
       li.innerHTML = '<button type="button" aria-expanded="false" aria-controls="'+id+'"><span><h3>'+esc(l.t)+'</h3><span class="eje">'+esc(l.eje)+(l.f? " · "+esc(l.f):"")+'</span></span>'+
         '<span class="estado '+l.e+'">'+NOMBRE_ESTADO[l.e]+(l.pdf? ' · PDF':'')+'</span><span class="mas" aria-hidden="true">+</span></button>'+
         '<div class="detalle" id="'+id+'">'+(l.num? '<p class="con"><strong>'+esc(l.num)+'</strong></p>':'')+'<p>'+esc(l.d)+'</p>'+(l.con? '<p class="con">'+esc(l.con)+'</p>':'')+
-        munisDe(l.t)+(l.pdf? '<a class="descarga" href="'+l.pdf+'" download>Descargar el proyecto radicado (PDF, '+l.pags+' págs., '+l.peso+')</a> <a class="ver-pdf" href="'+l.pdf+'" target="_blank" rel="noopener">Verlo en el navegador</a>':'')+'</div>';
+        munisDe(l.t)+(l.pdf? '<a class="descarga" href="'+l.pdf+'" download>Descargar el proyecto radicado (PDF, '+l.pags+' págs., '+l.peso+')</a> <a class="ver-pdf" href="'+l.pdf+'" target="_blank" rel="noopener">Verlo en el navegador</a>':'')+(l.ficha? '<a class="descarga" href="docs/Sistema-Innovacion-'+l.ficha+'.pdf" download>Descargar la ficha del proyecto (PDF)</a> <a class="ver-pdf" href="sistema-innovacion.html#f'+l.ficha.charAt(6)+'">Leerla en línea</a>':'')+'</div>';
       var b = li.querySelector("button");
       b.addEventListener("click", function(){ var ab = li.hasAttribute("open"); if (ab) li.removeAttribute("open"); else li.setAttribute("open",""); b.setAttribute("aria-expanded", String(!ab)); });
       lista.appendChild(li);

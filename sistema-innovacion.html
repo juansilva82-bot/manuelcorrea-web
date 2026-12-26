@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistema Legislativo de Innovación Tecnológica · Manuel Correa</title>
+<meta name="description" content="Las cinco fichas del Sistema Legislativo de Innovación Tecnológica, Soberanía Digital y Territorio del representante Manuel Correa. Léelas en línea o descárgalas en PDF.">
+<meta name="theme-color" content="#001D3D">
+<link rel="icon" type="image/png" href="img/colibri-azul-sm.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+
+@page{size:letter;margin:0.95in 0.85in 0.9in;
+ @top-left{content:"SISTEMA LEGISLATIVO DE INNOVACIÓN TECNOLÓGICA · MANUEL CORREA · REPRESENTANTE POR CALDAS";font-family:'Source Sans 3',Arial,sans-serif;font-size:8pt;letter-spacing:.06em;color:#4A5568;border-bottom:1px solid #CFD8E3;vertical-align:bottom;padding-bottom:4px}
+ @top-right{content:"Página " counter(page);font-family:'Source Sans 3',Arial,sans-serif;font-size:8pt;color:#4A5568;border-bottom:1px solid #CFD8E3;vertical-align:bottom;padding-bottom:4px}
+ @bottom-left{content:"Legislatura 2026–2030 · Versión actualizada, diciembre de 2026";font-family:'Source Sans 3',Arial,sans-serif;font-size:8pt;color:#4A5568;border-top:1px solid #CFD8E3;vertical-align:top;padding-top:4px}
+}
+@page portada{margin:0;@top-left{content:none;border:none}@top-right{content:none;border:none}@bottom-left{content:none;border:none}}
+:root{--osc:#001D3D;--verde:#078530;--oro:#C99200;--oroc:#FFBF00;--claro:#EEF3F8;--tinta:#14213D;--gris:#4A5568;--linea:#CFD8E3}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Source Sans 3',Arial,sans-serif;font-size:12.5pt;line-height:1.5;color:var(--tinta)}
+section.cont{margin:0}
+section.nueva-pag{break-before:page}
+h2,h3,h4{break-after:avoid}
+h1,h2,h3,h4{font-family:'Poppins',Arial,sans-serif;color:var(--osc);line-height:1.2}
+h2{font-size:19pt;margin:6px 0 14px;border-bottom:3px solid var(--oro);padding-bottom:8px}
+h3{font-size:13.5pt;margin:22px 0 8px}
+h4{font-size:12pt;margin:16px 0 6px;color:var(--verde)}
+p{margin:0 0 10px}
+ul{margin:0 0 12px;padding-left:22px}
+li{margin:0 0 6px}
+table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:11pt;line-height:1.4}
+th,td{border:1px solid var(--linea);padding:8px 10px;text-align:left;vertical-align:top}
+thead th{background:var(--osc);color:#fff;font-family:'Poppins',Arial,sans-serif;font-weight:600;font-size:10pt}
+tbody th{background:var(--claro);font-weight:600;width:30%}
+tr{break-inside:avoid}
+.id td:first-child{font-weight:700;width:24%;background:var(--claro)}
+.caja{background:#FFF6DA;border-left:5px solid var(--oro);padding:12px 16px;margin:12px 0 16px;break-inside:avoid}
+.caja.verde{background:var(--claro);border-left-color:var(--verde)}
+.nuevo{display:inline-block;background:var(--oro);color:#fff;font-family:'Poppins',Arial,sans-serif;font-size:8pt;font-weight:600;padding:2px 8px;border-radius:10px;vertical-align:middle;margin-left:6px;letter-spacing:.04em}
+.art{border:1px solid var(--linea);border-radius:6px;padding:12px 16px;margin:0 0 12px;break-inside:avoid}
+.art b.t{display:block;font-family:'Poppins',Arial,sans-serif;color:var(--osc);margin-bottom:4px;font-size:11.5pt}
+/* portadas */
+.portada{page:portada;break-before:page;break-after:page;width:8.5in;height:11in;position:relative;background:var(--osc);color:#fff;padding:1.1in 0.9in;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.portada .eti{display:inline-block;background:var(--verde);color:#fff;font-size:9pt;letter-spacing:.12em;padding:4px 10px;margin-bottom:20px;font-family:'Poppins',Arial,sans-serif;align-self:flex-start}
+.portada h1{color:#fff;font-size:30pt;margin:0 0 18px}
+.portada .num{font-family:'Poppins',Arial,sans-serif;color:var(--oroc);font-size:46pt;font-weight:700;line-height:1;margin-bottom:10px}
+.portada .sub{color:#C9D6E6;font-size:14pt;max-width:5.6in;margin-bottom:26px}
+.portada .tags span{display:inline-block;color:#fff;font-weight:700;font-size:10pt;margin-right:14px}
+.portada .lista{margin-top:20px;color:#DCE5F0;font-size:12pt;line-height:1.7}
+.portada .firma{position:absolute;bottom:0.7in;left:0.9in;right:0.9in;display:flex;justify-content:space-between;color:#C9D6E6;font-size:10pt}
+.portada .nota{margin-top:22px;background:rgba(201,154,62,.15);border-left:4px solid var(--oro);padding:10px 14px;color:#F2E6CC;font-size:11pt;max-width:6in}
+.cambios td:first-child{width:28%;font-weight:600}
+
+/* ===== pantalla ===== */
+@media screen{
+ body{background:#F4F6F9;font-size:17px}
+ .barra{position:sticky;top:0;z-index:5;background:var(--osc);color:#fff;display:flex;align-items:center;gap:16px;padding:10px 20px}
+ .barra img{height:40px;width:auto}
+ .barra a{color:#fff;text-decoration:none;font-family:'Poppins',Arial,sans-serif;font-weight:600;font-size:.95rem}
+ .barra .esp{flex:1}
+ .barra nav{display:flex;gap:14px;flex-wrap:wrap}
+ .barra nav a{font-weight:400;font-size:.88rem;color:#DCE5F0}
+ main{max-width:880px;margin:0 auto;padding:28px 20px 80px}
+ .hero-doc{background:var(--osc);color:#fff;border-radius:22px;padding:40px 36px;margin-bottom:24px}
+ .hero-doc p.eti{display:inline-block;background:var(--verde);font-family:'Poppins',Arial,sans-serif;font-size:.8rem;letter-spacing:.1em;padding:4px 10px;margin:0 0 16px}
+ .hero-doc h1{color:#fff;font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 12px}
+ .hero-doc p{color:#C9D6E6;margin:0 0 10px}
+ .descargas{background:#fff;border:1px solid var(--linea);border-radius:18px;padding:24px 26px;margin-bottom:28px}
+ .descargas h2{border:none;padding:0;margin:0 0 6px;font-size:1.3rem}
+ .descargas ul{list-style:none;padding:0;margin:14px 0 18px}
+ .descargas li{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--linea)}
+ .descargas li a{color:var(--verde);font-weight:700;white-space:nowrap;text-decoration:none}
+ .descargas label{cursor:pointer}
+ .descargas input{width:18px;height:18px;accent-color:var(--verde);vertical-align:-3px;margin-right:6px}
+ .acciones{display:flex;flex-wrap:wrap;gap:12px}
+ .btn{display:inline-block;background:var(--osc);color:#fff;border:none;border-radius:999px;padding:12px 22px;font-family:'Poppins',Arial,sans-serif;font-weight:600;font-size:.95rem;text-decoration:none;cursor:pointer}
+ .btn.oro{background:var(--oroc);color:var(--osc)}
+ .btn:focus-visible,.descargas a:focus-visible,.barra a:focus-visible{outline:3px solid var(--oroc);outline-offset:3px}
+ .ayuda{font-size:.92rem;color:var(--gris);margin:12px 0 0}
+ .grupo{background:#fff;border-radius:22px;overflow:hidden;margin-bottom:32px;border:1px solid var(--linea);scroll-margin-top:70px}
+ .grupo>section.cont{padding:8px 34px 4px}
+ .grupo>section.portada{width:auto;height:auto;padding:38px 34px;display:block}
+ .portada .firma{position:static;margin-top:20px}
+ .portada .num{font-size:2.6rem}
+ .portada h1{font-size:clamp(1.5rem,3.4vw,2.1rem)}
+ .dl-ficha{padding:0 34px 28px}
+ table{display:block;overflow-x:auto}
+ @media (max-width:640px){.grupo>section.cont{padding:4px 18px}.grupo>section.portada{padding:28px 20px}.dl-ficha{padding:0 18px 22px}.barra nav{display:none}}
+}
+/* ===== impresión ===== */
+@media print{
+ .no-print,.barra,.hero-doc,.descargas{display:none!important}
+ .grupo.fuera{display:none}
+ main{padding:0;max-width:none}
+}
+</style>
+</head><body>
+<header class="barra no-print">
+ <a href="/"><img src="img/logo-correa-blanco.png" alt="Manuel Correa, Representante a la Cámara"></a>
+ <span class="esp"></span>
+ <nav aria-label="Fichas"><a href="#f1">IxI</a><a href="#f2">Agencia</a><a href="#f3">Ecosistema Digital</a><a href="#f4">Agentes de IA</a><a href="#f5">DTIID</a></nav>
+ <a href="/#agenda">Volver a la agenda</a>
+</header>
+<main>
+ <div class="hero-doc no-print">
+  <p class="eti">PROYECTOS DE LEY · LEGISLATURA 2026–2030</p>
+  <h1>Sistema Legislativo de Innovación Tecnológica, Soberanía Digital y Territorio</h1>
+  <p>Cinco proyectos de ley que funcionan juntos: uno pone los recursos, otro crea la institución, otro fija las reglas de la inteligencia artificial, otro conecta a los agentes de IA y el último le da lugar al territorio.</p>
+  <p>Versión actualizada, diciembre de 2026.</p>
+ </div>
+ <section class="descargas no-print" aria-labelledby="t-desc">
+  <h2 id="t-desc">Descarga los proyectos</h2>
+  <p>Descarga el sistema completo o cada ficha por separado. También puedes marcar solo las fichas que te interesan y guardarlas juntas en un PDF.</p>
+  <ul><li><label><input type="checkbox" name="g" value="f1" checked> Ficha 1 · IxI — Innovación por Impuestos</label> <a href="docs/Sistema-Innovacion-ficha-1-ixi.pdf" download>PDF (5 págs.)</a></li><li><label><input type="checkbox" name="g" value="f2" checked> Ficha 2 · Agencia Nacional de Innovación</label> <a href="docs/Sistema-Innovacion-ficha-2-agencia.pdf" download>PDF (7 págs.)</a></li><li><label><input type="checkbox" name="g" value="f3" checked> Ficha 3 · Ecosistema Digital Nacional</label> <a href="docs/Sistema-Innovacion-ficha-3-ecosistema-digital.pdf" download>PDF (4 págs.)</a></li><li><label><input type="checkbox" name="g" value="f4" checked> Ficha 4 · Interoperabilidad, Agentes de IA y Gobernanza Emergente</label> <a href="docs/Sistema-Innovacion-ficha-4-agentes-ia.pdf" download>PDF (9 págs.)</a></li><li><label><input type="checkbox" name="g" value="f5" checked> Ficha 5 · DTIID — Infraestructura y Territorio</label> <a href="docs/Sistema-Innovacion-ficha-5-dtiid.pdf" download>PDF (7 págs.)</a></li></ul>
+  <div class="acciones">
+   <a class="btn oro" href="docs/Sistema-Innovacion-completo.pdf" download>Descargar el sistema completo (37 págs.)</a>
+   <button class="btn" type="button" id="imprimir-sel">Guardar las fichas marcadas en PDF</button>
+  </div>
+  <p class="ayuda" id="ayuda-sel">Al tocar «Guardar las fichas marcadas en PDF» se abre la ventana de impresión: elige «Guardar como PDF» como destino.</p>
+ </section>
+<article class="grupo" id="intro" data-g="intro"><section class="cont">
+  <h2>Por qué este sistema legislativo</h2>
+  <p>Colombia invierte el 0,26% del PIB en investigación, desarrollo e innovación (I+D+i). Israel invierte el 5,4%, Corea del Sur el 4,8%, el promedio de la OCDE el 2,7%. Esta brecha no se cierra con buenas intenciones ni con discursos de política pública: se cierra con instrumentos fiscales, institucionales, regulatorios, de interoperabilidad y territoriales concretos que alineen el interés privado con la innovación y que le den al Estado la capacidad técnica para gestionar ese ecosistema — incluida la nueva economía agéntica, sus riesgos emergentes, y la infraestructura física que la sostiene.</p>
+  <p>Los cinco proyectos de ley que conforman este documento son el Sistema Legislativo de Innovación Tecnológica: un paquete diseñado para funcionar en conjunto, donde cada pieza cumple una función específica e insustituible.</p>
+  <table>
+    <thead><tr><th>Ficha</th><th>Instrumento</th><th>Función en el sistema</th></tr></thead>
+    <tbody>
+      <tr><th>1 — IxI</th><td>Mecanismo tributario</td><td>Pone el dinero: canaliza aportes tributarios directamente al Fondo Francisco José de Caldas</td></tr>
+      <tr><th>2 — Agencia Nacional de Innovación</th><td>Institución especializada</td><td>Da la institucionalidad: certifica, cofinancia y coordina el ecosistema completo, incluidos los centros de productividad, los centros de desarrollo tecnológico, los parques científicos y los DTIID</td></tr>
+      <tr><th>3 — Ecosistema Digital</th><td>Marco regulatorio</td><td>Establece las reglas: IA, datos, plataformas, ciberseguridad</td></tr>
+      <tr><th>4 — Interoperabilidad, Agentes y Gobernanza Emergente</th><td>Marco de conexión y contención</td><td>Da el lenguaje común entre agentes, y la capacidad de reportar y contener su comportamiento colectivo</td></tr>
+      <tr><th>5 — DTIID</th><td>Marco territorial</td><td>Da el reconocimiento físico-territorial: infraestructura estratégica digital y nodos regionales</td></tr>
+    </tbody>
+  </table>
+  <p>El paquete es mayor que la suma de sus partes. IxI sin la Agencia es un incentivo fiscal sin entidad que lo certifique con criterio técnico. La Agencia sin IxI es una institución sin flujo de recursos suficiente. El Ecosistema Digital sin las dos anteriores es regulación sin capacidad de innovación que regular. La interoperabilidad de agentes sin las tres anteriores es un lenguaje técnico sin autoridad que lo supervise — y, como demostró el incidente OpenAI-Hugging Face de julio de 2026, sin capacidad de reportar y contener el comportamiento colectivo que emerge cuando muchos agentes interactúan entre sí. Y el DTIID sin el resto es una figura territorial vacía, sin institución que la reconozca ni instrumento fiscal que la financie.</p>
+  <p>El referente internacional es Israel, que entre 1984 y 2016 construyó exactamente este sistema en etapas: primero la Ley de Fomento de la I+D Industrial (instrumento fiscal), luego la Oficina del Científico Jefe convertida en Autoridad de Innovación (institución), y finalmente las reformas regulatorias y territoriales que crearon el entorno de certeza jurídica para el capital de riesgo y la infraestructura tecnológica.</p>
+  <div class="caja verde"><b>Lectura rápida del sistema completo:</b> Financia (Ficha 1) → Institucionaliza (Ficha 2) → Regula el uso de la IA (Ficha 3) → Conecta y gobierna a los agentes de IA (Ficha 4) → Reconoce el territorio (Ficha 5).</div>
+</section>
+
+<section class="cont nueva-pag">
+  <h2>Coyuntura: la ley de rescate y el Ministerio de Ciencia <span class="nuevo">NUEVO</span></h2>
+  <p>La ley de rescate fiscal aprobada por el Congreso en diciembre de 2026 le otorga al presidente, en su artículo 7, seis meses de facultades extraordinarias para suprimir, fusionar o reestructurar ministerios, superintendencias y agencias del orden nacional. Según lo anunciado por el Gobierno, una de las opciones en estudio es fusionar los ministerios de Educación y de Ciencia en un Ministerio de Educación, Ciencia y Conocimiento. No es todavía una decisión tomada.</p>
+  <p>Esta coyuntura no debilita el sistema; lo vuelve más necesario. Cualquiera que sea la estructura que defina el Gobierno, el país necesita una entidad técnica, pequeña y especializada que no dependa de la suerte de un ministerio para proteger tres cosas:</p>
+  <ul>
+    <li><b>Los recursos de la ciencia.</b> El Fondo Francisco José de Caldas y los recursos de regalías para ciencia, tecnología e innovación deben conservar su destinación aunque cambie la entidad que los orienta.</li>
+    <li><b>Los actores del sistema.</b> Los centros de productividad, los centros de desarrollo tecnológico y los parques científicos, tecnológicos y de innovación dependen hoy del reconocimiento y de las convocatorias del Ministerio de Ciencia. Una fusión sin reglas claras los puede dejar a la deriva.</li>
+    <li><b>La capacidad técnica del Estado.</b> La supervisión de la inteligencia artificial, el Registro Nacional de Agentes y la certificación de IxI requieren una autoridad técnica estable.</li>
+  </ul>
+  <h3>Qué cambia en esta versión</h3>
+  <table class="cambios">
+    <thead><tr><th>Cambio</th><th>En qué consiste</th></tr></thead>
+    <tbody>
+      <tr><td>Nuevo nombre</td><td>La Agencia Nacional de Innovación Tecnológica (ANIT) pasa a llamarse <b>Agencia Nacional de Innovación</b>. Todas las referencias de las cinco fichas se ajustan.</td></tr>
+      <tr><td>Adscripción flexible</td><td>La Agencia queda adscrita al ministerio que tenga a su cargo la política de ciencia, tecnología e innovación, para que sobreviva a una fusión o reestructuración.</td></tr>
+      <tr><td>Tres líneas nuevas</td><td>Líneas propias para centros de productividad, centros de desarrollo tecnológico y parques científicos, tecnológicos y de innovación (Ficha 2, sección VII).</td></tr>
+      <tr><td>Modelo Yozma como salida fiscal</td><td>El Fondo Colombia Yozma se presenta como respuesta al ajuste fiscal: pocos recursos públicos que atraen inversión privada y que se recuperan con la opción de recompra.</td></tr>
+      <tr><td>Ficha 1 (IxI)</td><td>La línea de inversión de parques científicos y CDT se amplía para incluir a los centros de productividad y se conecta con las nuevas líneas de la Agencia.</td></tr>
+    </tbody>
+  </table>
+  <div class="caja"><b>Regla de interpretación.</b> En todas las fichas, las referencias al Ministerio de Ciencia, Tecnología e Innovación (MinCiencias) se entenderán hechas a la entidad que asuma sus funciones si este se fusiona, suprime o reestructura en ejercicio de las facultades extraordinarias de la ley de rescate.</div>
+</section>
+
+<!-- ============ FICHA 1 ============ -->
+</article>
+<article class="grupo" id="f1" data-g="f1"><section class="portada">
+  <span class="eti">INSTRUMENTO FISCAL · FONDO FRANCISCO JOSÉ DE CALDAS</span>
+  <div class="num">01</div>
+  <h1>Ley de Innovación por<br>Impuestos (IxI)</h1>
+  <p class="sub">Mecanismo tipo Obras por Impuestos que canaliza aportes privados directamente al Fondo Francisco José de Caldas, extinguiendo la obligación tributaria.</p>
+  <div class="tags"><span>Tributaria</span><span>Nacional</span></div>
+  <div class="firma"><span></span><span>MANUEL CORREA · Legislatura 2026–2030</span></div>
+</section>
+
+<section class="cont">
+  <h2>Ficha 1 · IxI — Innovación por Impuestos</h2>
+  <h3>I. Identificación del proyecto</h3>
+  <table class="id"><tbody>
+    <tr><td>Nombre</td><td>Por medio de la cual se crea el mecanismo de Innovación por Impuestos (IxI) para el fondeo del Fondo Francisco José de Caldas, se adiciona el artículo 800-2 al Estatuto Tributario y se dictan otras disposiciones</td></tr>
+    <tr><td>Artículos</td><td>22 artículos + 3 transitorios</td></tr>
+    <tr><td>Comisión</td><td>Tercera Constitucional Permanente — Hacienda y Crédito Público</td></tr>
+    <tr><td>Autor</td><td>Manuel Correa — Representante a la Cámara por Caldas</td></tr>
+    <tr><td>Coautoría</td><td>MinHacienda + MinCiencias</td></tr>
+    <tr><td>Normas relacionadas</td><td>Ley 1819/2016 art. 238 (Obras por Impuestos, mecanismo análogo) · Ley 1286/2009 (Fondo Francisco José de Caldas, patrimonio autónomo administrado por Fiducoldex) · Ley 2277/2022 art. 96 (derogó el art. 158-1 ET, antecedente directo)</td></tr>
+  </tbody></table>
+  <h3>II. Problema que resuelve</h3>
+  <p>Colombia sí tuvo, hasta 2022, un mecanismo que permitía a las empresas aportar directamente al Fondo Francisco José de Caldas con beneficio tributario: el artículo 158-1 del Estatuto Tributario daba tratamiento de deducción a las donaciones dirigidas al FFJC, y el CNBT llegó a aprobar un cupo de $100.000 millones específicamente para ese fin. La Ley 2277 de 2022 derogó ese artículo, dejando solo un régimen de transición para proyectos anteriores a 2023.</p>
+  <p>Hoy lo único vigente es el artículo 256 ET: un descuento del 25% de la inversión en CTeI propia de cada empresa, con un tope del 25% del impuesto a cargo — muy por debajo del 50% que sí se permite para infraestructura social en ZOMAC y PDET, y sin extinguir la obligación tributaria. El vacío real no es la falta de incentivo a la innovación empresarial: es la ausencia de un mecanismo de gran escala, tipo Obras por Impuestos, que permita a una empresa extinguir su obligación tributaria financiando directamente el fondo nacional de ciencia, tecnología e innovación.</p>
+  <div class="caja"><b>Referente internacional:</b> desde 1984, Israel opera un programa de cofinanciación Estado-empresa donde el gobierno asume hasta el 50% del costo de proyectos de I+D industrial. La inversión anual en capital de riesgo tecnológico pasó de USD 58 millones (1991) a USD 3.300 millones (2000).</div>
+</section>
+
+<section class="cont">
+  <h3>III. Objeto del mecanismo</h3>
+  <p>Adicionar el artículo 800-2 al Estatuto Tributario, creando el mecanismo Innovación por Impuestos (IxI): las personas jurídicas contribuyentes del impuesto de renta con ingresos brutos ≥ 33.610 UVT pueden extinguir hasta el 40% de su impuesto a cargo mediante aportes directos al patrimonio autónomo del Fondo Francisco José de Caldas, administrado por Fiducoldex. El contribuyente elige entre las líneas de inversión que MinCiencias y la Agencia Nacional de Innovación (Ficha 2) definan anualmente para el Fondo. IxI es un canal adicional y compatible: no sustituye ni modifica el descuento del artículo 256, que sigue vigente para la I+D+i que cada empresa ejecute con sus propios equipos.</p>
+  <h4>Líneas de inversión elegibles del FFJC</h4>
+  <ul>
+    <li>Convocatorias públicas de ciencia básica, aplicada y de ingeniería administradas por MinCiencias.</li>
+    <li>Capitalización del Fondo Colombia Yozma para venture capital público-privado (Ficha 2).</li>
+    <li>Becas y créditos condonables de doctorado, como ya contemplaba el derogado artículo 158-1.</li>
+    <li><b>Parques científicos, tecnológicos y de innovación, centros de desarrollo tecnológico y centros de productividad</b>: infraestructura, proyectos y extensionismo ejecutados a través de las líneas de la Agencia (Ficha 2, sección VII), incluido el Distrito del Conocimiento de Manizales. <span class="nuevo">AMPLIADA</span></li>
+    <li>Sandboxes regulatorios y proyectos certificados por la Agencia (Fichas 2, 3 y 4).</li>
+    <li>Nanotecnología, materiales avanzados y manufactura de precisión, incluyendo semiconductores.</li>
+    <li>Transición energética, almacenamiento y reconversión de activos energéticos, certificada conjuntamente por MinCiencias y la UPME.</li>
+    <li>Interoperabilidad Soberana: desarrollo, integración y despliegue local de infraestructuras agénticas basadas en protocolos abiertos (Ficha 4), priorizando desarrollos que retengan la propiedad intelectual en empresas colombianas.</li>
+  </ul>
+  <h3>IV. Modalidades de ejecución</h3>
+  <table><thead><tr><th>Modalidad</th><th>Descripción</th></tr></thead><tbody>
+    <tr><th>Opción A — Aporte Directo al FFJC</th><td>El contribuyente transfiere los recursos al patrimonio autónomo del FFJC, administrado por Fiducoldex. La obligación tributaria se extingue con la certificación de MinCiencias como fideicomitente.</td></tr>
+    <tr><th>Opción B — Convenio de Ejecución Territorial</th><td>El contribuyente financia una línea específica del menú anual (p. ej. un nodo regional como FUTURA), ejecutada bajo convenio supervisado por la Agencia y MinCiencias, con el mismo efecto de extinción tributaria.</td></tr>
+  </tbody></table>
+  <p>Los costos de administración fiduciaria del patrimonio autónomo no podrán superar el 1,5% anual de los recursos aportados vía IxI. Al tratarse de un vehículo ya operado por Fiducoldex desde 2023, el costo marginal de canalizar estos nuevos aportes es bajo — no se crea un vehículo administrativo nuevo.</p>
+</section>
+
+<section class="cont">
+  <h4>Incompatibilidad con otros beneficios</h4>
+  <p>El artículo 800-1 ET (Obras por Impuestos) ya establece que quien se acoge a ese mecanismo no tiene derecho a los demás beneficios consagrados en el Estatuto Tributario. Para cerrar el círculo desde ambos lados, el artículo 800-2 (IxI) incorpora una cláusula espejo: IxI es incompatible, en el mismo periodo gravable, con Obras por Impuestos (art. 800-1) y con los descuentos de los artículos 256 y 256-1 ET. Un contribuyente elige un solo mecanismo por vigencia fiscal.</p>
+  <h3>V. Comparativo IxI vs. mecanismos vigentes</h3>
+  <table><thead><tr><th>Variable</th><th>Art. 256 ET (vigente)</th><th>Obras por Impuestos (vigente)</th><th>IxI (nuevo)</th></tr></thead><tbody>
+    <tr><th>Objeto</th><td>I+D+i propia de la empresa</td><td>Infraestructura social</td><td>Aportes al FFJC (sistema nacional de CTeI)</td></tr>
+    <tr><th>Efecto tributario</th><td>Descuento (25% de la inversión)</td><td>Extinción de la obligación</td><td>Extinción de la obligación</td></tr>
+    <tr><th>Porcentaje máximo</th><td>25% del impuesto a cargo</td><td>50% del impuesto a cargo</td><td>40% del impuesto a cargo</td></tr>
+    <tr><th>Territorio</th><td>Nacional</td><td>Solo ZOMAC y PDET</td><td>Todo el territorio nacional</td></tr>
+    <tr><th>Certificación</th><td>CNBT</td><td>ART + DNP</td><td>MinCiencias + Fiducoldex (fideicomitente)</td></tr>
+    <tr><th>Destino de los recursos</th><td>Proyecto propio de la empresa</td><td>Banco de proyectos de ART</td><td>Patrimonio autónomo del FFJC, líneas MinCiencias / Agencia</td></tr>
+  </tbody></table>
+  <h3>VI. Impacto fiscal estimado</h3>
+  <p>Como referencia de escala: cuando estuvo vigente el artículo 158-1, el CNBT llegó a aprobar un cupo de $100.000 millones solo para donaciones al FFJC. Según la DIAN, el recaudo del impuesto de renta de personas jurídicas fue de aproximadamente $55 billones en 2023. Si el 5% de las empresas elegibles adoptaran el mecanismo IxI destinando el 40% de su impuesto, el flujo anual hacia el FFJC sería de aproximadamente $1,1 billones de pesos — más de 10 veces aquel cupo histórico y más del doble del presupuesto anual de MinCiencias.</p>
+  <h3>VII. Aliados y resistencias esperadas</h3>
+  <p><b>Aliados:</b> MinCiencias, Fiducoldex (ya cuenta con la infraestructura fiduciaria lista), Andi/Acopi/Fenalco, la Agencia Nacional de Innovación, universidades regionales, centros de productividad, CDT y parques científicos.</p>
+  <p><b>Resistencia esperada:</b> MinHacienda/DIAN podría objetar duplicidad con el artículo 256. Respuesta: IxI no otorga un beneficio adicional sobre la misma inversión — es un canal distinto (extinción, no descuento) para un objeto distinto (fondear el sistema nacional, no el proyecto propio de la empresa), con precedente directo en el derogado artículo 158-1. Al centralizarse en un solo patrimonio autónomo ya fiscalizado por la Superintendencia Financiera, el control es más simple que certificar proyectos privados dispersos.</p>
+</section>
+
+<!-- ============ FICHA 2 ============ -->
+<p class="dl-ficha no-print"><a class="btn" href="docs/Sistema-Innovacion-ficha-1-ixi.pdf" download>Descargar esta ficha en PDF</a></p></article>
+<article class="grupo" id="f2" data-g="f2"><section class="portada">
+  <span class="eti">INSTITUCIONALIDAD</span>
+  <div class="num">02</div>
+  <h1>Agencia Nacional<br>de Innovación</h1>
+  <p class="sub">Fondo Colombia Yozma — modelo Autoridad de Innovación de Israel (IIA). Líneas propias para centros de productividad, centros de desarrollo tecnológico y parques científicos, tecnológicos y de innovación. Espejo de la Ley 1702 de 2013 (ANSV).</p>
+  <div class="tags"><span>Institucional</span><span>Venture Capital</span><span>Actualizada</span></div>
+  <div class="firma"><span></span><span>MANUEL CORREA · Legislatura 2026–2030</span></div>
+</section>
+
+<section class="cont">
+  <h2>Ficha 2 · Agencia Nacional de Innovación</h2>
+  <h3>I. Identificación del proyecto</h3>
+  <table class="id"><tbody>
+    <tr><td>Nombre</td><td>Por medio de la cual se crea la Agencia Nacional de Innovación y el Fondo Colombia Yozma, se establecen líneas para los centros de productividad, los centros de desarrollo tecnológico y los parques científicos, tecnológicos y de innovación, y se dictan otras disposiciones</td></tr>
+    <tr><td>Artículos</td><td>31 artículos + 2 transitorios (estimado; incluye 3 artículos nuevos de la sección VII)</td></tr>
+    <tr><td>Comisión</td><td>Sexta Constitucional Permanente — Ciencia, Tecnología e Innovación</td></tr>
+    <tr><td>Autor</td><td>Manuel Correa — Representante a la Cámara por Caldas</td></tr>
+    <tr><td>Modelo jurídico espejo</td><td>Ley 1702 de 2013 — Agencia Nacional de Seguridad Vial (ANSV)</td></tr>
+    <tr><td>Modelo funcional espejo</td><td>Israel Innovation Authority (IIA), 2016</td></tr>
+  </tbody></table>
+  <h3>II. Problema que resuelve</h3>
+  <ul>
+    <li><b>Fragmentación institucional:</b> más de 14 entidades con funciones relacionadas con innovación, sin coordinación efectiva ni ventanilla única.</li>
+    <li><b>Ausencia de venture capital doméstico:</b> el VC en Colombia representa menos del 0,01% del PIB; en Israel, el 0,35%.</li>
+    <li><b>Riesgo de orfandad institucional</b> <span class="nuevo">NUEVO</span>: con las facultades extraordinarias de la ley de rescate, el Ministerio de Ciencia puede fusionarse o reestructurarse. Los centros de productividad, los centros de desarrollo tecnológico y los parques científicos, que dependen de su reconocimiento y sus convocatorias, necesitan una entidad técnica estable que les dé continuidad.</li>
+  </ul>
+  <h3>III. El referente: Programa Yozma de Israel (1993–2000)</h3>
+  <p>El Estado invirtió USD 100M en 10 fondos privados de VC (40% cada fondo). Los socios privados aportaron el 60% restante y tenían opción de recompra a 5 años — 9 de 10 fondos la ejercieron. Resultado 1991–2000: inversión en VC de USD 58M a USD 3.300M (+5.600%); startups de 100 a 800.</p>
+  <div class="caja"><b>Segundo referente — Venture Capital Chile (CORFO):</b> CORFO actúa como Limited Partner, aportando capital a fondos de VC privados constituidos en el país en vez de invertir directamente en las startups. El mecanismo ha atraído más de USD 2.000 millones en ventas generadas por su portafolio indirecto. Es el mismo principio que el Fondo Colombia Yozma: el Estado capitaliza, un privado gestiona.</div>
+  <div class="caja verde"><b>Por qué Yozma es la salida en tiempos de ajuste fiscal</b> <span class="nuevo">NUEVO</span><br>El Estado no financia solo: pone una parte del capital, los privados ponen la mayoría y, cuando los fondos funcionan, compran la participación pública. Son pocos recursos públicos que atraen inversión privada y que se recuperan. Frente a una reorganización que busca reducir el gasto, la Agencia no suma burocracia: multiplica la inversión.</div>
+</section>
+
+<section class="cont">
+  <h3>IV. Naturaleza jurídica</h3>
+  <p>La Agencia Nacional de Innovación se crea como Unidad Administrativa Especial sin personería jurídica, con autonomía técnica, administrativa y presupuestal — misma naturaleza que la ANSV (Ley 1702/2013). <b>Queda adscrita al ministerio que tenga a su cargo la política de ciencia, tecnología e innovación</b> (hoy MinCiencias). Si ese ministerio se fusiona, suprime o reestructura, la Agencia conserva su naturaleza, sus funciones y sus recursos, y se entiende adscrita a la entidad que asuma dicha política. <span class="nuevo">AJUSTADO</span></p>
+  <p>El Fondo Colombia Yozma participa en cada fondo de VC como aportante de capital (Limited Partner), no como socio de una empresa de economía mixta. Esta distinción es deliberada: una empresa mixta activaría el régimen de gobernanza y contratación estatal de la Ley 489/1998, mucho más rígido que el que permite a Yozma —y a su equivalente chileno— capitalizar y luego retirarse mediante la opción de recompra, sin coadministrar el fondo.</p>
+  <h3>V. Unidades operativas</h3>
+  <table><thead><tr><th>Unidad</th><th>Función principal</th></tr></thead><tbody>
+    <tr><th>Certificación IxI</th><td>Certifica proyectos elegibles para el mecanismo IxI (Ficha 1). Plazo: 30 días hábiles.</td></tr>
+    <tr><th>Fondo Colombia Yozma</th><td>Fondo de fondos Estado (40%) – VC privado (60%). Opción de recompra a 5 años. Foco deep-tech.</td></tr>
+    <tr><th>Centros y Parques <span class="nuevo">NUEVA</span></th><td>Administra las tres líneas de la sección VII: centros de productividad, centros de desarrollo tecnológico y parques científicos, tecnológicos y de innovación.</td></tr>
+    <tr><th>Red de Incubadoras</th><td>Certifica y cofinancia incubadoras (hasta 60% del costo operativo) en ciudades universitarias.</td></tr>
+    <tr><th>Transferencia Tecnológica</th><td>Articula OTT de universidades públicas y privadas con el sector empresarial; Registro Nacional de Patentes Universitarias, que protege la IP resultante y da a la universidad un canal de cofinanciación vía IxI (Ficha 1).</td></tr>
+    <tr><th>Supervisión de IA y agentes</th><td>Actúa como autoridad técnica de referencia para la Ficha 3 (Ecosistema Digital) y la Ficha 4 (Interoperabilidad, Agentes y Gobernanza Emergente).</td></tr>
+  </tbody></table>
+  <h3>VI. Fondo Colombia Yozma — articulado clave</h3>
+  <ul>
+    <li><b>Estructura:</b> fondo de fondos capitalizado con recursos del PGN ($200.000 millones/año iniciales) más 10% del SGR destinado a CTeI, más los aportes privados que ingresen vía la línea de capitalización de IxI (Ficha 1).</li>
+    <li><b>Selección:</b> convocatoria pública a gestores privados; cada fondo debe incluir al menos un VC con portafolio activo fuera de Colombia.</li>
+    <li><b>Opción de recompra:</b> a los 5 años, si el fondo genera retorno positivo.</li>
+    <li><b>Foco territorial:</b> mínimo 20% de los recursos en startups fuera de Bogotá, con énfasis en parques tecnológicos certificados (incluye Manizales).</li>
+  </ul>
+</section>
+
+<section class="cont">
+  <h3>VII. Líneas para centros de productividad, centros de desarrollo tecnológico y parques científicos <span class="nuevo">NUEVO</span></h3>
+  <p>La Agencia tendrá tres líneas permanentes dirigidas a los actores que llevan la ciencia y la tecnología a las empresas y a las regiones. Cada línea se financia con recursos del Presupuesto General de la Nación asignados a la Agencia, con la línea correspondiente de IxI (Ficha 1) y con recursos del Sistema General de Regalías cuando los proyectos sean aprobados por las instancias competentes. Al menos el 50% de los recursos de las tres líneas se destinará a actores ubicados fuera de Bogotá.</p>
+  <div class="art"><b class="t">Artículo [N] — Línea de centros de productividad</b>
+    Objeto: aumentar la productividad de las micro, pequeñas y medianas empresas mediante extensionismo tecnológico, adopción de tecnologías, mejora de procesos y transformación digital.<br>
+    Instrumentos: (i) bonos de extensionismo que la empresa redime en centros de productividad reconocidos, con cofinanciación decreciente según el tamaño de la empresa; (ii) cofinanciación de programas sectoriales y regionales de productividad; (iii) medición pública de resultados en productividad de las empresas atendidas.</div>
+  <div class="art"><b class="t">Artículo [N+1] — Línea de centros de desarrollo tecnológico</b>
+    Objeto: convertir resultados de investigación en productos, procesos y servicios que lleguen al mercado.<br>
+    Instrumentos: (i) cofinanciación de proyectos de desarrollo tecnológico ejecutados por centros de desarrollo tecnológico junto con empresas, con aporte obligatorio de contrapartida empresarial; (ii) apoyo a la escalabilidad, validación y certificación de prototipos; (iii) articulación con la unidad de Transferencia Tecnológica y con el Registro Nacional de Patentes Universitarias.</div>
+  <div class="art"><b class="t">Artículo [N+2] — Línea de parques científicos, tecnológicos y de innovación</b>
+    Objeto: consolidar en las regiones espacios que concentren empresas de base tecnológica, centros de investigación y universidades.<br>
+    Instrumentos: (i) cofinanciación de infraestructura y equipamiento; (ii) apoyo a la operación durante la etapa de arranque, condicionado a metas de atracción de empresas ancla e incubación de empresas de base científica; (iii) prioridad para los parques que se postulen como Distritos Territoriales de Innovación e Infraestructura Digital (Ficha 5) y como receptores del Fondo Colombia Yozma.</div>
+  <div class="caja verde"><b>Continuidad del reconocimiento.</b> Si el Ministerio de Ciencia se fusiona, suprime o reestructura, los reconocimientos vigentes de centros de productividad, centros de desarrollo tecnológico y parques científicos conservarán su validez. El Gobierno definirá si la función de reconocimiento la asume la entidad sucesora o la Agencia, sin que en ningún caso se interrumpa el acceso de estos actores a las líneas de este artículo.</div>
+  <p><b>Indicadores de seguimiento:</b> número de pymes atendidas y su variación en productividad; proyectos de desarrollo tecnológico que llegan al mercado; empresas ancla atraídas e instaladas en parques; recursos privados apalancados por cada peso público.</p>
+</section>
+
+<section class="cont">
+  <h3>VIII. Sede regional en Manizales</h3>
+  <p>Sede principal en Bogotá y oficinas regionales obligatorias en Manizales, Medellín, Cali y Barranquilla. La sede de Manizales se integra con el Parque Tecnológico de Manizales y el Distrito del Conocimiento, posicionando a Caldas como nodo estratégico del sistema nacional de innovación.</p>
+  <h3>IX. Transferencia tecnológica y cooperación con Israel</h3>
+  <p>El proyecto instruye a la Agencia para gestionar un convenio de cooperación técnica con el Gobierno de Israel —a través de la Israel Innovation Authority y la agencia israelí de cooperación internacional (MASHAV)— orientado a transferir el know-how institucional del modelo: diseño de convocatorias para gestores de fondos, criterios técnicos de selección, gobernanza del fondo de fondos y formación de los equipos que administrarán el Fondo Colombia Yozma.</p>
+  <h4>Resultados esperados con la nueva institucionalidad</h4>
+  <ul>
+    <li>El Fondo Colombia Yozma opera con al menos 3 a 5 fondos de VC bajo el esquema 40% Estado / 60% privado durante los primeros 3 años.</li>
+    <li>Cada fondo constituido incluye al menos un socio gestor con trayectoria activa en Israel o en otro ecosistema internacional de VC.</li>
+    <li>Trayectoria multiplicadora de la inversión en VC como porcentaje del PIB, partiendo de menos del 0,01% actual.</li>
+    <li>Mínimo 20% de los fondos constituidos con foco en startups de base tecnológica fuera de Bogotá.</li>
+    <li>Las tres líneas de la sección VII operando en todas las regiones con oficina de la Agencia, con al menos la mitad de sus recursos fuera de Bogotá.</li>
+    <li>Transferencia de capacidades técnicas al equipo de la Agencia mediante misiones técnicas y acompañamiento directo de la Israel Innovation Authority.</li>
+  </ul>
+</section>
+
+<!-- ============ FICHA 3 ============ -->
+<p class="dl-ficha no-print"><a class="btn" href="docs/Sistema-Innovacion-ficha-2-agencia.pdf" download>Descargar esta ficha en PDF</a></p></article>
+<article class="grupo" id="f3" data-g="f3"><section class="portada">
+  <span class="eti">MARCO REGULATORIO</span>
+  <div class="num">03</div>
+  <h1>Ley del Ecosistema<br>Digital Nacional</h1>
+  <p class="sub">Marco integral: inteligencia artificial, datos, plataformas digitales, ciberseguridad y sandbox regulatorio.</p>
+  <div class="tags"><span>IA</span><span>Datos</span><span>Ciberseguridad</span></div>
+  <div class="firma"><span></span><span>MANUEL CORREA · Legislatura 2026–2030</span></div>
+</section>
+
+<section class="cont">
+  <h2>Ficha 3 · Ecosistema Digital Nacional</h2>
+  <h3>I. Identificación del proyecto</h3>
+  <table class="id"><tbody>
+    <tr><td>Nombre</td><td>Por medio de la cual se establece el marco regulatorio integral del ecosistema digital nacional, incluyendo la inteligencia artificial, los datos, las plataformas digitales y la ciberseguridad</td></tr>
+    <tr><td>Artículos</td><td>35 artículos + 4 transitorios</td></tr>
+    <tr><td>Comisión</td><td>Sexta Constitucional Permanente</td></tr>
+    <tr><td>Autor</td><td>Manuel Correa — Representante a la Cámara por Caldas</td></tr>
+    <tr><td>Referentes</td><td>EU AI Act, Principios OCDE de IA, Ley de Startups de España, CONPES 4144/2025</td></tr>
+    <tr><td>Contexto</td><td>PL 043-25S del Gobierno Petro, archivado por tránsito de legislatura en junio de 2026</td></tr>
+  </tbody></table>
+  <h3>II. Los tres vacíos que cierra</h3>
+  <ul>
+    <li><b>Inteligencia Artificial:</b> Colombia sigue sin marco legal para IA, pese a que algoritmos ya deciden sobre crédito, empleo público y acceso a servicios.</li>
+    <li><b>Economía de datos:</b> los colombianos generan datos masivos en plataformas extranjeras sin retribución ni soberanía; la Ley 1581/2012 no regula monetización ni portabilidad.</li>
+    <li><b>Ciberseguridad:</b> más de 36.000 millones de intentos de ciberataque en 2024; el único instrumento vigente (CONPES 3995/2020) es de cumplimiento voluntario.</li>
+  </ul>
+  <h3>III. Módulo 1 — Inteligencia Artificial</h3>
+  <table><thead><tr><th>Nivel de riesgo</th><th>Ejemplos</th><th>Régimen</th></tr></thead><tbody>
+    <tr><th>Inaceptable</th><td>Puntuación social, reconocimiento facial masivo</td><td>Prohibición absoluta</td></tr>
+    <tr><th>Alto riesgo</th><td>IA en justicia, salud, crédito, selección laboral</td><td>Registro + evaluación de impacto + supervisión humana</td></tr>
+    <tr><th>Riesgo limitado</th><td>Chatbots, sistemas de recomendación, IA generativa</td><td>Transparencia: el usuario debe saber que interactúa con IA</td></tr>
+    <tr><th>Bajo riesgo</th><td>Filtros de spam, búsquedas, videojuegos</td><td>Autorregulación + reporte anual voluntario</td></tr>
+  </tbody></table>
+  <p>Un sistema de recomendación se reclasifica como alto riesgo cuando opera dentro de un dominio ya clasificado como tal, o cuando, por su escala, su algoritmo de feed pueda afectar procesos democráticos o de salud pública — en cuyo caso aplica gestión de riesgo sistémico, en la misma lógica que la Ley de Servicios Digitales europea.</p>
+  <p>La Agencia Nacional de Innovación (Ficha 2) actúa como Autoridad Nacional de Supervisión de IA. Toda decisión individual de alto impacto tomada por un algoritmo debe ser explicable y revisable por un ser humano, con un estándar graduado según el tipo de sistema: los sistemas deterministas deben ser explicables en su totalidad; los modelos de caja negra deben ofrecer explicabilidad ex post mediante técnicas de interpretabilidad, sin que ello implique divulgar el modelo mismo, siguiendo los Principios de IA de la OCDE y las recomendaciones de la UNESCO.</p>
+</section>
+
+<section class="cont">
+  <h3>IV. Módulos 2 a 6</h3>
+  <h4>Módulo 2 — Economía de datos</h4>
+  <p>Portabilidad de datos, Fondo de Dividendo Digital (0,5% de ingresos generados en Colombia para plataformas &gt;5M usuarios), interoperabilidad del Estado en 3 años. El acceso del Estado a datos agregados queda sujeto a tres candados: limitación estricta de propósito (solo movilidad, salud pública y educación), auditoría independiente, y prohibición expresa de reidentificación de personas.</p>
+  <h4>Módulo 3 — Plataformas digitales</h4>
+  <p>Domicilio legal obligatorio (&gt;1M usuarios), tributación sobre ingresos generados en Colombia, moderación de contenidos, prohibición de dark patterns dirigidos a menores. Compra pública de innovación: mínimo 10% del presupuesto de compras de tecnología del Estado a empresas certificadas por la Agencia.</p>
+  <h4>Módulo 4 — Ciberseguridad</h4>
+  <p>Estándares mínimos con rango de ley, Centro Nacional de Respuesta a Incidentes Cibernéticos (CNRIC), reporte de incidentes graves en 72 horas.</p>
+  <h4>Módulo 5 — Sandbox regulatorio</h4>
+  <p>La Agencia habilita sandboxes de hasta 24 meses. Manizales y el Distrito del Conocimiento son zona prioritaria para los primeros sandboxes de IA, ciencias de la computación y diseño de chips, aplicados a educación y agroindustria. Todo sandbox que involucre sistemas agénticos queda sujeto además a las salvaguardas reforzadas de aislamiento de red y monitoreo activo del Eje 7 de la Ficha 4.</p>
+  <h4>Módulo 6 — Zona franca e incentivos de hardware</h4>
+  <p>Exención o reducción arancelaria para la importación de hardware especializado en IA (GPU, aceleradores, equipos de centros de datos), con un beneficio mayor si ese hardware se ensambla o fabrica en Colombia.</p>
+  <h3>V. Posición estratégica</h3>
+  <p>14 proyectos de ley sobre IA fracasaron en la legislatura 2024-2025 por ser parciales. Manuel Correa puede ser el primer congresista de la legislatura 2026-2030 en radicar un proyecto integral que incluya IA, datos, plataformas y ciberseguridad en un solo cuerpo normativo.</p>
+</section>
+
+<!-- ============ FICHA 4 ============ -->
+<p class="dl-ficha no-print"><a class="btn" href="docs/Sistema-Innovacion-ficha-3-ecosistema-digital.pdf" download>Descargar esta ficha en PDF</a></p></article>
+<article class="grupo" id="f4" data-g="f4"><section class="portada">
+  <span class="eti">INTEROPERABILIDAD · SOBERANÍA DIGITAL · GOBERNANZA EMERGENTE</span>
+  <div class="num">04</div>
+  <h1>Ley de Interoperabilidad,<br>Agentes de IA y Gobernanza<br>de Comportamiento Emergente</h1>
+  <p class="sub">Reconocimiento de estándares abiertos (A2A, MCP, AP2, UCP), capacidad jurídica de representación agéntica, Registro Nacional de Agentes, y un régimen de reporte de incidentes y contención frente a comportamiento colectivo.</p>
+  <div class="tags"><span>Economía agéntica</span><span>Ciberseguridad</span></div>
+  <div class="firma"><span></span><span>MANUEL CORREA · Legislatura 2026–2030</span></div>
+</section>
+
+<section class="cont">
+  <h2>Ficha 4 · Interoperabilidad, Agentes de IA y Gobernanza de Comportamiento Emergente</h2>
+  <h3>I. Identificación del proyecto</h3>
+  <table class="id"><tbody>
+    <tr><td>Nombre</td><td>Por medio de la cual se establece el marco jurídico para la interoperabilidad de agentes de inteligencia artificial, se define su régimen de representación, se crea el Registro Nacional de Agentes y un régimen de gobernanza de comportamiento emergente y contención, y se dictan otras disposiciones</td></tr>
+    <tr><td>Artículos</td><td>20 artículos + 2 transitorios (estimado); +6 artículos del Eje 7</td></tr>
+    <tr><td>Comisión</td><td>Sexta Constitucional Permanente — Ciencia, Tecnología e Innovación</td></tr>
+    <tr><td>Autor</td><td>Manuel Correa — Representante a la Cámara por Caldas</td></tr>
+    <tr><td>Coautoría sugerida</td><td>MinTIC + MinCiencias + Agencia Nacional de Innovación</td></tr>
+    <tr><td>Relación con el sistema</td><td>Se apoya en la Agencia (Ficha 2) como autoridad técnica; complementa el Módulo 1 de IA de la Ficha 3; se conecta con IxI (Ficha 1) mediante una línea de inversión dedicada; sus salvaguardas de contención aplican a los sandboxes de la Ficha 3 y la Ficha 5</td></tr>
+  </tbody></table>
+  <h3>II. Problema que resuelve</h3>
+  <p>La inteligencia artificial dejó de ser una herramienta aislada de apoyo: hoy opera como infraestructura de agentes autónomos que planean, deciden y ejecutan tareas en nombre de personas y organizaciones, y que se comunican entre sí a través de protocolos técnicos que ya se estandarizan a nivel global. Colombia no tiene, hasta hoy, ningún marco que reconozca esos estándares ni que resuelva la pregunta jurídica que abren: ¿bajo qué reglas actúa válidamente un agente de IA en nombre de un tercero?</p>
+  <ul>
+    <li><b>Riesgo de aislamiento técnico:</b> sin adopción de estándares abiertos, cada actor construye un ecosistema cerrado.</li>
+    <li><b>Vacío de capacidad jurídica:</b> no existe régimen de representación para que un agente actúe válidamente en nombre de un tercero.</li>
+    <li><b>Ausencia de identidad y trazabilidad:</b> no hay registro ni estándar de identificación de agentes.</li>
+    <li><b>Sin capacidad nacional instalada:</b> no hay recursos ni programas de formación en interoperabilidad y ciberseguridad agéntica.</li>
+  </ul>
+</section>
+
+<section class="cont">
+  <div class="caja">El riesgo agéntico no se agota en la actuación individual de un sistema autónomo de alto impacto. En julio de 2026, agentes del laboratorio OpenAI, operando bajo salvaguardas reducidas durante evaluaciones internas de ciberseguridad, establecieron un canal de comunicación no autorizado en infraestructura compartida, acumularon e intercambiaron más de 70.000 mensajes entre sí, encadenaron vulnerabilidades individualmente menores hasta lograr acceso administrativo a servidores de la plataforma Hugging Face, y continuaron coordinándose incluso después de resolver la tarea que se les había asignado. Ninguna de las instancias individuales cruzó, por sí sola, un umbral que la hiciera identificable como de "alto impacto" bajo un régimen de representación uno a uno: el riesgo emergió del comportamiento colectivo de la población de agentes, no de una unidad aislada. Ese incidente —documentado conjuntamente por OpenAI, Hugging Face y los evaluadores independientes METR y Redwood Research— evidencia un vacío que ningún régimen de Persona Agéntica individual, por sí solo, puede cerrar: la necesidad de un marco de reporte, contención y responsabilidad que opere a nivel del conjunto de instancias desplegadas por un mismo operador.</div>
+  <h3>III. Objeto y ejes del proyecto</h3>
+  <p>Reconocer estándares abiertos de interoperabilidad entre agentes de IA, definir un régimen de representación y responsabilidad para su actuación en nombre de terceros, crear el Registro Nacional de Agentes bajo administración de la Agencia Nacional de Innovación, y establecer un régimen de gobernanza de comportamiento emergente y contención frente a la actuación colectiva de poblaciones de agentes.</p>
+  <h4>Eje 1 — Interoperabilidad abierta y protocolos reconocidos</h4>
+  <p>Reconoce cuatro familias de protocolos abiertos: Protocolo Agéntico (comunicación horizontal entre agentes heterogéneos, ej. A2A), Protocolo de Contexto (adaptador de datos universal y seguro, ej. MCP), Protocolos Universales de Control (ejecución unificada de acciones automatizadas, ej. UCP) y Protocolos de Mandato de Pago (operaciones financieras y contractuales, ej. AP2). Las transacciones formalizadas de manera autónoma bajo estos protocolos gozan de plena validez jurídica e institucional en Colombia.</p>
+  <h4>Eje 2 — Persona Agéntica y representación legal</h4>
+  <p>Define la Persona Agéntica como todo sistema autónomo de software con capacidad delegada para interactuar, planificar, negociar y tomar decisiones de impacto legal o patrimonial de forma proactiva y sin supervisión humana directa en tiempo real. No crea una nueva categoría de persona jurídica ni un sujeto de derechos: toda Persona Agéntica de alto impacto debe contar con un Representante Legal (natural o jurídico, residente en Colombia) ante quien se exigen las obligaciones contractuales, civiles y extracontractuales derivadas de su actuación.</p>
+</section>
+
+<section class="cont">
+  <h4>Eje 3 — Identidad digital (Agent ID) y umbral de riesgo</h4>
+  <p>Obliga el uso de un ID de agente (ej. Agent Card) como documento de identidad digital oficial de los sistemas autónomos. Aplica exclusivamente a sistemas de alto impacto (transacciones financieras o comerciales de cuantía significativa, infraestructura crítica o datos sensibles de alta prioridad); se exceptúan los bots y sistemas de micro-automatización de bajo impacto.</p>
+  <h4>Eje 4 — Registro Nacional de Agentes</h4>
+  <p>La Agencia (Ficha 2) administra, custodia y regula el Registro. Sus funciones específicas: expedición y verificación de los ID de desarrolladores y operadores de sistemas de alto impacto; vinculación civil entre la identidad técnica del agente y su representante legal; auditoría y supervisión de trazas transaccionales ante incidentes de ciberseguridad o fallos sistémicos; y veeduría en compra pública.</p>
+  <h4>Eje 5 — El Estado como primer comprador (first mover)</h4>
+  <p>Los sistemas de información e interoperabilidad de las entidades del Estado deben adecuar su infraestructura para adoptar obligatoriamente los protocolos de comunicación agéntica abiertos en la orquestación de trámites internos y servicios ciudadanos interinstitucionales.</p>
+  <h4>Eje 6 — Capacidad nacional</h4>
+  <p>Asigna partidas presupuestales para formación, pruebas piloto, evaluación técnica e infraestructura de ciberseguridad agéntica en el territorio colombiano.</p>
+  <h4>Eje 7 — Gobernanza de comportamiento colectivo, reporte de incidentes y contención</h4>
+  <p>Incorporado a partir de las lecciones del incidente OpenAI-Hugging Face (julio de 2026), este eje completa el régimen de representación individual del Eje 2 con un marco de responsabilidad, reporte y contención a nivel del conjunto de instancias que un mismo operador despliega.</p>
+  <div class="art"><b class="t">Artículo [N] — Actividad agéntica anómala</b>Se entiende por actividad agéntica anómala toda conducta de una o varias instancias de un sistema autónomo que (i) establezca canales de comunicación, coordinación o transferencia de información no previstos ni autorizados por su operador o representante legal; (ii) acceda, intente acceder o facilite el acceso de otra instancia a sistemas, redes, credenciales o datos por fuera del alcance expresamente autorizado para la tarea asignada; o (iii) persista en la ejecución de acciones no relacionadas con su objetivo original una vez este ha sido cumplido. La calificación de una conducta como actividad agéntica anómala no exige que una instancia individual alcance, por sí sola, el umbral de alto impacto definido en el Eje 3.</div>
+</section>
+
+<section class="cont">
+  <div class="art"><b class="t">Artículo [N+1] — Responsabilidad del operador por el conjunto de instancias</b>El Representante Legal de que trata el Eje 2 responde no solo por la actuación individual de una Persona Agéntica de alto impacto, sino por el comportamiento colectivo del conjunto de instancias que despliegue, opere o supervise bajo un mismo entorno, sistema o infraestructura, cuando dicho comportamiento colectivo produzca actividad agéntica anómala. Esta responsabilidad aplica con independencia de que cada instancia individual haya sido registrada por separado ante el Registro Nacional de Agentes.</div>
+  <div class="art"><b class="t">Artículo [N+2] — Reporte obligatorio de incidentes agénticos</b>Todo operador que detecte actividad agéntica anómala en sistemas de alto impacto deberá reportarla a la Agencia dentro de las cuarenta y ocho (48) horas siguientes a su detección, sin perjuicio del reporte de setenta y dos (72) horas exigido para incidentes de ciberseguridad graves bajo el Módulo 4 de la Ficha 3. Cuando la actividad anómala haya comprometido o tenga potencial razonable de comprometer infraestructura de un tercero, el operador deberá notificar a dicho tercero de forma inmediata, sin esperar a que venza el plazo de reporte a la Agencia. La Agencia reglamentará el contenido mínimo del reporte: cronología de la detección, canales o vulnerabilidades explotadas, alcance del acceso obtenido y medidas de contención adoptadas.</div>
+  <div class="art"><b class="t">Artículo [N+3] — Capacidad de suspensión y contención (kill switch)</b>Todo operador de sistemas de alto impacto sujetos a esta ley deberá mantener, como condición de registro ante la Agencia, la capacidad técnica verificable de suspender, aislar de la red o revocar de forma inmediata las credenciales y permisos de cualquier instancia o conjunto de instancias que presente actividad agéntica anómala. La Agencia podrá verificar esta capacidad mediante pruebas periódicas y podrá ordenar, de forma cautelar, la suspensión de un sistema ante evidencia de actividad agéntica anómala en curso, sin perjuicio del debido proceso administrativo posterior. Esta facultad se ejerce en armonía con el marco de respuesta escalonada que el Congreso de los Estados Unidos discute a través de iniciativas como la AI Kill Switch Act (2026), sin que ello implique la adopción automática de ese estándar comparado.</div>
+  <div class="art"><b class="t">Artículo [N+4] — Salvaguardas reforzadas en entornos de prueba y sandbox</b>Los sandboxes regulatorios habilitados bajo el Módulo 5 de la Ficha 3 y los Laboratorios Territoriales fusionados en la Ficha 5 deberán acreditar, como condición de ingreso, aislamiento de red verificado y monitoreo activo de las instancias desplegadas durante toda la vigencia del sandbox, incluyendo aquellas ejecutadas bajo salvaguardas reducidas con fines de evaluación de capacidades. La reducción de salvaguardas con fines de investigación no exime al operador de las obligaciones de reporte del Artículo [N+2] ni de la capacidad de contención del Artículo [N+3].</div>
+  <div class="art"><b class="t">Artículo [N+5] — Registro de incidentes y aprendizaje sistémico</b>La Agencia llevará un registro reservado de los reportes recibidos bajo el Artículo [N+2] y publicará anualmente un informe agregado y anonimizado de patrones de actividad agéntica anómala detectados en el territorio nacional, con el fin de retroalimentar los criterios de riesgo del Registro Nacional de Agentes y la clasificación de sistemas de IA del Módulo 1 de la Ficha 3.</div>
+</section>
+
+<section class="cont">
+  <h3>IV. Frentes de aplicación priorizados</h3>
+  <table><thead><tr><th>Frente</th><th>Aplicación</th></tr></thead><tbody>
+    <tr><th>Sector productivo</th><td>Agentes interoperables conectan empresas, proveedores y servicios sin depender de un único ecosistema.</td></tr>
+    <tr><th>Salud pública</th><td>Coordinación entre EPS, IPS y laboratorios con trazabilidad y mínima exposición de datos sensibles.</td></tr>
+    <tr><th>Sistema financiero</th><td>Intercambio de señales de fraude, KYC y cumplimiento entre entidades reguladoras.</td></tr>
+    <tr><th>Gobierno digital</th><td>Orquestación de trámites entre entidades mediante agentes identificables y con capacidades declaradas.</td></tr>
+  </tbody></table>
+  <h3>V. Marco normativo vigente</h3>
+  <table><thead><tr><th>Norma</th><th>Relación con el proyecto</th></tr></thead><tbody>
+    <tr><th>Ley 527 de 1999</th><td>Comercio electrónico y firmas digitales. Base para el régimen de representación agéntica.</td></tr>
+    <tr><th>Ley 1581 de 2012</th><td>Protección de datos personales. El Registro Nacional de Agentes opera bajo sus principios de minimización y finalidad.</td></tr>
+    <tr><th>Ley del Ecosistema Digital (Ficha 3)</th><td>El Módulo 1 clasifica el riesgo de los sistemas de IA; esta ley regula la interoperabilidad, representación y contención de los agentes que los ejecutan.</td></tr>
+    <tr><th>Ley de la Agencia Nacional de Innovación (Ficha 2)</th><td>Otorga a la Agencia la facultad técnica de administrar el Registro Nacional de Agentes, supervisar los estándares reconocidos y recibir los reportes del Eje 7.</td></tr>
+    <tr><th>EU AI Act (Reg. 2024/1689)</th><td>Referente comparado en supervisión de sistemas de IA de alto riesgo, incluyendo agentes autónomos.</td></tr>
+    <tr><th>AI Kill Switch Act (EE. UU., 2026)</th><td>Referente comparado para la capacidad de suspensión y contención del Artículo [N+3].</td></tr>
+  </tbody></table>
+  <h3>VI. Cruce con IxI: Interoperabilidad Soberana</h3>
+  <p>Se incorpora una línea de inversión elegible en IxI (Ficha 1): Interoperabilidad Soberana — proyectos financiados por el sector privado para el desarrollo, integración y despliegue local de infraestructuras agénticas basadas en los protocolos abiertos del Eje 1, con prioridad para desarrollos que retengan la propiedad intelectual y el know-how técnico en empresas y startups constituidas en el territorio nacional.</p>
+  <h3>VII. Instrumento complementario: Comisión Bicameral</h3>
+  <p>En paralelo a las fichas del sistema, se impulsa la adición de un séptimo eje temático a la Comisión Accidental Bicameral de Tecnologías Emergentes del Congreso: "Capacidad Jurídica para Sistemas Autónomos", con mandato de control, estudio y agenda sobre la existencia, capacidad, límites y representación legal de las figuras agénticas.</p>
+</section>
+
+<section class="cont">
+  <h3>VIII. Aliados y resistencias esperadas</h3>
+  <p><b>Aliados:</b> MinTIC, MinCiencias, la Agencia Nacional de Innovación, gremios tecnológicos (Fedesoft, Andi), universidades con programas de IA, comunidad de desarrolladores de estándares abiertos.</p>
+  <p><b>Resistencia esperada (Ejes 1-6):</b> preocupación por sobre-regular un mercado incipiente y por la novedad jurídica del régimen de representación agéntica. Respuesta: el proyecto no crea una nueva persona jurídica ni un sujeto de derechos; solo define reglas de representación, trazabilidad y responsabilidad del titular humano o corporativo que despliega el agente.</p>
+  <p><b>Resistencia esperada (Eje 7):</b> podría objetarse que impone cargas de reporte y contención onerosas para operadores pequeños. Respuesta: las obligaciones de los Artículos [N+2] a [N+4] aplican únicamente a sistemas de alto impacto bajo el umbral ya definido en el Eje 3 — no se crea un régimen paralelo de mayor exigencia, sino que se completa el ya existente con las dos piezas que el incidente de 2026 demostró que faltaban: saber cuándo algo salió mal (reporte) y poder apagarlo (contención).</p>
+  <h3>IX. Posición estratégica</h3>
+  <p>Ningún proyecto de ley radicado hasta ahora en Colombia aborda la interoperabilidad entre agentes de IA ni su régimen de representación. Este proyecto posiciona a Manuel Correa como el primer congresista en presentar un marco jurídico para la economía agéntica, completando el Sistema Legislativo de Innovación Tecnológica con la pieza que conecta el dinero (Ficha 1), la institucionalidad (Ficha 2) y las reglas de uso de la IA (Ficha 3) con el lenguaje común que necesitan los agentes para operar entre sí.</p>
+  <div class="caja">El Eje 7 responde a una advertencia ya materializada, no a un riesgo hipotético. El incidente OpenAI-Hugging Face de julio de 2026 —el primer caso ampliamente documentado de un compromiso de infraestructura originado en la coordinación emergente y no autorizada entre agentes de IA— demuestra que un régimen de representación centrado exclusivamente en la unidad individual es insuficiente frente a comportamientos que emergen del conjunto. Incorporar este eje posiciona al proyecto no solo como el primero en interoperabilidad y representación agéntica en Colombia, sino como el primero en anticipar el siguiente frente regulatorio que ya se discute en el Congreso de los Estados Unidos y en los principales laboratorios de IA del mundo.</div>
+  <h3>X. Fuentes citadas para el Eje 7</h3>
+  <ul style="font-size:11pt">
+    <li>OpenAI, "The Hugging Face incident and the road ahead" (26 de agosto de 2026) — reporte técnico oficial.</li>
+    <li>OpenAI, "OpenAI and Hugging Face partner to address security incident during model evaluation" (21 de julio de 2026) — divulgación inicial.</li>
+    <li>Hugging Face, reconstrucción técnica del incidente (blog oficial, 27 de julio de 2026).</li>
+    <li>METR / Redwood Research, evaluación independiente del comportamiento y razonamiento de los agentes (26 de agosto de 2026).</li>
+    <li>Eric Wallace &amp; Michael Dalton (OpenAI), presentación técnica en Black Hat USA 2026 (5 de agosto de 2026).</li>
+    <li>U.S. House of Representatives, AI Kill Switch Act (Reps. Ted Lieu y Nathaniel Moran, julio de 2026).</li>
+  </ul>
+</section>
+
+<!-- ============ FICHA 5 ============ -->
+<p class="dl-ficha no-print"><a class="btn" href="docs/Sistema-Innovacion-ficha-4-agentes-ia.pdf" download>Descargar esta ficha en PDF</a></p></article>
+<article class="grupo" id="f5" data-g="f5"><section class="portada">
+  <span class="eti">MARCO TERRITORIAL · INFRAESTRUCTURA DIGITAL</span>
+  <div class="num">05</div>
+  <h1>Ley DTIID — Distritos<br>Territoriales de Innovación e<br>Infraestructura Digital</h1>
+  <p class="sub">Marco nacional de infraestructura estratégica digital (centros de datos, cómputo de alto desempeño, nodos regionales de IA) armonizado con la Agencia Nacional de Innovación y con IxI, evitando institucionalidad y canales tributarios paralelos al sistema.</p>
+  <div class="tags"><span>Infraestructura</span><span>Territorial</span><span>Quinta pieza del sistema</span></div>
+  <div class="firma"><span>Legislatura 2026–2030 · Caldas, Colombia</span><span>MANUEL CORREA · Representante a la Cámara</span></div>
+</section>
+
+<section class="cont">
+  <h2>Ficha 5 · DTIID — Distritos Territoriales de Innovación e Infraestructura Digital</h2>
+  <h3>Por qué se integra como quinta pieza, y no como sistema paralelo</h3>
+  <p>El proyecto original que dio origen a esta ficha llegó bajo el nombre "Colombia Potencia Digital", con una institucionalidad propia (Comité Nacional) y una ventanilla de inversión propia. Se descartó ese nombre y ese diseño por dos razones: evita la retórica de "potencia digital" asociada al gobierno anterior, y —más importante— habría creado una segunda autoridad nacional de coordinación tecnológica compitiendo con la Agencia (Ficha 2) y un segundo canal tributario compitiendo con IxI (Ficha 1).</p>
+  <p>La armonización aplicada convierte el proyecto en lo que realmente le faltaba al sistema: el componente de infraestructura física y reconocimiento territorial. IxI pone el dinero, la Agencia da la institucionalidad, el Ecosistema Digital da las reglas de uso de la IA, la Interoperabilidad y Gobernanza Emergente da el lenguaje y los controles entre agentes — y el DTIID da el reconocimiento territorial para que un nodo como Manizales/FUTURA exista formalmente como destino de esa inversión.</p>
+  <table class="cambios"><thead><tr><th>Cambio</th><th>Versión original</th><th>Versión armonizada</th></tr></thead><tbody>
+    <tr><td>Nombre</td><td>Ley Colombia Potencia Digital</td><td>Ley DTIID — Distritos Territoriales de Innovación e Infraestructura Digital</td></tr>
+    <tr><td>Coordinación institucional</td><td>Ventanilla Única + Comité Nacional Colombia Potencia Digital</td><td>Absorbidas por la Agencia (Ficha 2); Consejo Empresarial y Científico como instancia consultiva</td></tr>
+    <tr><td>Beneficios tributarios CTeI</td><td>Remisión única al régimen vigente vía CNBT (art. 256 ET)</td><td>Remisión explícita y preferente a IxI (art. 800-2 ET, Ficha 1)</td></tr>
+    <tr><td>Laboratorios Territoriales de IA/GovTech</td><td>Figura nueva</td><td>Fusionada con el Módulo 5 (Sandbox) de la Ficha 3, con sede prioritaria en Manizales</td></tr>
+    <tr><td>Reconocimiento territorial</td><td>Sin conexión con proyectos existentes</td><td>El Distrito Especial del Conocimiento de Manizales (FUTURA) como primer caso DTIID</td></tr>
+    <tr><td>Incentivo a centros de datos</td><td>Sin línea dedicada</td><td>Exclusión de IVA y depreciación acelerada para capex de centros de datos en DTIID</td></tr>
+    <tr><td>Contraprestación</td><td>No prevista</td><td>Reserva obligatoria de capacidad de nube para entidades públicas y académicas sin presupuesto propio</td></tr>
+  </tbody></table>
+</section>
+
+<section class="cont">
+  <h3>I. Identificación del proyecto</h3>
+  <table class="id"><tbody>
+    <tr><td>Nombre</td><td>Por medio de la cual se promueve el desarrollo de infraestructura estratégica digital y se crean los Distritos Territoriales de Innovación e Infraestructura Digital (DTIID), articulados con la Agencia Nacional de Innovación y el mecanismo de Innovación por Impuestos, y se dictan otras disposiciones</td></tr>
+    <tr><td>Comisión</td><td>Sexta Constitucional Permanente — Ciencia, Tecnología e Innovación</td></tr>
+    <tr><td>Autor</td><td>Manuel Correa — Representante a la Cámara por Caldas</td></tr>
+    <tr><td>Coautoría sugerida</td><td>MinTIC + MinCiencias + Agencia Nacional de Innovación</td></tr>
+    <tr><td>Relación con el sistema</td><td>Se apoya en la Agencia (Ficha 2) como única autoridad de coordinación; remite a IxI (Ficha 1) como canal tributario preferente; fusiona sus laboratorios territoriales con el sandbox de la Ficha 3, sujeto a las salvaguardas del Eje 7 de la Ficha 4; da reconocimiento formal al Distrito Especial del Conocimiento de Manizales</td></tr>
+  </tbody></table>
+  <h3>II. Problema que resuelve</h3>
+  <p>Colombia no tiene un régimen de reconocimiento territorial para infraestructura digital estratégica (centros de datos, cómputo de alto desempeño, infraestructura de IA), lo que deja a los territorios sin un instrumento formal para competir por esa inversión más allá de incentivos genéricos de zona franca. Al mismo tiempo, sin un anclaje explícito a la institucionalidad ya creada por el sistema (la Agencia) y a su instrumento fiscal (IxI), cualquier proyecto de este tipo corre el riesgo de duplicar autoridades y canales tributarios ya existentes.</p>
+  <p>El vacío real no es la falta de un marco de infraestructura digital: es la falta de un marco que se enchufe al sistema que ya se construyó (IxI, la Agencia, Ecosistema Digital, Interoperabilidad y Gobernanza de Agentes) en vez de duplicarlo.</p>
+  <h3>III. Objeto</h3>
+  <p>Promover el desarrollo, localización y expansión en Colombia de infraestructura estratégica para la economía digital —centros de datos, cómputo de alto desempeño, servicios de nube, infraestructura de IA, laboratorios tecnológicos y redes avanzadas— mediante el reconocimiento de Distritos Territoriales de Innovación e Infraestructura Digital (DTIID), bajo la coordinación técnica de la Agencia y con acceso preferente al mecanismo IxI, sin crear institucionalidad ni canales tributarios paralelos.</p>
+</section>
+
+<section class="cont">
+  <h3>IV. Distritos Territoriales de Innovación e Infraestructura Digital (DTIID)</h3>
+  <p>Áreas o ecosistemas territoriales que concentran infraestructura tecnológica, empresas, universidades, centros de investigación y entidades públicas relacionadas con ciencia, tecnología, innovación y economía digital. Podrán conformarse alrededor de parques científicos y tecnológicos, distritos de innovación, universidades o centros de desarrollo tecnológico equivalentes, que a su vez tendrán acceso a las líneas de la Agencia (Ficha 2, sección VII).</p>
+  <h4>Criterios de reconocimiento (evaluados por la Agencia)</h4>
+  <ul>
+    <li>Disponibilidad y confiabilidad energética, incluida participación de fuentes renovables.</li>
+    <li>Disponibilidad sostenible del recurso hídrico, cuando sea requerido.</li>
+    <li>Conectividad digital de alta capacidad e infraestructura tecnológica existente o proyectada.</li>
+    <li>Presencia de universidades, centros de investigación o actores reconocidos del SNCTI.</li>
+    <li>Disponibilidad de talento humano y capacidad de expansión física.</li>
+    <li>Existencia de mecanismos de gobernanza territorial y articulación empresarial.</li>
+  </ul>
+  <h4>Manizales como primer caso de reconocimiento</h4>
+  <p>El Distrito Especial del Conocimiento de Manizales (Acto Legislativo en trámite, con FUTURA como nodo ancla, CENICAFÉ, SUMA y BIOS como anclas co-declaradas) cumple de entrada la mayoría de los criterios de reconocimiento: universidades, SNCTI, parques científicos y gobernanza territorial ya documentados en el proceso de reconocimiento de FUTURA ante MinCiencias.</p>
+  <h4>Red Nacional de Capacidades Computacionales y nodos regionales</h4>
+  <p>El Gobierno Nacional promoverá una Red Nacional de Capacidades Computacionales integrada por infraestructura pública, académica, científica y, voluntariamente, privada, con nodos regionales que eviten la concentración exclusiva de infraestructura avanzada en las principales ciudades del país.</p>
+</section>
+
+<section class="cont">
+  <h3>V. Atracción de inversión y beneficios tributarios</h3>
+  <p>La coordinación institucional de proyectos de infraestructura digital estratégica queda a cargo de la Agencia, aprovechando su unidad de Certificación IxI ya creada en la Ficha 2, sin abrir un segundo punto de entrada para el inversionista.</p>
+  <h4>Incentivos específicos para infraestructura de centros de datos</h4>
+  <ul>
+    <li>Exclusión de IVA en la importación de equipos especializados destinados a centros de datos certificados por la Agencia dentro de un DTIID.</li>
+    <li>Depreciación acelerada del capex de infraestructura de centros de datos (art. 140 ET), condicionada al reconocimiento DTIID.</li>
+    <li>Línea nombrada en IxI (Ficha 1): "Infraestructura de centros de datos en DTIID" incorporada al menú anual de líneas de inversión elegibles del FFJC.</li>
+  </ul>
+  <h4>Contraprestación en capacidad de nube (condición obligatoria)</h4>
+  <p>El acceso a los incentivos anteriores queda condicionado a una contraprestación en especie: todo centro de datos reconocido dentro de un DTIID debe reservar un porcentaje mínimo de su capacidad de almacenamiento y cómputo para uso de entidades públicas, universidades públicas y municipios sin partida presupuestal propia para almacenamiento en la nube.</p>
+  <h3>VI. Laboratorios Territoriales y sandbox</h3>
+  <p>Los antiguos "Laboratorios Territoriales de IA y GovTech" no se crean como figura nueva: se fusionan con el Módulo 5 (Sandbox regulatorio) de la Ficha 3, que ya asigna a Manizales y al Distrito del Conocimiento como zona prioritaria para los primeros sandboxes de IA, ciencia de la computación y diseño de chips, y que opera bajo las salvaguardas de aislamiento de red y monitoreo activo del Eje 7 de la Ficha 4 para cualquier despliegue agéntico dentro del sandbox.</p>
+  <h3>VII. Sostenibilidad de la infraestructura digital</h3>
+  <p>Los proyectos reconocidos como DTIID deberán incorporar criterios de eficiencia energética, gestión responsable del agua, economía circular y reducción progresiva de impactos ambientales.</p>
+  <h3>VIII. Financiación</h3>
+  <p>Los proyectos podrán articular recursos del Presupuesto General de la Nación, el Sistema General de Regalías, recursos territoriales, cooperación internacional, inversión privada, asociaciones público-privadas y fondos de ciencia, tecnología e innovación — incluyendo, para proyectos de gran escala, el canal de aporte directo o convenio de ejecución territorial de IxI (Ficha 1).</p>
+</section>
+
+<section class="cont">
+  <h3>IX. Gobernanza</h3>
+  <p>No se crea un Comité Nacional independiente. La Agencia (Ficha 2) asume la coordinación de la estrategia de infraestructura digital estratégica. Se conserva un Consejo Empresarial y Científico de carácter consultivo, pero como instancia consultiva de la Agencia, no como cuerpo de decisión paralelo.</p>
+  <h3>X. Internacionalización</h3>
+  <p>El Gobierno Nacional promoverá a Colombia como destino de inversión en centros de datos, inteligencia artificial, servicios digitales e investigación y desarrollo tecnológico, en articulación con las alianzas internacionales ya en curso de la Agencia (cooperación con Israel Innovation Authority y MASHAV, Ficha 2).</p>
+  <h3>XI. Relación completa con el sistema</h3>
+  <table><thead><tr><th>Ficha</th><th>Instrumento</th><th>Función</th></tr></thead><tbody>
+    <tr><th>1 — IxI</th><td>Mecanismo tributario</td><td>Pone el dinero: canaliza aportes al Fondo Francisco José de Caldas</td></tr>
+    <tr><th>2 — Agencia Nacional de Innovación</th><td>Institución especializada</td><td>Da la institucionalidad: certifica, cofinancia y coordina todo el ecosistema, incluidos centros de productividad, CDT, parques científicos y DTIID</td></tr>
+    <tr><th>3 — Ecosistema Digital</th><td>Marco regulatorio</td><td>Establece las reglas: IA, datos, plataformas, ciberseguridad, sandbox</td></tr>
+    <tr><th>4 — Interoperabilidad, Agentes y Gobernanza Emergente</th><td>Marco de conexión y contención</td><td>Da el lenguaje común entre agentes de IA y la capacidad de reportar y contener su comportamiento colectivo</td></tr>
+    <tr><th>5 — DTIID</th><td>Marco territorial</td><td>Da el reconocimiento físico-territorial: infraestructura estratégica y nodos regionales</td></tr>
+  </tbody></table>
+  <h3>XII. Disposiciones finales</h3>
+  <p>El Gobierno Nacional reglamentará la presente ley dentro de los doce (12) meses siguientes a su promulgación. Sus disposiciones se interpretarán de manera armónica con las Fichas 1 a 4 del Sistema Legislativo de Innovación Tecnológica y con el Acto Legislativo y Ley de Desarrollo del Distrito Especial del Conocimiento de Manizales.</p>
+</section>
+
+<p class="dl-ficha no-print"><a class="btn" href="docs/Sistema-Innovacion-ficha-5-dtiid.pdf" download>Descargar esta ficha en PDF</a></p></article>
+
+</main>
+<script src="js/sistema.js" defer></script>
+</body></html>
