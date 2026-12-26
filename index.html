@@ -218,6 +218,14 @@ section{padding:96px 0;scroll-margin-top:68px}
 .nc-razones li::before{content:counter(r);position:absolute;left:20px;top:16px;font-weight:800;font-size:1.6rem;color:var(--colibri)}
 .nc-razones b{display:block;font-size:1.05rem;margin-bottom:4px;color:var(--tinta)}
 .nc-razones span{font-size:.95rem;color:#3A4656}
+.nc-agencia{border:1.5px solid var(--linea);border-left:6px solid var(--amarillo);border-radius:var(--r-l);padding:22px 26px;margin-bottom:16px}
+.nc-agencia h3{margin:0 0 8px;color:var(--paramo);font-size:1.25rem}
+.nc-agencia>p{margin:0 0 12px;color:#3A4656}
+.nc-agencia ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.nc-agencia li{background:var(--niebla);border-radius:var(--r-m);padding:16px 18px}
+.nc-agencia li b{display:block;color:var(--tinta);margin-bottom:4px}
+.nc-agencia li span{font-size:.94rem;color:#3A4656}
+@media (max-width:800px){.nc-agencia ul{grid-template-columns:1fr}}
 .nc-compromiso{background:var(--paramo);color:#fff;border-radius:var(--r-l);padding:20px 24px;margin-bottom:12px}
 .nc-compromiso p{margin:0;color:#fff}
 .nc-compromiso b{color:var(--amarillo)}
@@ -703,7 +711,7 @@ footer a{color:#fff}
           <li>Una agenda para atraer manufactura de tecnología crítica, ahora que las cadenas globales se relocalizan cerca de sus mercados.</li>
           <li>Seguimiento a las oficinas de transferencia y a las empresas que nacen de las universidades.</li>
           <li>Impulso a la adopción tecnológica de las pymes.</li>
-          <li>Respaldo a instrumentos que Manuel ya impulsa, como Innovación por Impuestos y la Agencia Nacional de Innovación Tecnológica.</li>
+          <li>Respaldo a instrumentos que Manuel ya impulsa, como Innovación por Impuestos y la Agencia Nacional de Innovación.</li>
         </ul>
       </div>
     </div>
@@ -726,8 +734,17 @@ footer a{color:#fff}
         <li><b>El Congreso no puede quedar por fuera</b><span>Durante seis meses la estructura de la ciencia en el país se definirá por decreto. Una comisión accidental le permite al Congreso hacer seguimiento a esos decretos, citar al Gobierno y advertir a tiempo.</span></li>
         <li><b>Hay recursos que cuidar</b><span>Con o sin ministerio, siguen existiendo el Fondo Francisco José de Caldas y los recursos de regalías para ciencia, tecnología e innovación. Hay que vigilar que no se diluyan en la reorganización.</span></li>
         <li><b>La ciencia no debe quedar subordinada</b><span>Dentro de un ministerio más grande, la investigación podría terminar compitiendo con otras prioridades. La comisión puede defender que la innovación y el desarrollo tecnológico conserven funciones y presupuesto propios.</span></li>
-        <li><b>Una salida ya propuesta: el modelo Yozma</b><span>La Agencia Nacional de Innovación Tecnológica que propuso Manuel no sería más burocracia: copia el modelo Yozma de Israel, donde el Estado pone una parte del capital de fondos de inversión en tecnología, los privados ponen el resto y, cuando los fondos funcionan, los privados le compran su parte al Estado. Pocos recursos públicos que atraen mucha inversión privada y que se recuperan. En tiempos de ajuste fiscal, es una forma de que la ciencia no pierda recursos.</span></li>
+        <li><b>Una salida ya propuesta: el modelo Yozma</b><span>La Agencia Nacional de Innovación que propuso Manuel no sería más burocracia: copia el modelo Yozma de Israel, donde el Estado pone una parte del capital de fondos de inversión en tecnología, los privados ponen el resto y, cuando los fondos funcionan, los privados le compran su parte al Estado. Pocos recursos públicos que atraen mucha inversión privada y que se recuperan.</span></li>
       </ol>
+      <div class="nc-agencia">
+        <h3>Agencia Nacional de Innovación: tres líneas claras</h3>
+        <p>Además del fondo tipo Yozma, la agencia tendría líneas propias para los actores que hoy dependen del reconocimiento y los recursos del Ministerio de Ciencia, para que no queden a la deriva con la reorganización:</p>
+        <ul>
+          <li><b>Centros de productividad</b><span>Extensionismo tecnológico para que las pymes adopten tecnología, mejoren procesos y ganen productividad.</span></li>
+          <li><b>Centros de desarrollo tecnológico</b><span>Cofinanciación de proyectos con empresas y transferencia de resultados de investigación al mercado.</span></li>
+          <li><b>Parques científicos, tecnológicos y de innovación</b><span>Infraestructura, atracción de empresas ancla e incubación de empresas de base científica en las regiones, como FUTURA en Caldas.</span></li>
+        </ul>
+      </div>
       <div class="nc-compromiso">
         <p><b>Seguimiento técnico, no oposición.</b> Sea cual sea la estructura que defina el Gobierno, el compromiso es uno: que la ciencia no pierda recursos ni capacidades. Por eso la comisión está abierta a congresistas de todas las bancadas.</p>
       </div>
@@ -755,7 +772,7 @@ footer a{color:#fff}
         <table>
           <thead><tr><th scope="col">Principio de la propuesta en EE. UU.</th><th scope="col">Versión colombiana en las propuestas de Manuel</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Una agencia, porque una ley fija envejece al ritmo de esta tecnología</th><td><b>Agencia Nacional de Innovación Tecnológica</b> y un sandbox en Manizales para probar las reglas antes de llevarlas a todo el país</td></tr>
+            <tr><th scope="row">Una agencia, porque una ley fija envejece al ritmo de esta tecnología</th><td><b>Agencia Nacional de Innovación</b> y un sandbox en Manizales para probar las reglas antes de llevarlas a todo el país</td></tr>
             <tr><th scope="row">Doble mandato: proteger a la gente y garantizar acceso a los beneficios</th><td><b>Ley del Ecosistema Digital</b> (niveles de riesgo, explicabilidad y límites al uso de datos) junto con <b>Innovación por Impuestos</b> y el Fondo Colombia Yozma para financiar ciencia y tecnología colombiana</td></tr>
             <tr><th scope="row">Inspeccionar el desarrollo y exigir pruebas de seguridad antes de avanzar</th><td><b>Ley de agentes de IA:</b> registro nacional, un responsable legal por cada agente, reporte obligatorio de incidentes en 48 horas y capacidad de suspender un agente que se salga de control</td></tr>
             <tr><th scope="row">Que las personas sigan teniendo el control</th><td>Responsabilidad del operador por todo lo que hacen sus agentes, y un Congreso que decide con ciencia a través de esta comisión</td></tr>
