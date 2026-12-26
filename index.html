@@ -211,6 +211,18 @@ section{padding:96px 0;scroll-margin-top:68px}
 .nc-aportes li{margin:6px 0}
 .nc-como{margin-bottom:44px}
 .nc-mundo{margin-bottom:44px}
+.nc-coyuntura{margin:28px 0 44px;padding-top:28px;border-top:3px solid var(--amarillo)}
+.nc-alerta{display:inline-block;margin:0 0 12px;background:var(--rojo);color:#fff;font-weight:700;font-size:.88rem;padding:6px 14px;border-radius:999px}
+.nc-razones{list-style:none;counter-reset:r;margin:0 0 20px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.nc-razones li{counter-increment:r;background:var(--niebla);border-radius:var(--r-m);padding:18px 20px 18px 64px;position:relative}
+.nc-razones li::before{content:counter(r);position:absolute;left:20px;top:16px;font-weight:800;font-size:1.6rem;color:var(--colibri)}
+.nc-razones b{display:block;font-size:1.05rem;margin-bottom:4px;color:var(--tinta)}
+.nc-razones span{font-size:.95rem;color:#3A4656}
+.nc-compromiso{background:var(--paramo);color:#fff;border-radius:var(--r-l);padding:20px 24px;margin-bottom:12px}
+.nc-compromiso p{margin:0;color:#fff}
+.nc-compromiso b{color:var(--amarillo)}
+@media (max-width:700px){.nc-razones{grid-template-columns:1fr}}
+
 .nc-cita{margin:0 0 20px;padding:28px 32px;background:var(--paramo);color:#fff;border-radius:var(--r-l);border-left:8px solid var(--amarillo)}
 .nc-cita p{margin:0;font-size:clamp(1.5rem,3.2vw,2.2rem);font-weight:800;line-height:1.2;color:var(--amarillo)}
 .nc-cita footer{margin:10px 0 0;padding:0;background:none;font-size:.95rem;color:#DCE5F0}
@@ -694,6 +706,32 @@ footer a{color:#fff}
           <li>Respaldo a instrumentos que Manuel ya impulsa, como Innovación por Impuestos y la Agencia Nacional de Innovación Tecnológica.</li>
         </ul>
       </div>
+    </div>
+
+    <div class="nc-coyuntura" id="coyuntura-minciencias">
+      <p class="nc-alerta">Coyuntura · diciembre de 2026</p>
+      <h3 class="nc-sub">La ley de rescate y el futuro del Ministerio de Ciencia</h3>
+      <div class="nc-porque">
+        <div>
+          <h3>Lo que está confirmado</h3>
+          <p>La ley de rescate fiscal aprobada en diciembre no elimina por sí misma el Ministerio de Ciencia. Su artículo 7 le da al presidente seis meses de facultades extraordinarias para suprimir, fusionar o reestructurar ministerios, superintendencias y agencias del orden nacional. Son decisiones que normalmente pasarían por el Congreso y que ahora se tomarán por decreto, a partir de enero de 2027.</p>
+        </div>
+        <div>
+          <h3>Lo que se ha anunciado</h3>
+          <p>Según la prensa, el Gobierno estudia fusionar los ministerios de Educación y de Ciencia en un Ministerio de Educación, Ciencia y Conocimiento. No es una decisión tomada, pero ya hay alertas desde la comunidad científica sobre lo que podría significar para la autonomía de la investigación y su financiación.</p>
+        </div>
+      </div>
+      <h3 class="nc-sub">Por qué la comisión cobra más sentido ahora</h3>
+      <ol class="nc-razones">
+        <li><b>El Congreso no puede quedar por fuera</b><span>Durante seis meses la estructura de la ciencia en el país se definirá por decreto. Una comisión accidental le permite al Congreso hacer seguimiento a esos decretos, citar al Gobierno y advertir a tiempo.</span></li>
+        <li><b>Hay recursos que cuidar</b><span>Con o sin ministerio, siguen existiendo el Fondo Francisco José de Caldas y los recursos de regalías para ciencia, tecnología e innovación. Hay que vigilar que no se diluyan en la reorganización.</span></li>
+        <li><b>La ciencia no debe quedar subordinada</b><span>Dentro de un ministerio más grande, la investigación podría terminar compitiendo con otras prioridades. La comisión puede defender que la innovación y el desarrollo tecnológico conserven funciones y presupuesto propios.</span></li>
+        <li><b>Una salida institucional ya propuesta</b><span>Si el ministerio se fusiona, la Agencia Nacional de Innovación Tecnológica que propuso Manuel puede ser la forma de que esas funciones técnicas no se pierdan.</span></li>
+      </ol>
+      <div class="nc-compromiso">
+        <p><b>Seguimiento técnico, no oposición.</b> Sea cual sea la estructura que defina el Gobierno, el compromiso es uno: que la ciencia no pierda recursos ni capacidades. Por eso la comisión está abierta a congresistas de todas las bancadas.</p>
+      </div>
+      <p class="fuente">Fuentes: <a href="https://abceconomia.co/2026/12/21/facultades-extraordinarias-reforma-estado/" target="_blank" rel="noopener">ABC Economía</a> sobre el artículo 7 de la ley de rescate; <a href="https://diariodelsur.com.co/noticias/gobierno-de-de-la-espriella-propone-unir-educacion-y-ciencia-en-un-solo-ministerio" target="_blank" rel="noopener">Diario del Sur</a> sobre la posible fusión; <a href="https://www.lasillavacia.com/red-de-expertos/red-de-ciencia-e-innovacion/la-fusion-de-minciencias-pone-en-juego-la-autonomia-de-la-ciencia-en-colombia/" target="_blank" rel="noopener">La Silla Vacía, Red de Ciencia e Innovación</a>.</p>
     </div>
 
     <div class="nc-mundo" id="contexto-mundial">
