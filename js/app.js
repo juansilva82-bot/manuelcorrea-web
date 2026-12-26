@@ -403,17 +403,15 @@
     var marcadas = this.querySelectorAll("input:checked").length;
     this.querySelectorAll("input").forEach(function(i){ i.disabled = !i.checked && marcadas >= 3; });
   });
-  function pintarConsulta(c){
-    c = c || {total:0, apoyo:{}, ejes:{}};
-    document.getElementById("nc-total").textContent = (c.total||0).toLocaleString("es-CO");
-    var A = [["Sí","#078530"],["Necesito más información","#FFBF00"],["No","#D2433F"]], tot = c.total || 0;
-    document.getElementById("nc-apoyo").innerHTML = A.map(function(a){ var n = (c.apoyo||{})[a[0]]||0; return tot ? '<i style="width:'+(n*100/tot)+'%;background:'+a[1]+'" title="'+a[0]+': '+n+'"></i>' : ""; }).join("");
-    var ley = document.getElementById("nc-leyenda");
-    if (!ley){ ley = document.createElement("div"); ley.className = "nc-leyenda"; ley.id = "nc-leyenda"; document.getElementById("nc-apoyo").after(ley); }
-    ley.innerHTML = A.map(function(a){ var n = (c.apoyo||{})[a[0]]||0; return '<span style="--c:'+a[1]+'">'+esc(a[0])+': '+(tot ? Math.round(n*100/tot) : 0)+'%</span>'; }).join("");
-    var orden = EJES_C.map(function(e){ return [e, (c.ejes||{})[e]||0]; }).sort(function(x,y){ return y[1]-x[1]; });
-    var max = Math.max(1, orden[0][1]);
-    document.getElementById("nc-barras").innerHTML = orden.map(function(o){ return '<li><div class="fila"><span>'+esc(o[0])+'</span><b>'+o[1]+'</b></div><div class="barra"><i style="width:'+(o[1]*100/max)+'%"></i></div></li>'; }).join("");
+  function pintarOpiniones(){
+    fetch("data/opiniones.json", {cache:"no-cache"}).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
+      if (!d || !d.temas || !d.temas.length) return;
+      document.getElementById("nc-opiniones").innerHTML = '<ul class="nc-temas">' + d.temas.map(function(t){
+        var citas = (t.citas||[]).slice(0,2).map(function(c){ return '<blockquote>«'+esc(c.texto)+'»'+(c.quien? '<footer>'+esc(c.quien)+'</footer>':'')+'</blockquote>'; }).join("");
+        return '<li><b>'+esc(t.tema)+'</b>'+(t.resumen? '<p>'+esc(t.resumen)+'</p>':'')+citas+'</li>';
+      }).join("") + '</ul>';
+      if (d.actualizado) document.getElementById("nc-nota").textContent = "Actualizado el " + d.actualizado + ".";
+    }).catch(function(){});
   }
   function cargarTotales(){
     var nota = document.getElementById("c-nota");
@@ -421,15 +419,12 @@
       var a = leerDemo(), m = {};
       a.forEach(function(r){ if (r.form==="buzon" && r.municipio && r.municipio.indexOf("Otro")!==0) m[r.municipio]=1; });
       pintarTotales({buzon:a.filter(function(r){return r.form==="buzon";}).length, voluntarios:a.filter(function(r){return r.form==="voluntarios";}).length, municipios:Object.keys(m).length});
-      var cs = a.filter(function(r){ return r.form==="consulta"; }), cc = {total:cs.length, apoyo:{}, ejes:{}};
-      cs.forEach(function(r){ cc.apoyo[r.apoyo] = (cc.apoyo[r.apoyo]||0)+1; String(r.ejes||"").split(", ").forEach(function(e){ if (e) cc.ejes[e] = (cc.ejes[e]||0)+1; }); });
-      pintarConsulta(cc); document.getElementById("nc-nota").textContent = "Cifras de demostración: cuentan solo lo enviado desde este navegador.";
       nota.textContent = "Cifras de demostración: cuentan solo lo enviado desde este navegador."; return;
     }
     fetch(URL_HOJA + "?accion=totales").then(function(r){return r.json();})
-      .then(function(t){ if (t && t.ok){ pintarTotales(t); pintarConsulta(t.consulta); document.getElementById("nc-nota").textContent = t.consulta ? "Solo totales. Actualizado " + new Date().toLocaleString("es-CO",{dateStyle:"medium",timeStyle:"short"}) + "." : "Los resultados aparecerán aquí en cuanto se activen."; nota.textContent = "De 27 municipios. Actualizado " + new Date().toLocaleString("es-CO",{dateStyle:"medium",timeStyle:"short"}) + "."; } })
+      .then(function(t){ if (t && t.ok){ pintarTotales(t); nota.textContent = "De 27 municipios. Actualizado " + new Date().toLocaleString("es-CO",{dateStyle:"medium",timeStyle:"short"}) + "."; } })
       .catch(function(){ nota.textContent = "No se pudieron cargar las cifras en este momento."; });
   }
-  pintarConsulta(null);
+  pintarOpiniones();
   cargarTotales();
 })();

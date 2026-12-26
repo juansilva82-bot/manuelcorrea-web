@@ -252,17 +252,14 @@ section{padding:96px 0;scroll-margin-top:68px}
 .nc-resultados{background:var(--paramo);color:#fff;border-radius:var(--r-l);padding:26px;position:sticky;top:90px}
 .nc-resultados h3{color:#fff!important}
 .nc-resultados h4{margin:18px 0 10px;font-size:1rem;color:var(--amarillo)}
-.nc-total{margin:0 0 14px;color:var(--menta)}
-.nc-total b{font-variation-settings:"wdth" 118;font-weight:800;font-size:2.4rem;color:#fff;margin-right:6px}
-.nc-apoyo{display:flex;height:14px;border-radius:999px;overflow:hidden;background:rgba(255,255,255,.12)}
-.nc-apoyo i{display:block;height:100%}
-.nc-leyenda{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:.85rem;color:var(--menta)}
-.nc-leyenda span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--c)}
-.nc-barras{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.nc-barras li{font-size:.86rem}
-.nc-barras .fila{display:flex;justify-content:space-between;gap:8px;margin-bottom:3px}
-.nc-barras .barra{height:8px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden}
-.nc-barras .barra i{display:block;height:100%;background:var(--amarillo);border-radius:999px}
+.nc-intro-op{margin:0 0 16px;color:var(--menta);font-size:.95rem}
+.nc-vacio{margin:0;padding:16px 18px;border:1.5px dashed rgba(255,255,255,.35);border-radius:var(--r-m);color:#DCE5F0}
+.nc-temas{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.nc-temas li{background:rgba(255,255,255,.07);border-left:4px solid var(--amarillo);border-radius:var(--r-m);padding:14px 16px}
+.nc-temas b{display:block;color:#fff;font-size:1rem;margin-bottom:4px}
+.nc-temas p{margin:0;color:#DCE5F0;font-size:.9rem}
+.nc-temas blockquote{margin:10px 0 0;padding:0;font-style:italic;color:var(--menta);font-size:.88rem}
+.nc-temas blockquote footer{font-style:normal;font-size:.78rem;margin-top:3px;color:#A9BCD3;background:none;padding:0}
 .nc-resultados small{display:block;margin-top:16px;color:var(--menta);font-size:.78rem}
 .nc-fuentes{margin-top:24px;font-size:.85rem;color:var(--gris)}
 .com-cta{margin-top:20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;background:#FFF6DA;border:1.5px dashed var(--amarillo);border-radius:var(--r-l);padding:18px 22px}
@@ -801,7 +798,7 @@ footer a{color:#fff}
     <div class="nc-consulta">
       <div>
         <h3>Consulta ciudadana: ¿qué opinas?</h3>
-        <p class="intro">Tus respuestas se suman a los resultados que ves al lado y llegan directo al equipo de Manuel. Toma dos minutos.</p>
+        <p class="intro">Tus respuestas llegan directo al equipo de Manuel, que las lee y las agrupa por tema para publicar lo que propone la gente. Toma dos minutos.</p>
         <form class="panel" id="p-consulta" data-form="consulta" novalidate>
           <fieldset class="campo ancho"><legend>¿Debería crearse esta comisión?</legend>
             <div class="opciones">
@@ -828,18 +825,16 @@ footer a{color:#fff}
             <div class="campo ancho"><label for="k-aporte">Tu aporte <span class="opcional">(opcional)</span></label><textarea id="k-aporte" name="aporte" maxlength="2000" style="min-height:110px" placeholder="¿Qué debería estudiar esta comisión? ¿Qué le falta? ¿A quién debería escuchar?"></textarea></div>
             <div class="campo"><label for="k-nombre">Nombre <span class="opcional">(opcional)</span></label><input id="k-nombre" name="nombre" autocomplete="name" maxlength="120"></div>
             <div class="campo"><label for="k-correo">Correo <span class="opcional">(opcional, para invitarte a las audiencias)</span></label><input id="k-correo" name="correo" type="email" autocomplete="email" maxlength="160"></div>
-            <label class="autoriza"><input type="checkbox" name="autoriza" required> <span>Autorizo el tratamiento de mis datos para esta consulta, según la <a href="politica-datos.html" target="_blank">política de tratamiento de datos</a>. Solo se publican totales.</span></label>
+            <label class="autoriza"><input type="checkbox" name="autoriza" required> <span>Autorizo el tratamiento de mis datos para esta consulta, según la <a href="politica-datos.html" target="_blank">política de tratamiento de datos</a>. Mi aporte puede publicarse sin mi nombre, agrupado con otros por tema.</span></label>
           </div>
           <div class="trampa" aria-hidden="true"><label>No llenar<input name="web" tabindex="-1" autocomplete="off"></label></div>
           <div class="enviar"><button class="boton" type="submit">Enviar mi opinión</button><span class="estado-envio" role="status" aria-live="polite"></span></div>
         </form>
       </div>
       <aside class="nc-resultados" aria-labelledby="nc-res-t">
-        <h3 id="nc-res-t">Así va la consulta</h3>
-        <p class="nc-total"><b id="nc-total">0</b> personas han opinado</p>
-        <div class="nc-apoyo" id="nc-apoyo"></div>
-        <h4>Temas más pedidos</h4>
-        <ol class="nc-barras" id="nc-barras"></ol>
+        <h3 id="nc-res-t">Lo que dice la gente</h3>
+        <p class="nc-intro-op">Leemos cada aporte y lo agrupamos por tema. Aquí publicamos las ideas que se repiten, sin nombres.</p>
+        <div id="nc-opiniones"><p class="nc-vacio">Estamos recibiendo los primeros aportes. Muy pronto verás aquí, agrupado por temas, lo que propone la gente. Tu opinión puede ser de las primeras.</p></div>
         <small id="nc-nota"></small>
       </aside>
     </div>
